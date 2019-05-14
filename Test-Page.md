@@ -1,12 +1,18 @@
-# Heading 1
-## Heading 2
-### Heading 3
-
 # Table of Contents Example:
-
 - [Heading 1](#heading-1)
   * [Heading 2](#heading-2)
     + [Heading 3](#heading-3)
+- [Example Table:](#example-table-)
+- [Example Image:](#example-image-)
+
+# Heading 1
+Text under Heading 1
+## Heading 2
+Text under Heading 2
+
+Even more text.
+### Heading 3
+Text under Heading 3
 
 
 # Example Table:
