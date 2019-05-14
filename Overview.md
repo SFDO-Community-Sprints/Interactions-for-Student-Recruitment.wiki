@@ -55,8 +55,3 @@ The Interactions Package leverages both standard and custom solutions to solve t
 
 # Customizable to Your Business Processes
 The Interactions Package is a flexible, scalable solution for managing recruitment data in Salesforce for Higher Education institutions. Administrators: Check out the Installation and Configuration Guide and the Technical Implementation Guide to find out what components you can customize and best practices. Users: Check with your admin about custom specifications for your implementation.
-
-# Example Table:
-| Error Name | Message | Notes
-| -------- | ---------------------- | ------------- |
-| Opportunity Update Error  | Reason: Interaction has an Opportunity Key, but could not find associated Opportunity in the system. Please verify that the Opportunity Key is valid. | An Opportunity was created via the Interaction Processor but, for some reason, it was not connected back to the Interaction that created it. This could be because it’s missing the required field(s) for correctly creating an Opportunity. To troubleshoot, check that the Interaction has all the required fields populated for creating an Opportunity, update any fields and re-process*.|
