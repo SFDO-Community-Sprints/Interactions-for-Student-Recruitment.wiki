@@ -1,3 +1,12 @@
+- [Intro](#intro)
+- [Custom Fields on Standard Objects](#custom-fields-on-standard-objects)
+  * [Leads and Contacts](#leads-and-contacts)
+  * [Opportunities](#opportunities)
+  * [Campaigns and Campaign Members](#campaigns-and-campaign-members)
+- [The EDA Component](#the-eda-component)
+- [How Interactions Function - The Interaction Models](#how-interactions-function---the-interaction-models)
+- [Apex Classes and Other Metadata](#apex-classes-and-other-metadata)
+
 # Intro
 Interactions for Student Recruitment helps you make the most of your recruiting processes by utilizing the great standard technology Salesforce provides along with some exciting new features.
 
