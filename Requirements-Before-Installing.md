@@ -55,3 +55,15 @@ See the [LINK HERE] User Guide for more information about this object.
 |Lead|Recruitment Interest|Plan|Leads with Recruitment Interest|Includes lookup filter Plan: Type = Recruitment.|
 |Opportunity|Affiliated Account|Account|Opportunities (Affiliated Account)|Affiliated Account is used to connect the Opportunity to an Educational Institution or Business Organization using Interaction Mappings. The standard Account lookup is set to the Administrative Account of the Contact.|
 |Opportunity|Contact|Contact|Recruitment Opportunities|There is a standard Related List on Contact called “Opportunities” that is based on the Contact Roles junction object. This Contact lookup  field provides a more direct connection between Contacts and Opportunities.|
+
+# Add Contact Role Value
+For Campaign Influence and other types of Campaign and Opportunity reporting to work properly, you will need to add a value of “Opportunity Contact” to Contact Roles on Opportunities. 
+
+**Follow the steps below to add the new value:**
+1. Go to **Setup > Feature Settings > Sales > Contact Roles** on Opportunities
+2. Select the **New** button
+
+
+3. Enter 'Opportunity Contact' and click **Save**
+
+
