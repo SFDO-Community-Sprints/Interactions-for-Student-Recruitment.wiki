@@ -26,3 +26,20 @@ Text under Heading 3
 
 # Example Image:
 ![Interactions Diagram](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Interactions%20Diagram%20Test.png)
+
+# Example Text Formatting:
+* Unordered List Item
+* Unordered List Item
+* Unordered List Item
+
+1. Ordered List Item
+1. Ordered List Item
+1. Ordered List Item
+
+Use \*** to create a visible line
+***
+Add a space to the end of a line to create a line break   
+**Bolded Text**
+
+Use\<br> to enforce multiple line breaks<br><br><br><br>
+*Italicized Text*
