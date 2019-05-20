@@ -2,9 +2,9 @@
 - [Heading 1](#heading-1)
   * [Heading 2](#heading-2)
     + [Heading 3](#heading-3)
-- [Example Table:](#example-table)
-- [Example Image:](#example-image)
-- [Example Text Formatting:](#example-text-formatting)
+- [Example Table](#example-table)
+- [Example Image](#example-image)
+- [Example Text Formatting](#example-text-formatting)
 
 # Heading 1
 Text under Heading 1
