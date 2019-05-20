@@ -1,4 +1,5 @@
 * [Audience](#audience)
+* [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
 * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
   * [Intro](#intro)
   * [Custom Fields on Standard Objects](#custom-fields-on-standard-objects)
