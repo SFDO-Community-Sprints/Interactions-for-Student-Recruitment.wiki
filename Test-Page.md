@@ -4,6 +4,7 @@
     + [Heading 3](#heading-3)
 - [Example Table:](#example-table)
 - [Example Image:](#example-image)
+- [Example Text Formatting:](#example-text-formatting)
 
 # Heading 1
 Text under Heading 1
@@ -38,8 +39,13 @@ Text under Heading 3
 
 Use \*** to create a visible line
 ***
-Add a space to the end of a line to create a line break   
-**Bolded Text**
+Add two or more spaces to the end of a line  
+to create a single line break
+
+Hit enter twice to create a double line break
 
 Use\<br> to enforce multiple line breaks<br><br><br><br>
-*Italicized Text*
+*Italicized Text*  
+**Bolded Text**
+
+Use a backslash to show what is typed instead of treating a character like Markdown: \*This is not in italics*
