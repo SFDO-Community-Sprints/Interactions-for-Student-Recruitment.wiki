@@ -24,6 +24,9 @@
     * [Add Opportunity Inquiry Record Type](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-Before-Installing#add-opportunity-inquiry-record-type)
     * [Add Opportunity Applicant Record Type](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-Before-Installing#add-opportunity-applicant-record-type)
     * [Create an Opportunity Workflow Rule](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-Before-Installing#create-an-opportunity-workflow-rule)
+* [Installation Steps](https://github.com/SFDO=Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps)
+  * [Downloading the Unmanaged Package](https://github.com/SFDO=Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps#downloading-the-unmanaged-package)
+  * [Using the GitHub Open-Source Code](https://github.com/SFDO=Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps#using-the-github-open-source-code)
 
 # Audience
 This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
