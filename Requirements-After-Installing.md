@@ -1,3 +1,24 @@
+- [Intro](#intro)
+- [Load Interaction Mappings](#load-interaction-mappings)
+- [Create New Fields and Mappings](#create-new-fields-and-mappings)
+  * [Interaction Mapping Errors](#interaction-mapping-errors)
+- [Configure Interaction Mapping Features](#configure-interaction-mapping-features)
+- [Update Picklist Values](#update-picklist-values)
+- [Create Duplicate and Matching Rules](#create-duplicate-and-matching-rules)
+  * [Create or Update Matching Rules](#create-or-update-matching-rules)
+    + [Create Lead Matching Rule:](#create-lead-matching-rule-)
+    + [Create Contact Matching Rule:](#create-contact-matching-rule-)
+  * [Create or Update Duplicate Rules](#create-or-update-duplicate-rules)
+    + [Create Lead Duplicate Rule:](#create-lead-duplicate-rule-)
+    + [Create Contact Duplicate Rule:](#create-contact-duplicate-rule-)
+- [Update Lead to Contact Standard Field Mapping](#update-lead-to-contact-standard-field-mapping)
+- [Activate Workflow Rules](#activate-workflow-rules)
+- [Update Object Page Layouts](#update-object-page-layouts)
+  * [Update Lead Layouts:](#update-lead-layouts-)
+  * [Update Contact Layouts:](#update-contact-layouts-)
+  * [Update Campaign Layouts:](#update-campaign-layouts-)
+  * [Update Campaign Member Layouts:](#update-campaign-member-layouts-)
+
 # Intro
 Once you have installed Interactions for Student Recruitment, you will need to complete some manual updates and customizations for Interactions to work as expected. You can also take this as an opportunity to customize these aspects of the package to better fit your business processes.
 
@@ -215,9 +236,49 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 6. Select **Related Lists** in the left side of the palette and drag the Interactions related list to the desired position in the related list section:<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_11.png" width="90%" alt="Update Lead Layouts 5"/><br>
 7. You can add, remove, or move the fields that display in the related list, decide how to sort the records, and determine which buttons appear by clicking the wrench icon. Choose a limit of ten fields to display in Classic and the “View All” page for related lists in Lightning. The first four fields will display in the related list on record pages in Lightning.<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_12.png" width="40%" alt="Update Lead Layouts 6"/><br>
-8. Consider removing the *New* button in the Interactions Related List options to ensure users create Interactions with the Actions you added in step 5.<br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_12.png" width="60%" alt="Update Lead Layouts 6"/><br>
+8. Consider removing the **New** button in the Interactions Related List options to ensure users create Interactions with the Actions you added in step 5.<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_13.png" width="40%" alt="Update Lead Layouts 7"/><br>
-9. Drag any new fields to their desired position on the Lead layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data Dictionary - Interactions for Student Recruitment.xlsx) for a full list of fields added through the package.<br>
+9. Drag any new fields to their desired position on the Lead layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_14.png" width="80%" alt="Update Lead Layouts 8"/><br>
 10. Click **Save**
+
+## Update Contact Layouts:
+1. Go to **Setup > Object Manager > Contact > Page Layouts**
+2. Open the page layout you want to update by clicking on the name
+3. You will be adding Actions from two sections found in the left side of the palette at the top of the Page Layout edit page:
+* Quick Actions for Classic Apps
+* Salesforce1 & Lightning Actions for Lightning Apps
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_15.png" width="80%" alt="Update Contact Layouts 1"/><br>
+4. In both the Quick Actions and Salesforce1 & Lightning Actions sections, you will see two Actions named “New Interaction." Hover over each to see the developer name. The Contact-specific action, which you will add to your Contact Page Layouts, is named “Contact.New_Interaction.”<br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_16.png" width="40%" alt="Update Contact Layouts 2"/><br>
+5. Follow step 5 of Updating Lead Layouts to add the custom Actions to the Quick Actions in the Salesforce Classic Publisher and Salesforce1 and Lightning Experience Actions sections of the Contact layout
+6. Follow steps 6-8 of Updating Lead Layouts to add the Interactions related list to the Contact layout and learn about some related list options
+7. Follow step 9 of Updating Lead Layouts to add, remove, and/or move new and existing fields on the Contact layout
+8. Click **Save**
+
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added<br>
+> by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+
+## Update Campaign Layouts:
+1. Go to **Setup > Object Manager > Campaign > Page Layouts**
+2. Open the page layout you want to update by clicking on the name
+3. You will be adding Actions from two sections found in the left side of the palette at the top of the Page Layout edit page:
+* Quick Actions for Classic Apps
+* Salesforce1 & Lightning Actions for Lightning Apps
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_17.png" width="80%" alt="Update Campaign Layouts 1"/><br>
+4. In both the Quick Actions and Salesforce1 & Lightning Actions sections, you will see two Actions named “New Interaction." Hover over each to see the developer name. The Campaign-specific action, which you will add to your Campaign Page Layouts, is named “Campaign.New_Interaction.”<br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_18.png" width="40%" alt="Update Campaign Layouts 2"/><br>
+5. Follow step 5 of Updating Lead Layouts to add the custom Actions to the Quick Actions in the Salesforce Classic Publisher and Salesforce1 and Lightning Experience Actions sections of the Campaign layout
+6. Follow steps 6-8 of Updating Lead Layouts to add the Interactions related list to the Campaign layout and learn about some related list options
+7. Follow step 9 of Updating Lead Layouts to add, remove, and/or move new and existing fields on the Campaign layout
+8. Click **Save**
+
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added<br>
+> by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+
+## Update Campaign Member Layouts:
+1. Go to **Setup > Object Manager > Campaign Member > Page Layouts**
+2. Open the page layout(s) you want to update by clicking on the name
+3. Drag any new fields to their desired position on the Campaign Member layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_19.png" width="80%" alt="Update Campaign Member Layouts 1"/><br>
