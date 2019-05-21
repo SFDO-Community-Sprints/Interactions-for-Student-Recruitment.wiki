@@ -18,7 +18,7 @@ We strongly recommend you review the [LINK HERE] User Guide if you haven’t alr
 
 # Custom Fields on Standard Objects
 It is important to note the new fields on Salesforce Standard objects before installing Interactions for Student Recruitment. Refer to the [LINK HERE] “Overview of the Interactions Package” and “Standard Objects Used” sections on the User Guide page of this wiki for information on each standard object with notes on the new custom fields. 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" /> **Note:** This section will only touch on fields that are<br>
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** This section will only touch on fields that are<br>
 > especially important to understand as an administrator.<br><br>
 > For a complete list of all the fields included in the package<br>
 > (for all objects) including their help text, values for picklist<br>
@@ -84,7 +84,7 @@ We have included two Interaction models in the documentation to demonstrate when
 
 These models can be found in the [LINK HERE] User Guide and on the [LINK HERE] Appendix page of this guide. Take a moment to review the models if you have not seen them already.
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" /> **Note:** We discuss best practices for setting up Duplicate<br>
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** We discuss best practices for setting up Duplicate<br>
 > Management and how it comes out-of-the-box in the Create<br>
 > Duplicate and Matching Rules section later on.[LINK HERE]
 
