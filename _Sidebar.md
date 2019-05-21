@@ -4,3 +4,4 @@
     * [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
     * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
     * [Requirements Before Installing](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-Before-Installing)
+    * [Installation Steps](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps)
