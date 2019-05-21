@@ -18,9 +18,11 @@ We strongly recommend you review the [LINK HERE] User Guide if you haven’t alr
 
 # Custom Fields on Standard Objects
 It is important to note the new fields on Salesforce Standard objects before installing Interactions for Student Recruitment. Refer to the [LINK HERE] “Overview of the Interactions Package” and “Standard Objects Used” sections on the User Guide page of this wiki for information on each standard object with notes on the new custom fields. 
-
-> **Note:** This section will only touch on fields that are especially important to understand as an administrator.
-> For a complete list of all the fields included in the package (for all objects) including their help text, values for picklist fields and much more, see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="3%" /> **Note:** This section will only touch on fields that are<br>
+> especially important to understand as an administrator.<br><br>
+> For a complete list of all the fields included in the package<br>
+> (for all objects) including their help text, values for picklist<br>
+> fields and much more, see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
 
 ## Leads and Contacts
 **Constituent ID**
@@ -82,7 +84,9 @@ We have included two Interaction models in the documentation to demonstrate when
 
 These models can be found in the [LINK HERE] User Guide and on the [LINK HERE] Appendix page of this guide. Take a moment to review the models if you have not seen them already.
 
-> **Note:** We discuss best practices for setting up Duplicate Management and how it comes out-of-the-box in the Create Duplicate and Matching Rules section later on.
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="3%" /> **Note:** We discuss best practices for setting up Duplicate<br>
+> Management and how it comes out-of-the-box in the Create<br>
+> Duplicate and Matching Rules section later on.[LINK HERE]
 
 # Apex Classes and Other Metadata
 A list of all Apex Classes and Triggers as well as all other metadata components included in Interactions for Student Recruitment are available in the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx). Visit the [LINK HERE] Technical Implementation Guide for additional information on how the code functions and tips on customization.
