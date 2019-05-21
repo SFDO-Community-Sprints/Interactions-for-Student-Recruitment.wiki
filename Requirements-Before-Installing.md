@@ -1,4 +1,3 @@
-- [Intro](#intro)
 - [Salesforce Edition](#salesforce-edition)
 - [Install the Education Data Architecture (EDA)](#install-the-education-data-architecture--eda-)
 - [Installer Permissions for Interactions](#installer-permissions-for-interactions)
@@ -13,7 +12,6 @@
   * [Add Opportunity Applicant Record Type](#add-opportunity-applicant-record-type)
   * [Create an Opportunity Workflow Rule](#create-an-opportunity-workflow-rule)
 
-# Intro
 Before installing Interactions for Student Recruitment, there are a few steps you need to follow to ensure your org is ready to have the package installed. Once you are ready, you can install the package from one of the links in the [GitHub Repository](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment#installation).
 
 # Salesforce Edition
