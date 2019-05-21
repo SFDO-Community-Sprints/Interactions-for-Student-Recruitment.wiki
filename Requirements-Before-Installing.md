@@ -79,7 +79,7 @@ For Campaign Influence and other types of Campaign and Opportunity reporting to 
 **Follow the steps below to add the new value:**
 1. Go to **Setup > Feature Settings > Sales > Contact Roles** on Opportunities
 1. Select the **New** button<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_1.png" width="80%"alt="Add Contact Role 1" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 1"/><br>
 
 1. Enter 'Opportunity Contact' and click **Save**<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 2"/><br>
