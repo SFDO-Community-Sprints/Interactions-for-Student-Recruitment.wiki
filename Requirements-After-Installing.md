@@ -1,4 +1,3 @@
-- [Intro](#intro)
 - [Load Interaction Mappings](#load-interaction-mappings)
 - [Create New Fields and Mappings](#create-new-fields-and-mappings)
   * [Interaction Mapping Errors](#interaction-mapping-errors)
@@ -19,7 +18,6 @@
   * [Update Campaign Layouts](#update-campaign-layouts)
   * [Update Campaign Member Layouts](#update-campaign-member-layouts)
 
-# Intro
 Once you have installed Interactions for Student Recruitment, you will need to complete some manual updates and customizations for Interactions to work as expected. You can also take this as an opportunity to customize these aspects of the package to better fit your business processes.
 
 # Load Interaction Mappings
