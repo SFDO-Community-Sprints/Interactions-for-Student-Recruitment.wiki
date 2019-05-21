@@ -135,7 +135,7 @@ The below Stage values are suggested as a starting point, but you can set these 
 * “Sales Process Name” = Inquiry<br><br>
 3. Move your Inquiry stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:<br>
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_2.png" width="60%" alt="Create Inquiry Sales Process"/><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_2.png" width="70%" alt="Create Inquiry Sales Process"/><br>
 
 ><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The first value of the Applicant Sales Process (“Applied”) is<br>
 > shown here as part of the Inquiry Sales Process. This is so staff<br>
@@ -152,7 +152,7 @@ The below Stage values are suggested as a starting point, but you can set these 
 * “Sales Process Name” = Applicant<br><br>
 3. Move your Applicant stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:<br>
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_3.png" width="60%" alt="Add Applicant Sales Process"/><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_3.png" width="70%" alt="Add Applicant Sales Process"/><br>
 
 ><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Including only Applicant stages allows you to protect the stages<br>
 > and prevent someone from accidentally moving an Opportunity back<br>
