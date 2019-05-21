@@ -78,17 +78,17 @@ For Campaign Influence and other types of Campaign and Opportunity reporting to 
 
 **Follow the steps below to add the new value:**
 1. Go to **Setup > Feature Settings > Sales > Contact Roles** on Opportunities
-1. Select the **New** button<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 1"/><br>
+2. Select the **New** button
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 1"/>
 
-1. Enter 'Opportunity Contact' and click **Save**<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 2"/><br>
+3. Enter 'Opportunity Contact' and click **Save**
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_2.png" width="80%" alt="Add Contact Role 2"/>
 
-1. Edit the new value 'Opportunity Contact'<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_3.png" width="80%" alt="Add Contact Role 3"/><br>
+4. Edit the new value 'Opportunity Contact'
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_3.png" width="80%" alt="Add Contact Role 3"/>
 
-1. Make the new value the default and click **Save**<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_4.png" width="60%" alt="Add Contact Role 4"/><br>
+5. Make the new value the default and click **Save**
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_AddContactRoleValue_4.png" width="60%" alt="Add Contact Role 4"/>
 
 # Creating Opportunity Record Types, Stages, and Sales Processes (recommended)
 Interactions for Student Recruitment includes two Opportunity page layouts to help you track separate recruitment and application processes and switch between the two. These page layouts and business processes are meant to be assigned to two record types, which are in turn related to two sales processes.
@@ -101,14 +101,14 @@ Follow the steps in the following sub-sections to configure these customizations
 The below Stage values are suggested as a starting point, but you can set these to be any value to meet your own recruitment and application processes. The important thing is to have Stage values for inquiries and applicants so you can create the Sales Processes in the next step.
 
 **Add Stage values:**
-1. Go to **Setup > Object Manager > Opportunity > Fields & Relationships**<br><br>
-2. Find the “Stage” field and click on the name (do not click Edit)<br><br>
-3. Click the **New** button in the Opportunity Stages Picklist Values section<br><br>
+1. Go to **Setup > Object Manager > Opportunity > Fields & Relationships**
+2. Find the “Stage” field and click on the name (do not click Edit)
+3. Click the **New** button in the Opportunity Stages Picklist Values section
 4. Add at least one ‘Open’ value for Inquiry Opportunities and click **Save** (use the following as an example):  
-* “Stage Name” = Inquired  
-* “Probability” = 10 (or whatever value you believe is appropriate)  
-* “Type” = Open  
-* “Forecast Category” = Pipeline<br><br>
+  * “Stage Name” = Inquired  
+  * “Probability” = 10 (or whatever value you believe is appropriate)  
+  * “Type” = Open  
+  * “Forecast Category” = Pipeline<br><br>
 5. Add at least one ‘Closed’ value for Inquiry Opportunities and click **Save**:  
 * “Stage Name” = No Longer Interested  
 * “Probability” = 0  
@@ -124,7 +124,7 @@ The below Stage values are suggested as a starting point, but you can set these 
 * “Probability” = 100  
 * “Type” = Closed/Won  
 * “Forecast Category” = Closed<br><br>
-8. Other examples of Stages that could be useful are shown in the table below:<br>
+8. Other examples of Stages that could be useful are shown in the table below:
 
 |Sales Process|Stage Name|Probability|Type|Forecast Category|
 |-------------|----------|-----------|----|-----------------|
@@ -135,20 +135,20 @@ The below Stage values are suggested as a starting point, but you can set these 
 |Applicant|Withdrawn|0|Closed/Lost|Omitted|
 |Applicant|Denied|0|Closed/Lost|Omitted|
 
-9. If you want to delete any Stage values that were included in your org by default, you can do so on the Stage field's page by clicking **Delete** next to each Stage you want to remove and choosing what value to replace the Stage with.<br>
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Be careful when deleting stages you are using<br>
-> in your system. This process will replace any values found<br>
+9. If you want to delete any Stage values that were included in your org by default, you can do so on the Stage field's page by clicking **Delete** next to each Stage you want to remove and choosing what value to replace the Stage with.
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Be careful when deleting stages you are using
+> in your system. This process will replace any values found
 > on your Opportunities with the value you choose.
-10. To adjust the order the Stages will appear, go back to the Stage field’s page and click **Reorder** next to the **New** button. The best way to sort is from the earliest possible Stage at the top to the last possible Stage at the bottom. Here is what the order should be if you added all our suggested Stages:<br>
+10. To adjust the order the Stages will appear, go back to the Stage field’s page and click **Reorder** next to the **New** button. The best way to sort is from the earliest possible Stage at the top to the last possible Stage at the bottom. Here is what the order should be if you added all our suggested Stages:
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_1.png" width="80%" alt="Add Stage Values"/><br>
 
 ## Add Opportunity Inquiry Sales Process
-1. Go to **Setup > Feature Settings > Sales > Sales Processes**<br><br>
-2. Click **New** and set the following values:<br>
-* “Existing Sales Process” = --Master--<br>
+1. Go to **Setup > Feature Settings > Sales > Sales Processes**
+2. Click **New** and set the following values:
+* “Existing Sales Process” = --Master--
 * “Sales Process Name” = Inquiry<br><br>
-3. Move your Inquiry stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:<br>
+3. Move your Inquiry stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_2.png" width="70%" alt="Create Inquiry Sales Process"/><br>
 
@@ -161,11 +161,11 @@ The below Stage values are suggested as a starting point, but you can set these 
 > database or process to collect applications.
 
 ## Add Applicant Sales Process
-1. Go to **Setup > Feature Settings > Sales > Sales Processes**<br><br>
-2. Click **New** and set the following values:<br>
-* “Existing Sales Process” = --Master--<br>
+1. Go to **Setup > Feature Settings > Sales > Sales Processes**
+2. Click **New** and set the following values:
+* “Existing Sales Process” = --Master--
 * “Sales Process Name” = Applicant<br><br>
-3. Move your Applicant stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:<br>
+3. Move your Applicant stages from the left column to the right and click **Save**. If you used the suggested values, it should look like this:
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_3.png" width="70%" alt="Add Applicant Sales Process"/><br>
 
@@ -177,41 +177,41 @@ The below Stage values are suggested as a starting point, but you can set these 
 > by the Interaction process.
 
 ## Add Opportunity Inquiry Record Type
-1. Go to **Setup > Object Manager > Opportunity > Record Types > New**<br><br>
-2. Set the following values:<br>
-* “Existing Record Type” = --Master--<br>
-* “Record Type Label” = Inquiry Opportunity<br>
-* “Record Type Name” = Inquiry_Opportunity (this value should fill-in automatically)<br>
-* “Sales Process” = Inquiry<br>
-* “Active” = checked<br>
-* Select ‘Enable for Profile’ checkboxes for each Profile that will have access to create Inquiry Opportunities<br>
+1. Go to **Setup > Object Manager > Opportunity > Record Types > New**
+2. Set the following values:
+* “Existing Record Type” = --Master--
+* “Record Type Label” = Inquiry Opportunity
+* “Record Type Name” = Inquiry_Opportunity (this value should fill-in automatically)
+* “Sales Process” = Inquiry
+* “Active” = checked
+* Select ‘Enable for Profile’ checkboxes for each Profile that will have access to create Inquiry Opportunities
 * Select ‘Make Default’ checkboxes for all enabled Profiles<br><br>
-3. Click the **Next** button and then click **Save** on the next page (you will assign the “Inquiry Opportunity” page layout to the record type after installing the package)<br><br>
-4. Once you save, you will be taken to the Inquiry Record Type page, where you can edit picklists to include values specific to that record type, if applicable.<br><br>
+3. Click the **Next** button and then click **Save** on the next page (you will assign the “Inquiry Opportunity” page layout to the record type after installing the package)
+4. Once you save, you will be taken to the Inquiry Record Type page, where you can edit picklists to include values specific to that record type, if applicable.
 
 ## Add Opportunity Applicant Record Type
-1. Go to **Setup > Object Manager > Opportunity > Record Types > New**<br><br>
-2. Set the following values:<br>
-* “Existing Record Type” = --Master--<br>
-* “Record Type Label” = Applicant Opportunity<br>
-* “Record Type Name” = Applicant_Opportunity (this value should fill-in automatically)<br>
-* “Sales Process” = Applicant<br>
-* “Active” = checked<br>
-* Select ‘Enable for Profile’ checkboxes for each Profile that will have access to create Applicant Opportunities<br>
+1. Go to **Setup > Object Manager > Opportunity > Record Types > New**
+2. Set the following values:
+* “Existing Record Type” = --Master--
+* “Record Type Label” = Applicant Opportunity
+* “Record Type Name” = Applicant_Opportunity (this value should fill-in automatically)
+* “Sales Process” = Applicant
+* “Active” = checked
+* Select ‘Enable for Profile’ checkboxes for each Profile that will have access to create Applicant Opportunities
 * Leave all ‘Make Default’ checkboxes unchecked<br><br>
-3. Click the **Next** button and then click **Save** on the next page (you will assign the “Applicant Opportunity” page layout to the record type after installing the package)<br><br>
-4. Once you save, you will be taken to the Applicant Record Type page, where you can edit picklists to include values specific to that record type, if applicable.<br><br>
+3. Click the **Next** button and then click **Save** on the next page (you will assign the “Applicant Opportunity” page layout to the record type after installing the package)
+4. Once you save, you will be taken to the Applicant Record Type page, where you can edit picklists to include values specific to that record type, if applicable.
 
 ## Create an Opportunity Workflow Rule
 This recommended workflow rule ensures an Opportunity is set to the correct record type based on the Stage. In this way, when a new Opportunity is created with an ‘Applicant’ value or the Stage moves from an ‘Inquiry’ value to an ‘Applicant’ value, the record type is updated (since any Profiles with access to create Opportunities should have their default record type set to Inquiry Opportunity).
 
 **Follow these steps:**
-1. Go to **Setup > Process Automation > Workflow Rules**<br><br>
-2. Click **New Rule** and select ‘Opportunity’ from the “Select Object” picklist<br><br>
-3. Click **Next**, then set the following values:<br>
-* “Rule Name” = Opportunity: Set Applicant Record Type<br>
-* “Evaluate the rule when a record is” = created, and every time it’s edited<br>
-* “Run this rule if the following” = criteria are met<br>
+1. Go to **Setup > Process Automation > Workflow Rules**
+2. Click **New Rule** and select ‘Opportunity’ from the “Select Object” picklist
+3. Click **Next**, then set the following values:
+* “Rule Name” = Opportunity: Set Applicant Record Type
+* “Evaluate the rule when a record is” = created, and every time it’s edited
+* “Run this rule if the following” = criteria are met
   * Opportunity: Stage **not equal to** Inquired, Confirmed Interest, No Longer Interested
   * Opportunity: Opportunity Record Type **not equal to** Applicant Opportunity
 
@@ -221,11 +221,11 @@ This recommended workflow rule ensures an Opportunity is set to the correct reco
 > suggested Inquiry stages, but you should use all values you have<br>
 > added to the Inquiry Sales Process.
 
-4. Click **Save & Next**, then select ‘New Field Update’ from the “Add Workflow Action” picklist, and set the following values:<br>
-* “Name” = Record Type: Set to Applicant<br>
-* “Unique Name” = Record_Type_Set_to_Applicant (this value should fill-in automatically)<br>
-* “Object” = Opportunity<br>
-* “Field to Update” = Opportunity Record Type<br>
-* “Re-evaluate Workflow Rules after Field Change” = unchecked<br>
+4. Click **Save & Next**, then select ‘New Field Update’ from the “Add Workflow Action” picklist, and set the following values:
+* “Name” = Record Type: Set to Applicant
+* “Unique Name” = Record_Type_Set_to_Applicant (this value should fill-in automatically)
+* “Object” = Opportunity
+* “Field to Update” = Opportunity Record Type
+* “Re-evaluate Workflow Rules after Field Change” = unchecked
 * “Opportunity Record Type” = Applicant Opportunity (or whatever the name of your Applicant record type is)<br><br>
 5. Click **Done**, then click on the Workflow Rule (Opportunity: Set Applicant Record Type) linked in the Rules Using this Field Update section and click **Activate** to turn on the rule
