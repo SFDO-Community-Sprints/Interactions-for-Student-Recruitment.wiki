@@ -1,4 +1,3 @@
-- [Intro](#intro)
 - [Custom Fields on Standard Objects](#custom-fields-on-standard-objects)
   * [Leads and Contacts](#leads-and-contacts)
   * [Opportunities](#opportunities)
@@ -7,7 +6,6 @@
 - [How Interactions Function - The Interaction Models](#how-interactions-function---the-interaction-models)
 - [Apex Classes and Other Metadata](#apex-classes-and-other-metadata)
 
-# Intro
 Interactions for Student Recruitment helps you make the most of your recruiting processes by utilizing the great standard technology Salesforce provides along with some exciting new features.
 
 No more tracking prospects on spreadsheets and post-it notes, or wondering which marketing efforts are the most successful in recruiting the best students. Interactions for Student Recruitment puts the power in your hands with a complete recruitment solution for the recruiters and marketing teams at your university!
