@@ -24,7 +24,7 @@ If you’re new to managing user permissions, we recommend reviewing the [Data S
 # Field Limits
 Interactions for Student Recruitment introduces several unique external ID fields. Compare your org with the table below to ensure that installing the package will not exceed per-object limits and prevent installation. Note that only the fields that must be configured as unique external IDs for Interactions to work come out of the box as such. We recommend the other fields in this table be unique external ID’s as well but this is not a requirement for Interactions to function as expected.
 
-> **Note:** Each object has a limit of 7 external IDs.
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" /> **Note:** Each object has a limit of 7 external IDs.
 
 | Object | Field Name | Delivered as an External ID? | Delivered as a Unique Field? |
 |--------|-----------|----------------------|---------------------|
@@ -43,7 +43,9 @@ The Object column describes where the lookup field was built. The Related Object
 
 See the [LINK HERE] User Guide for more information about this object.
 
->**Note:** The ability to differentiate these fields and relationships will be especially important for reporting as well as UI configuration, such as editing page layouts.
+><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" /> **Note:** The ability to differentiate these fields and<br>
+> relationships will be especially important for reporting<br>
+> as well as UI configuration, such as editing page layouts.
 
 | Object | Field Name | Related Object | Related List Label | Notes |
 |--------|------------|----------------|--------------------|-------|
