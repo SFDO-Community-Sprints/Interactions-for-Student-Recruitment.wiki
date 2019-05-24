@@ -57,11 +57,10 @@ Interaction fields can be mapped to fields on Leads, Contacts, Accounts, Affilia
 9. Set the “**Target Field API Name**” field to the API name of the target object field you created or identified
 10. Set the “**Active**” checkbox to checked
 11. Include **additional functionality** like “Insert Nulls” or “Skip Mapping” as applicable
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For more on Interaction<br>
-> Mapping advanced functionality, see the<br>
-> [LINK HERE] Configure Interaction Mapping Features<br>
-> section of this  guide and/or see the<br>
-> [LINK HERE] Technical Implementation Guide
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For more on Interaction Mapping advanced functionality, see the [LINK HERE] Configure Interaction Mapping Features section of this  guide and/or see the [LINK HERE] Technical Implementation Guide
+***
 
 ## Interaction Mapping Errors
 Each time an Interaction Mapping is created or edited, an Apex process included in the package queries Salesforce to check if the values in the “Source/Target Field API Name” are valid based on the “Source/Target Object API Name” selected, respectively.
@@ -88,9 +87,9 @@ The package includes new picklists, multi-select picklists and values pushed int
 4. Add the values you want to move from the “Available” column to the “Selected” column
 5. Click **Save**
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Use these same steps to edit the<br>
-> picklist options for other objects by going to<br>
-> **Setup > Object Manager > [Object] > Record Types**
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Use these same steps to edit the picklist options for other objects by going to **Setup > Object Manager > [Object] > Record Types**
+***
 
 See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a complete list of the picklist fields added with the package as well as the values added to existing picklists.
 
@@ -102,10 +101,9 @@ Duplicate Rules and Matching Rules are difficult to move in a package, especiall
 ## Create or Update Matching Rules
 The Interaction Processor needs a Contact Matching Rule and a Lead Matching Rule with some specific formatting to work. If you already have Lead and/or Contact Matching Rules that are being used by a Duplicate Rule setup to ‘Block’ on Create or Edit, you will need to update your existing Matching Rules and Duplicate Rules to follow the format described here.
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Any Block Duplicate Rule that is triggered<br>
-> by the Interactions Processor could cause issues if<br>
-> the Duplicate Rule or Matching Rule is not formatted<br>
-> correctly.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Any Block Duplicate Rule that is triggered by the Interactions Processor could cause issues if the Duplicate Rule or Matching Rule is not formatted correctly.
+***
 
 ### Create Lead Matching Rule:
 1. Go to **Setup > Data > Duplicate Management > Matching Rules**
@@ -116,9 +114,10 @@ The Interaction Processor needs a Contact Matching Rule and a Lead Matching Rule
 4. Matching Criteria and Filter Logic (recommended)
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_03.png" width="90%" alt="Lead Matching Rule Criteria"/><br>
 5. Click **Save** and then **Activate** the Matching Rule
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Overly-complicated criteria is not<br>
-> recommended and could be flagged by<br>
-> Salesforce and prevent activation.
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Overly-complicated criteria is not recommended and could be flagged by Salesforce and prevent activation.
+***
 
 ### Create Contact Matching Rule:
 1. Go to **Setup > Data > Duplicate Management > Matching Rules**
@@ -129,9 +128,9 @@ The Interaction Processor needs a Contact Matching Rule and a Lead Matching Rule
 4. Matching Criteria and Filter Logic (recommended)
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_04.png" width="90%" alt="Contact Matching Rule Criteria"/><br>
 5. Click **Save** and then **Activate** the Matching Rule
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Any field included in the matching criteria must be mapped to the Contact using Salesforce Lead Mappings in setup on Leads. Any field included in the matching criteria<br>
-> must also be mapped from Interaction to<br>
-> Contact using an Interaction Mapping record.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Any field included in the matching criteria must be mapped to the Contact using Salesforce Lead Mappings in setup on Leads. Any field included in the matching criteria must also be mapped from Interaction to Contact using an Interaction Mapping record.
+***
 
 ## Create or Update Duplicate Rules
 If you already have a Lead Duplicate Rule or Contact Duplicate rule setup to Block on Create or Edit, the Interactions Processor can trigger it and cause errors if it is not formatted correctly. Instead of creating new rules (by following the steps below), you will need to update your existing ones to use the matching rules you just created/updated and the following settings.
@@ -166,19 +165,16 @@ If you already have a Lead Duplicate Rule or Contact Duplicate rule setup to Blo
 * “Conditions” = None<br><br>
 4. Click **Save** and then **Activate** the Duplicate Rule
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** See the “Duplicate Matching” section<br>
-> of the [LINK HERE] Technical Implementation Guide<br>
-> for more information about how the Interactions<br>
-> Processor uses these matching and duplicate rules.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** See the “Duplicate Matching” section of the [LINK HERE] Technical Implementation Guide for more information about how the Interactions Processor uses these matching and duplicate rules.
+***
 
 # Update Lead to Contact Standard Field Mapping
 The Interactions Processor makes use of the standard Lead Conversion process to convert Leads to Contacts. Through Interactions, Salesforce Lead Mappings only work for mapping custom Lead fields to other custom Account or Contact fields. Standard Lead fields are automatically mapped. Custom Lead fields cannot be mapped to standard fields and vice versa.
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Lead Mappings will not function from<br>
-> Leads to Opportunities. To map fields from Leads<br>
-> to Opportunities, use Interaction Mappings to<br>
-> map Lead fields directly to Interactions and from<br>
-> Interactions to Opportunities.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Lead Mappings will not function from Leads to Opportunities. To map fields from Leads to Opportunities, use Interaction Mappings to map Lead fields directly to Interactions and from Interactions to Opportunities.
+***
 
 To ensure the Duplicate Rules work as expected, any custom fields included in Duplicate Matching Rules must be mapped from Leads to Contacts.
 
@@ -255,8 +251,9 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 7. Follow step 9 of Updating Lead Layouts to add, remove, and/or move new and existing fields on the Contact layout
 8. Click **Save**
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added<br>
-> by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+***
 
 ## Update Campaign Layouts:
 1. Go to **Setup > Object Manager > Campaign > Page Layouts**
@@ -272,8 +269,9 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 7. Follow step 9 of Updating Lead Layouts to add, remove, and/or move new and existing fields on the Campaign layout
 8. Click **Save**
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added<br>
-> by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+***
 
 ## Update Campaign Member Layouts:
 1. Go to **Setup > Object Manager > Campaign Member > Page Layouts**
