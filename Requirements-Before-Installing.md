@@ -37,7 +37,9 @@ If you’re new to managing user permissions, we recommend reviewing the [Data S
 # Field Limits
 Interactions for Student Recruitment introduces several unique external ID fields. Compare your org with the table below to ensure that installing the package will not exceed per-object limits and prevent installation. Note that only the fields that must be configured as unique external IDs for Interactions to work come out of the box as such. We recommend the other fields in this table be unique external ID’s as well but this is not a requirement for Interactions to function as expected.
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Each object has a limit of 7 external IDs.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Each object has a limit of 7 external IDs.
+***
 
 | Object | Field Name | Delivered as an External ID? | Delivered as a Unique Field? |
 |--------|-----------|----------------------|---------------------|
@@ -56,9 +58,9 @@ The Object column describes where the lookup field was built. The Related Object
 
 See the [LINK HERE] User Guide for more information about this object.
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The ability to differentiate these fields and<br>
-> relationships will be especially important for reporting<br>
-> as well as UI configuration, such as editing page layouts.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The ability to differentiate these fields and relationships will be especially important for reporting as well as UI configuration, such as editing page layouts.
+***
 
 | Object | Field Name | Related Object | Related List Label | Notes |
 |--------|------------|----------------|--------------------|-------|
@@ -134,9 +136,11 @@ The below Stage values are suggested as a starting point, but you can set these 
 |Applicant|Denied|0|Closed/Lost|Omitted|
 
 9. If you want to delete any Stage values that were included in your org by default, you can do so on the Stage field's page by clicking **Delete** next to each Stage you want to remove and choosing what value to replace the Stage with.
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Be careful when deleting stages you are using
-> in your system. This process will replace any values found
-> on your Opportunities with the value you choose.
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Be careful when deleting stages you are using in your system. This process will replace any values found on your Opportunities with the value you choose.
+***
+
 10. To adjust the order the Stages will appear, go back to the Stage field’s page and click **Reorder** next to the **New** button. The best way to sort is from the earliest possible Stage at the top to the last possible Stage at the bottom. Here is what the order should be if you added all our suggested Stages:
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_1.png" width="80%" alt="Add Stage Values"/><br>
@@ -150,13 +154,9 @@ The below Stage values are suggested as a starting point, but you can set these 
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_2.png" width="70%" alt="Create Inquiry Sales Process"/><br>
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The first value of the Applicant Sales Process (“Applied”) is<br>
-> shown here as part of the Inquiry Sales Process. This is so staff<br>
-> members can manually move Opportunity records from inquiry to<br>
-> applicant. If only an integration tool or the Interaction Processor<br>
-> should be able to make this transition, exclude “Applied” from this list.<br>
-> This allows you to protect your stages if you are using a separate<br>
-> database or process to collect applications.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The first value of the Applicant Sales Process (“Applied”) is shown here as part of the Inquiry Sales Process. This is so staff members can manually move Opportunity records from inquiry to applicant. If only an integration tool or the Interaction Processor should be able to make this transition, exclude “Applied” from this list. This allows you to protect your stages if you are using a separate database or process to collect applications.
+***
 
 ## Add Applicant Sales Process
 1. Go to **Setup > Feature Settings > Sales > Sales Processes**
@@ -167,12 +167,9 @@ The below Stage values are suggested as a starting point, but you can set these 
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_CreatingOpportunityRecordTypes_3.png" width="70%" alt="Add Applicant Sales Process"/><br>
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Including only Applicant stages allows you to protect the stages<br>
-> and prevent someone from accidentally moving an Opportunity back<br>
-> to an Inquiry stage. You can also protect the stages by making Stage<br>
-> ‘Read Only’ on the Applicant Opportunity Page Layout, if the<br>
-> application process is managed by another database or updated only<br>
-> by the Interaction process.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Including only Applicant stages allows you to protect the stages and prevent someone from accidentally moving an Opportunity back to an Inquiry stage. You can also protect the stages by making Stage ‘Read Only’ on the Applicant Opportunity Page Layout, if the application process is managed by another database or updated only by the Interaction process.
+***
 
 ## Add Opportunity Inquiry Record Type
 1. Go to **Setup > Object Manager > Opportunity > Record Types > New**
@@ -213,11 +210,9 @@ This recommended workflow rule ensures an Opportunity is set to the correct reco
   * Opportunity: Stage **not equal to** Inquired, Confirmed Interest, No Longer Interested
   * Opportunity: Opportunity Record Type **not equal to** Applicant Opportunity
 
-><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** In the above criteria, the “Opportunity: Stage” values listed<br>
-> include all stages in the Inquiry Sales Process, except ‘Applied’ which<br>
-> is technically an applicant stage. In this example, we are using our<br>
-> suggested Inquiry stages, but you should use all values you have<br>
-> added to the Inquiry Sales Process.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** In the above criteria, the “Opportunity: Stage” values listed include all stages in the Inquiry Sales Process, except ‘Applied’ which is technically an applicant stage. In this example, we are using our suggested Inquiry stages, but you should use all values you have added to the Inquiry Sales Process.
+***
 
 4. Click **Save & Next**, then select ‘New Field Update’ from the “Add Workflow Action” picklist, and set the following values:
 * “Name” = Record Type: Set to Applicant
