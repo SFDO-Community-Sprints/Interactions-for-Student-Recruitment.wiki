@@ -66,7 +66,11 @@
   * [The Affiliation Key Out-of-the-Box](#the-affiliation-key-out-of-the-box)
     * [Affiliation Key Formula Field and Workflow Rule](#affiliation-key-formula-field-and-workflow-rule)
     * [Updating Affiliation Key and Workflow](#updating-affiliation-key-and-workflow)
-
+* [The Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Opportunity-Key)
+  * [The Opportunity Key Out-of-the-Box](#the-opportunity-key-out-of-the-box)
+    * [Opportunity Key Formula Field on Interactions](#opportunity-key-formula-field-on-interactions)
+    * [Activating Opportunity Key Update Workflow](#activating-opportunity-key-update-workflow)
+    * [Updating Opportunity Key and Workflow](#updating-opportunity-key-and-workflow)
 
 
 # Audience
