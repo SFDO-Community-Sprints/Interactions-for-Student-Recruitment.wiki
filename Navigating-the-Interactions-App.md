@@ -22,7 +22,7 @@ The Interactions App has the following items (tabs) to select from:
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_NavigatingtheInteractionsApp_02.png" width="25%" alt="Navigating the Interactions App 2"/>
 
-You will also notice that several object List Views have been added. To view the complete set of List Views delivered by Interactions for Student Recruitment, see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+You will also notice that several object List Views have been added. To view the complete set of List Views delivered by Interactions for Student Recruitment, see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
 
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The custom Global Action **New Interaction** is included in the Interactions App. If you do not see this Action, follow the steps in the next section to add it.
