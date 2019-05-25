@@ -1,6 +1,6 @@
 - [Interactions for Student Recruitment ERD](#interactions-for-student-recruitment-erd)
 - [Interaction Model - Flow Chart](#interaction-model---flow-chart)
-- [Interaction Model – Swim Lane Diagram](#interaction-model---swim-lane-diagram)
+- [Interaction Model - Swim Lane Diagram](#interaction-model---swim-lane-diagram)
 - [Interactions Data Dictionary](#interactions-data-dictionary)
 - [Interactions for Student Recruitment Unmanaged Package](#interactions-for-student-recruitment-unmanaged-package)
 - [Interactions for Student Recruitment GitHub repository](#interactions-for-student-recruitment-github-repository)
