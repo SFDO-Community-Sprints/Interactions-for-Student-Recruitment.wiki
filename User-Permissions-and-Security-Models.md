@@ -1,3 +1,6 @@
+- [Delivered Permission Set](#delivered-permission-set)
+- [How Interactions Handles Your Security Models](#how-interactions-handles-your-security-models)
+
 # Delivered Permission Set
 Interactions for Student Recruitment comes with the permission set “Create Interactions.” This permission set includes access to the app, objects and fields a user needs to create Interaction records in a standard way. The permission set also includes access to view (not edit or create) Interaction Mapping records. Feel free to edit this permission set, assign it to users on a case-by-case basis, or use it as a starting point for creating or adding to a user profile.
 
