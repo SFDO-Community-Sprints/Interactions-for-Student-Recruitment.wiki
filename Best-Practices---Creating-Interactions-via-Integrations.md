@@ -41,7 +41,7 @@ However, you still want the data to write to the Interaction record so it can be
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_02.png" width="80%" alt="Interaction Sources 2"/><br>
 
-See the [LINK HERE] Interaction Mappings sections of this guide and visit the other documentation for more information about Skip Mapping and other Interaction Mapping functionality.
+See the [Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#load-interaction-mappings) sections of this guide and visit the other documentation for more information about Skip Mapping and other Interaction Mapping functionality.
 
 ## Adding Interaction Source Values
 **Add or remove Interaction Source values as needed by using the following steps:**
