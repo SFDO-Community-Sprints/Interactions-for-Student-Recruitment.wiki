@@ -75,6 +75,10 @@
 * [User Permissions and Security Models](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Permissions-and-Security-Models)
   * [Delivered Permission Set](#delivered-permission-set)
   * [How Interactions Handles Your Security Models](#how-interactions-handles-your-security-models)
+* [Reports and Dashboards](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Reports-and-Dashboards)
+  * [Recruiter Dashboard](#recruiter-dashboard)
+  * [Administrator Dashboard](#administrator-dashboard)
+
 
 # Audience
 This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
