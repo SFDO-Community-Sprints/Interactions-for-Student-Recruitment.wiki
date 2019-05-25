@@ -78,7 +78,14 @@
 * [Reports and Dashboards](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Reports-and-Dashboards)
   * [Recruiter Dashboard](#recruiter-dashboard)
   * [Administrator Dashboard](#administrator-dashboard)
-
+* [Test Your Configuration](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/test-your-configuration)
+  * [Create a New Contact Using an Interaction](#create-a-new-contact-using-an-interaction)
+  * [Update a Contact Using an Interaction](#update-a-contact-using-an-interaction)
+  * [Create an Opportunity Using an Interaction](#create-an-opportunity-using-an-interaction)
+  * [Update an Opportunity Using an Interaction](#update-an-opportunity-using-an-interaction)
+  * [Create an Affiliation Using an Interaction](#create-an-affiliation-using-an-interaction)
+  * [Update an Affiliation Using an Interaction](#update-an-affiliation-using-an-interaction)
+  * [Add a Campaign Member Using an Interaction](#add-a-campaign-member-using-an-interaction)
 
 # Audience
 This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
