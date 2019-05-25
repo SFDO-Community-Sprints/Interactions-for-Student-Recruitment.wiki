@@ -18,7 +18,7 @@ This chart is one of two representations of the order of the Interactions code.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_Appendix_02.png" width="100%" alt="Interaction Model Flow Chart"/> 
 
-# Interaction Model – Swim Lane Diagram
+# Interaction Model - Swim Lane Diagram
 This chart is one of two representations of the order of the Interactions code.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_Appendix_03.png" width="100%" alt="Interaction Model Swim Lane Diagram"/> 
