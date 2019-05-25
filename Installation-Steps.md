@@ -15,7 +15,7 @@ It is also listed in a GitHub repository, described in the next section.
 1. You should now be able to see the package by going to **Setup > Apps > Installed Packages**
 
 # Using the GitHub Open-Source Code
-The components of the package can also be downloaded from the [GitHub Repository](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment#installation). If the package cannot be installed because you will not be using EDA or there is another issue preventing you from installing it as-is, you can download the open-source files, make adjustments, and install it using a deployment tool like the [force.com IDE](https://developer.salesforce.com/page/Force.com_IDE) or the [force.com Migration Tool](http://force.com/). 
+The components of the package can also be downloaded from the [GitHub Repository](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment#installation). If the package cannot be installed because you will not be using EDA or there is another issue preventing you from installing it as-is, you can download the open-source files, make adjustments, and install it using a deployment tool like the [force.com IDE](https://developer.salesforce.com/page/Force.com_IDE) or the [force.com Migration Tool](https://developer.salesforce.com/docs/atlas.en-us.daas.meta/daas/meta_development.htm). 
 
 **These are the minimum skills needed to install using this method:**
 * Programming experience
