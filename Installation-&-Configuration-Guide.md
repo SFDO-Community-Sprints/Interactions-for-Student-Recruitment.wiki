@@ -86,6 +86,14 @@
   * [Create an Affiliation Using an Interaction](#create-an-affiliation-using-an-interaction)
   * [Update an Affiliation Using an Interaction](#update-an-affiliation-using-an-interaction)
   * [Add a Campaign Member Using an Interaction](#add-a-campaign-member-using-an-interaction)
+* [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix)
+  * [Interactions for Student Recruitment ERD](#interactions-for-student-recruitment-erd)
+  * [Interaction Model - Flow Chart](#interaction-model---flow-chart)
+  * [Interaction Model - Swim Lane Diagram](#interaction-model---swim-lane-diagram)
+  * [Interactions Data Dictionary](#interactions-data-dictionary)
+  * [Interactions for Student Recruitment Unmanaged Package](#interactions-for-student-recruitment-unmanaged-package)
+  * [Interactions for Student Recruitment GitHub repository](#interactions-for-student-recruitment-github-repository)
+  * [Other Resources](#other-resources)
 
 # Audience
 This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
