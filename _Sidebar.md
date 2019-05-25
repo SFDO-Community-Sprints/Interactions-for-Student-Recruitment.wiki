@@ -15,3 +15,4 @@
     * [User Permissions and Security Models](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Permissions-and-Security-Models)
     * [Reports and Dashboards](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Reports-and-Dashboards)
     * [Test Your Configuration](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/test-your-configuration)
+    * [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix)
