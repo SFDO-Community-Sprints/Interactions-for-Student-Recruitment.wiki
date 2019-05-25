@@ -11,3 +11,4 @@
     * [Best Practices - Creating Interactions Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices---Creating-Interactions-Manually)
     * [The Affiliation Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Affiliation-Key)
     * [The Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Opportunity-Key)
+    * [Connect an Additional Object](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Connect-an-Additional-Object)
