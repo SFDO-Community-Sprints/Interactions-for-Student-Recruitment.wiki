@@ -71,6 +71,7 @@
     * [Opportunity Key Formula Field on Interactions](#opportunity-key-formula-field-on-interactions)
     * [Activating Opportunity Key Update Workflow](#activating-opportunity-key-update-workflow)
     * [Updating Opportunity Key and Workflow](#updating-opportunity-key-and-workflow)
+* [Connect an Additional Object](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Connect-an-Additional-Object)
 
 
 # Audience
