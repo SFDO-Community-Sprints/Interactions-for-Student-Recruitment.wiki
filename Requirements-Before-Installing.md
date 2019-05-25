@@ -95,7 +95,7 @@ Interactions for Student Recruitment includes two Opportunity page layouts to he
 
 The record types and sales processes are not included in the package nor are they required, but they are recommended to help you make the most of recruiting in Salesforce. The [LINK HERE] User Guide and other documentation assumes you will complete these steps.
 
-Follow the steps in the following sub-sections to configure these customizations based on our best practices. Otherwise, skip to the [LINK HERE] Installation Steps section.
+Follow the steps in the following sub-sections to configure these customizations based on our best practices. Otherwise, skip to the [Installation Steps](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps) section.
 
 ## Add Opportunity Stage Values
 The below Stage values are suggested as a starting point, but you can set these to be any value to meet your own recruitment and application processes. The important thing is to have Stage values for inquiries and applicants so you can create the Sales Processes in the next step.
