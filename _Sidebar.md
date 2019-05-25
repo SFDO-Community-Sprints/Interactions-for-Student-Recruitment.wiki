@@ -7,3 +7,5 @@
     * [Installation Steps](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps)
     * [Requirements After Installing](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing)
     * [Navigating the Interactions App](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Navigating-the-Interactions-App)
+    * [Best Practices - Creating Interactions via Integrations](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-via-Integrations)
+    * [Best Practices - Creating Interactions Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-Manually)
