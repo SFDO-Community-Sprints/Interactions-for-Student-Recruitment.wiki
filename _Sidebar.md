@@ -9,5 +9,5 @@
     * [Navigating the Interactions App](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Navigating-the-Interactions-App)
     * [Best Practices - Creating Interactions via Integrations](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-via-Integrations)
     * [Best Practices - Creating Interactions Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-Manually)
-    * [Affiliation Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Affiliation-Key)
+    * [The Affiliation Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Affiliation-Key)
     * [The Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Opportunity-Key)
