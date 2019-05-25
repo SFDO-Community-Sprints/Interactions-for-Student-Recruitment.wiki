@@ -33,7 +33,7 @@ Each action has a different layout with fields tailored to the use case of the o
 ***
 
 # Lead Interaction Action
-The Lead action defaults fields from the Lead that have values, except for picklist fields, which are not supported. The Lead action can be launched from the Lead using the “New Interaction” button in the top right of the record. See the [LINK HERE] Updating Lead Layouts section if you do not see this button.
+The Lead action defaults fields from the Lead that have values, except for picklist fields, which are not supported. The Lead action can be launched from the Lead using the “New Interaction” button in the top right of the record. See the [Update Lead Layouts](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#update-lead-layouts) section if you do not see this button.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_03.png" width="90%" alt="Lead Interaction Action 1"/><br>
 
@@ -50,7 +50,7 @@ Vote on [this Idea](https://success.salesforce.com/ideaView?id=08730000000Df0HAA
 # Contact Interaction Action
 The Contact action defaults fields from the Contact that have values, except for picklist fields, which are not supported. 
 
-The Contact action can be launched from the Contact using the **New Interaction** button on the top right of the record. See [LINK HERE] Updating Contact Layouts if you do not see this button.
+The Contact action can be launched from the Contact using the **New Interaction** button on the top right of the record. See [Update Contact Layouts](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#update-contact-layouts) if you do not see this button.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_05.png" width="90%" alt="Contact Interaction Action 1"/><br>
 
@@ -73,7 +73,7 @@ The Global custom action includes the same fields as the Lead and Contact custom
 # Opportunity Interaction Action
 The Opportunity action defaults fields from the Opportunity and associated Contact that have values, except for picklist fields, which are not supported. Many of the Contact fields are defaulted and not displayed to provide a more streamlined experience, as mentioned in the Best Practice Mega-Nugget above. If users need to verify or update Contact fields, the Contact-specific action should be used instead. 
 
-The Opportunity action can be launched from the Opportunity using the **New Interaction** button on the top right of the record. See the [LINK HERE] Update Object Page Layouts section if you are using an Opportunity page layout that was not included in the package and do not see the button.
+The Opportunity action can be launched from the Opportunity using the **New Interaction** button on the top right of the record. See the [Update Object Page Layouts](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#update-object-page-layouts) section if you are using an Opportunity page layout that was not included in the package and do not see the button.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_07.png" width="90%" alt="Opportunity Interaction Action 1"/><br>
 
@@ -82,7 +82,7 @@ The Opportunity fields defaulted and displayed in the action for the initial pac
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_08.png" width="50%" alt="Opportunity Interaction Action 2"/><br>
 
 # Campaign Interaction Action
-The Campaign action can be launched from the Campaign using the **New Interaction** button on the top right of the record. See the [LINK HERE] Updating Campaign Layouts section if you do not see this button.
+The Campaign action can be launched from the Campaign using the **New Interaction** button on the top right of the record. See the [Update Campaign Layouts](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#update-campaign-layouts) section if you do not see this button.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_09.png" width="90%" alt="Campaign Interaction Action 1"/><br>
 
@@ -95,7 +95,7 @@ The Global Interaction Action can be used to create an Interaction from any scre
 
 **Users should complete the following steps to use this action:**
 * Search for an existing Contact using the global search bar
-* If no existing Contact can be found, click the Global Action menu and select **New Interaction**. See [LINK HERE] Navigating the Interactions App if you do not see this button.
+* If no existing Contact can be found, click the Global Action menu and select **New Interaction**. See [Navigating the Interactions App](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Navigating-the-Interactions-App) if you do not see this button.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_11.png" width="90%" alt="Global Interaction Action 1"/><br>
 
