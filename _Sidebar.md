@@ -12,4 +12,4 @@
     * [The Affiliation Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Affiliation-Key)
     * [The Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Opportunity-Key)
     * [Connect an Additional Object](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Connect-an-Additional-Object)
-  * [User Permissions and Security Models](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Permissions-and-Security-Models)
+    * [User Permissions and Security Models](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Permissions-and-Security-Models)
