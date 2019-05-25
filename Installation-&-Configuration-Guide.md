@@ -48,6 +48,22 @@
 * [Navigating the Interactions App](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Navigating-the-Interactions-App)
   * [Using a Different App](#using-a-different-app)
     * [Add the Custom Global Action](#add-the-custom-global-action)
+* [Best Practices - Creating Interactions via Integrations](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-via-Integrations)
+  * [Interaction Sources](#interaction-sources)
+    * [Using Interaction Source with Lead Source and Campaigns](#using-interaction-source-with-lead-source-and-campaigns)
+    * [Using Interaction Source with Interaction Mappings](#using-interaction-source-with-interaction-mappings)
+    * [Adding Interaction Source Values](#adding-interaction-source-values)
+  * [Loading with an Integration Tool](#loading-with-an-integration-tool)
+* [Best Practices - Creating Interactions Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices-Creating-Interactions-Manually)
+  * [Overview of Custom Actions](#overview-of-custom-actions)
+  * [Lead Interaction Action](#lead-interaction-action)
+  * [Contact Interaction Action](#contact-interaction-action)
+  * [Opportunity Interaction Action](#opportunity-interaction-action)
+  * [Campaign Interaction Action](#campaign-interaction-action)
+  * [Global Interaction Action](#global-interaction-action)
+  * [Customizing Action Layouts](#customizing-action-layouts)
+
+
 
 # Audience
 This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
