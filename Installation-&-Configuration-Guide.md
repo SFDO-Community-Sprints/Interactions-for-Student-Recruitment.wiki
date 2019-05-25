@@ -62,6 +62,10 @@
   * [Campaign Interaction Action](#campaign-interaction-action)
   * [Global Interaction Action](#global-interaction-action)
   * [Customizing Action Layouts](#customizing-action-layouts)
+* [Affiliation Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Affiliation-Key)
+  * [The Affiliation Key Out-of-the-Box](#the-affiliation-key-out-of-the-box)
+    * [Affiliation Key Formula Field and Workflow Rule](#affiliation-key-formula-field-and-workflow-rule)
+    * [Updating Affiliation Key and Workflow](#updating-affiliation-key-and-workflow)
 
 
 
