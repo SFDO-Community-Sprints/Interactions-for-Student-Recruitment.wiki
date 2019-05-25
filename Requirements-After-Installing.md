@@ -28,7 +28,7 @@ Interaction Mappings also supports mapping fields from Leads to Interactions whe
 An Interaction Mapping record must be created for every source-to-target field mapping desired. An Excel file containing suggested Interaction Mapping records (as well as other sample data) has been created for the package based on the included fields.
 
 **Follow these steps to import these records using the Data Import Wizard:**
-1. Download the Interactions [Sample Data Excel file](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Sample Data - Interactions for Student Recruitment.xlsx)
+1. Download the Interactions [Sample Data Excel file](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Sample%20Data%20-%20Interactions%20for%20Student%20Recruitment.xlsx)
 2. Open the file and create a separate CSV file with the Sample Interaction Mappings sheet of the Excel file
 3. Enable Middle Name or remove the Middle Name row from the file. To turn on Middle Name, see [Enable Customizable Person Names using the Middle Name and Suffix fields](https://help.salesforce.com/articleView?id=000199209&type=1)
 4. Go to **Setup > Data > Data Import Wizard**
@@ -59,7 +59,7 @@ Interaction fields can be mapped to fields on Leads, Contacts, Accounts, Affilia
 11. Include **additional functionality** like “Insert Nulls” or “Skip Mapping” as applicable
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For more on Interaction Mapping advanced functionality, see the [LINK HERE] Configure Interaction Mapping Features section of this  guide and/or see the [LINK HERE] Technical Implementation Guide
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For more on Interaction Mapping advanced functionality, see the [Configure Interaction Mapping Features](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#configure-interaction-mapping-features) section of this  guide and/or see the [LINK HERE] Technical Implementation Guide
 ***
 
 ## Interaction Mapping Errors
@@ -75,7 +75,7 @@ Interaction Mapping records contain two fields to enable additional functionalit
 |Interaction Mapping Field|Description|
 |-------------------------|-----------|
 |Insert Null|A checkbox indicating that if the source field listed on the mapping record is blank, it should overwrite the target field listed with a blank value. Primarily used for Checkbox fields.|
-|Skip Mapping|A multi-select picklist listing possible Interaction Source values. If an Interaction record has an Interaction Source matching any of the selected values on the mapping record, the target field listed on the mapping record will not be written over by the value on the source field. For an example, see [LINK HERE]Using Interaction Source with Interaction Mappings.|
+|Skip Mapping|A multi-select picklist listing possible Interaction Source values. If an Interaction record has an Interaction Source matching any of the selected values on the mapping record, the target field listed on the mapping record will not be written over by the value on the source field. For an example, see [Using Interaction Source with Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices---Creating-Interactions-via-Integrations#using-interaction-source-with-interaction-mappings).|
 
 # Update Picklist Values
 The package includes new picklists, multi-select picklists and values pushed into standard picklist fields. The values in those fields will need to be added to any record types not included with the package. For example, if your org has its own Opportunity record types and you want to use the Admit Type field, you will need to add the values for Admit Type to each of your record types.
@@ -91,7 +91,7 @@ The package includes new picklists, multi-select picklists and values pushed int
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Use these same steps to edit the picklist options for other objects by going to **Setup > Object Manager > [Object] > Record Types**
 ***
 
-See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a complete list of the picklist fields added with the package as well as the values added to existing picklists.
+See the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a complete list of the picklist fields added with the package as well as the values added to existing picklists.
 
 # Create Duplicate and Matching Rules
 The Interaction process finds matching records in Salesforce by relying on system errors generated by Duplicate Rules and their Matching Rules. These errors include the Salesforce ID of the record found, and the Interaction process uses that ID to merge or update records. See the Duplicate Matching section of the [LINK HERE] Technical Implementation Guide for more information about the code.
@@ -185,7 +185,7 @@ To ensure the Duplicate Rules work as expected, any custom fields included in Du
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_05.png" width="60%" alt="Lead Standard Mappings"/><br>
 
 # Activate Workflow Rules
-The Interactions package includes several Workflow Rules that should be activated after installation. For a complete list of the delivered rules and their field updates, see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data Dictionary - Interactions for Student Recruitment.xlsx).
+The Interactions package includes several Workflow Rules that should be activated after installation. For a complete list of the delivered rules and their field updates, see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
 
 **To activate a Workflow Rule, follow the steps below:**
 1. Go to **Setup > Process Automation > Workflow Rules**
@@ -212,7 +212,7 @@ The package also includes new fields and related lists you will want to add to y
 
 To take full advantage of the new functionality, these Actions need to be added to the page layouts of these objects (except for Opportunity layouts, these come out-of-the-box with the custom Actions). For this reason, we recommend at least completing the steps for adding the new custom Actions to these page layouts.
 
-We talk more about using these Actions in [LINK HERE] Best Practices - Creating Interactions Manually.
+We talk more about using these Actions in [Best Practices - Creating Interactions Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices---Creating-Interactions-Manually).
 
 ## Update Lead Layouts:
 1. Go to **Setup > Object Manager > Lead > Page Layouts**
@@ -233,7 +233,7 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_12.png" width="60%" alt="Update Lead Layouts 6"/><br>
 8. Consider removing the **New** button in the Interactions Related List options to ensure users create Interactions with the Actions you added in step 5.<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_13.png" width="40%" alt="Update Lead Layouts 7"/><br>
-9. Drag any new fields to their desired position on the Lead layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
+9. Drag any new fields to their desired position on the Lead layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_14.png" width="80%" alt="Update Lead Layouts 8"/><br>
 10. Click **Save**
 
@@ -252,7 +252,7 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 8. Click **Save**
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
 ***
 
 ## Update Campaign Layouts:
@@ -270,11 +270,11 @@ We talk more about using these Actions in [LINK HERE] Best Practices - Creating 
 8. Click **Save**
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For a comprehensive list of the fields added by the package, please see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
 ***
 
 ## Update Campaign Member Layouts:
 1. Go to **Setup > Object Manager > Campaign Member > Page Layouts**
 2. Open the page layout(s) you want to update by clicking on the name
-3. Drag any new fields to their desired position on the Campaign Member layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment/blob/master/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
+3. Drag any new fields to their desired position on the Campaign Member layout from Fields in the left of the palette. See the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of fields added through the package.<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_RequirementsAfterInstalling_19.png" width="80%" alt="Update Campaign Member Layouts 1"/><br>
