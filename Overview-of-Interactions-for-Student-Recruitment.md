@@ -24,7 +24,7 @@ For a complete list of all the fields included in the package (for all objects) 
 **Constituent ID**
 * Added to both the Lead and Contact objects
 * An ID field for integration or manual data loading purposes
-* It can also be used in Duplicate Matching rules (see [LINK HERE] Create Duplicate and Matching Rules)
+* It can also be used in Duplicate Matching rules (see [Create Duplicate and Matching Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#create-duplicate-and-matching-rules))
 * Not delivered on either object as unique or as an external ID field, but it can be configured that way after installing
 
 ## Opportunities
@@ -40,7 +40,7 @@ For a complete list of all the fields included in the package (for all objects) 
 * A calculated text field that is used to determine whether an Interaction will create a new Opportunity or update an existing Opportunity record
 * Built out-of-the-box using the Contact’s 18-digit ID, Career, Term’s 18-digit ID, and Plan’s 18-digit ID (if applicable) to ensure it is unique and supports both a centralized and decentralized business process
 * Delivered as a unique external ID field
-* Learn more about this field in [LINK HERE] The Opportunity Key section
+* Learn more about this field in [The Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/The-Opportunity-Key) section
 
 ## Campaigns and Campaign Members
 **Campaign Key**
@@ -78,10 +78,10 @@ Depending on other data provided on the Interaction (e.g. Recruitment Interest a
 
 We have included two Interaction models in the documentation to demonstrate when and which records are being created or updated when a new Interaction record is saved, including the other objects and processes involved (such as Duplicate Management and Lead Conversion). 
 
-These models can be found in the [LINK HERE] User Guide and on the [LINK HERE] Appendix page of this guide. Take a moment to review the models if you have not seen them already.
+These models can be found in the [LINK HERE] User Guide and on the [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Appendix) page of this guide. Take a moment to review the models if you have not seen them already.
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** We discuss best practices for setting up Duplicate Management and how it comes out-of-the-box in the Create Duplicate and Matching Rules section later on.[LINK HERE]
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** We discuss best practices for setting up Duplicate Management and how it comes out-of-the-box in the [Create Duplicate and Matching Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#create-duplicate-and-matching-rules) section later on.
 ***
 
 # Apex Classes and Other Metadata
