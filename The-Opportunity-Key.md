@@ -22,6 +22,9 @@ If this setup matches your recruitment business processes, there is no need to m
 ## Activating Opportunity Key Update Workflow
 The Opportunity: Update Opportunity Key workflow rule runs every time an Opportunity record is edited and the Opportunity Key field is not equal to the expected value based on the Career field on the Academic Interest (or Recruitment Interest if Academic Interest is blank). This is important if your organization allows users to update or create Opportunities outside the Interactions process.
 
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_TheOpportunityKey_01.jpg" width="80%" alt="The Opportunity Key"/>
+
+
 **You will need to activate this rule after installing the package:**
 1. Go to **Setup > Process Automation > Workflow Actions > Workflow Rules**
 2. Open the “Opportunity: Update Opportunity Key” workflow rule by clicking on the name
