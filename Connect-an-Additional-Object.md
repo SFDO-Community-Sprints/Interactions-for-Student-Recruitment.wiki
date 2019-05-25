@@ -2,7 +2,7 @@ It is possible to add functionality to the Interactions process by connecting an
 
 **Please keep the following in mind when considering adding processes to the Apex code:**
 * Additional processes add API Calls and could slow down processing times when importing or manually creating Interactions. Always follow Salesforce Best Practices to reduce the impact and avoid hitting limits. See the [Trigger and Bulk Request Best Practices](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_bestpract.htm) and [Execution Governors and Limits](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm) Developer Guide articles for additional information.
-* Salesforce requires unit tests that cover a minimum of 75% of the code before it can be deployed in Production, but a higher percentage is preferred. Consider the best practices outlined in the [How to Write Good Unit Tests](https://developer.salesforce.com/page/How_to_Write_Good_Unit_Tests) Apex Developer Guide article.
+* Salesforce requires unit tests that cover a minimum of 75% of the code before it can be deployed in Production, but a higher percentage is preferred. Consider the best practices outlined in the [How to Write Good Unit Tests](https://developer.salesforce.com/index.php?title=How_to_Write_Good_Unit_Tests&oldid=28319) Apex Developer Guide article.
 
 **Here are the required steps:**
 1. Log into a sandbox environment (Apex cannot be edited directly in Production)
@@ -27,4 +27,4 @@ For more information about developing in Apex, review the following Salesforce r
 * [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dev_guide.htm)
 * [Trigger and Bulk Request Best Practices](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_bestpract.htm)
 * [Execution Governors and Limits](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm)
-* [How to Write Good Unit Tests](https://developer.salesforce.com/page/How_to_Write_Good_Unit_Tests)
+* [How to Write Good Unit Tests](https://developer.salesforce.com/index.php?title=How_to_Write_Good_Unit_Tests&oldid=28319)
