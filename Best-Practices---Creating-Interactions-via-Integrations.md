@@ -18,7 +18,7 @@ Interaction Source is a field on Interactions that tracks the method used to cre
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/Install_BestPractices_01.png" width="60%" alt="Interaction Sources 1"/><br>
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** You can [LINK HERE] add your own values to match your business processes, but remember to add them to both Interaction Source on Interactions and Skip Mapping on Interaction Mappings.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** You can [add your own values](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Best-Practices---Creating-Interactions-via-Integrations#adding-interaction-source-values) to match your business processes, but remember to add them to both Interaction Source on Interactions and Skip Mapping on Interaction Mappings.
 ***
 
 ## Using Interaction Source with Lead Source and Campaigns
