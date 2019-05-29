@@ -1,3 +1,3 @@
  * [Home](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki)
-  * [Package Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Package-Overview)
+  * [Project Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Project-Overview)
   * [Installation & Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
