@@ -11,7 +11,6 @@ This document is intended for System Administrators and Developers to successful
 
 # Table of Contents
 
-* [Audience](#audience)
 * [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
 * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
   * [Custom Fields on Standard Objects](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment#custom-fields-on-standard-objects)
