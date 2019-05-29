@@ -1,4 +1,4 @@
-Welcome to the Interactions-for-Student-Recruitment wiki! The following pages have been organized into documents and sub-pages within those documents. The custom sidebar on the right shows just the home page for each document.
+Welcome to the Interactions-for-Student-Recruitment wiki! The following pages have been organized into documents and sub-pages within those documents. The custom sidebar on the right shows just the home page for each document. Each document home page contains a detailed table of contents to help you find the section you are interested in.
 
  * [Home](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki)
   * [Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview)
