@@ -1,3 +1,16 @@
+
+# Audience
+This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
+
+**List of skills needed:**
+* Install packages
+* Manage applications
+* Manage object fields and relationships
+* Manage record types
+* Understanding of Salesforce Duplicate Management
+
+# Table of Contents
+
 * [Audience](#audience)
 * [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
 * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
@@ -94,13 +107,3 @@
   * [Interactions for Student Recruitment Unmanaged Package](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix#interactions-for-student-recruitment-unmanaged-package)
   * [Interactions for Student Recruitment GitHub repository](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix#interactions-for-student-recruitment-github-repository)
   * [Other Resources](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix#other-resources)
-
-# Audience
-This document is intended for System Administrators and Developers to successfully implement Interactions for Student Recruitment. Review the list of basic administrator skills needed to install and configure the package. If you are unsure of some of the tasks, consider completing the [Admin Beginner](https://trailhead.salesforce.com/trails/force_com_admin_beginner) trail in Trailhead and reviewing Salesforce’s other documentation.
-
-**List of skills needed:**
-* Install packages
-* Manage applications
-* Manage object fields and relationships
-* Manage record types
-* Understanding of Salesforce Duplicate Management
