@@ -1,7 +1,7 @@
 Welcome to the Interactions-for-Student-Recruitment wiki! Our documents and guides have been organized into pages and sub-pages. The custom sidebar on the right shows just the home page for each document. Each document home page contains a detailed table of contents to help you find the section you are interested in.
 
 * [Project Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Project-Overview)
-* [Implementation Facts](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Implementation-FAQs)
+* [Implementation FAQs](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Implementation-FAQs)
 * [Installation & Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
   * [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
   * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
@@ -18,3 +18,4 @@ Welcome to the Interactions-for-Student-Recruitment wiki! Our documents and guid
   * [Reports and Dashboards](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Reports-and-Dashboards)
   * [Test Your Configuration](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/test-your-configuration)
   * [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/appendix)
+* [Discovery](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Discovery)
