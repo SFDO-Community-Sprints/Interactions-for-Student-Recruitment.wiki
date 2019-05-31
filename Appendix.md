@@ -33,8 +33,8 @@ The links for the downloadable, unmanaged package are located in the [GitHub Rep
 The GitHub repository, containing all documentation and custom code associated with Interactions for Student Recruitment, can be found [here](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment).
 
 # Other Resources
-* [LINK HERE] User Guide
-* [LINK HERE] Technical Implementation Guide
+* [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
+* [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
 * [EDA Documentation](https://powerofus.force.com/articles/Resource/Higher-Education-Data-Architecture-HEDA-Documentation)
 * [Power of Us Hub Chatter Group](https://powerofus.force.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9800000008jcN)
 
