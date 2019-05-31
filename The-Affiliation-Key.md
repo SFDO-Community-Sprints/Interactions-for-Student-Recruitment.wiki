@@ -4,7 +4,7 @@
 
 The Affiliation Key fields on both the Interactions and Affiliations objects as well as the Affiliation: Update Upsert Key workflow rule work together to determine when a new Affiliation is created or an existing Affiliation is updated. The Affiliation Key and the corresponding workflow rule can also be customized to better suit your business practices.
 
-For a more technical explanation of how the Interaction’s code uses Affiliation Keys, see “Affiliation Creation” and “Affiliation Update” in the [LINK HERE] Technical Implementation Guide.
+For a more technical explanation of how the Interaction’s code uses Affiliation Keys, see “Affiliation Creation” and “Affiliation Update” in the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide).
 
 # The Affiliation Key Out-of-the-Box
 On the Interactions object, there is a formula field called Affiliation Key. There is also a workflow rule and field update that sets the Upsert Key field on the Affiliations object. The Affiliation Key formula field along with the workflow rule allow the Interactions Processor to determine whether to create new Affiliations or edit existing Affiliations.
@@ -40,5 +40,5 @@ You may want to update how Affiliations are matched to better fit your business 
 4. Test your new configuration
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** After installing the package or making updates to the workflow rule, remember to Activate the rule so it runs as expected. See the [LINK HERE] Activate Workflow Rules section to learn how.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** After installing the package or making updates to the workflow rule, remember to Activate the rule so it runs as expected. See the [Activate Workflow Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Activate-Workflow-Rules) section to learn how.
 ***
