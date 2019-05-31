@@ -1,9 +1,9 @@
 # Table of Contents
 - [General FAQs](#general-faqs)
   * [Does Interactions work with Lightning?](#does-interactions-work-with-lightning)
-  * [I know Interactions works with EDA, but is EDA required?](#i-know-interactions-works-with-eda--but-is-eda-required)
+  * [I know Interactions works with EDA, but is EDA required?](#i-know-interactions-works-with-eda-but-is-eda-required)
   * [Does Interactions work with Person Accounts?](#does-interactions-work-with-person-accounts)
-  * [Our Salesforce org is highly-customized with objects, packages, apps, and code. Can we use Interactions?](#our-salesforce-org-is-highly-customized-with-objects--packages--apps--and-code-can-we-use-interactions)
+  * [Our Salesforce org is highly-customized with objects, packages, apps, and code. Can we use Interactions?](#our-salesforce-org-is-highly-customized-with-objects-packages-apps-and-code-can-we-use-interactions)
 - [Installation and Setup FAQs](#installation-and-setup-faqs)
   * [How do I install Interactions?](#how-do-i-install-interactions)
   * [Can I Install Interactions in a Developer or Sandbox org?](#can-i-install-interactions-in-a-developer-or-sandbox-org)
