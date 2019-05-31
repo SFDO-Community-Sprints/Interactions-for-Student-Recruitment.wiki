@@ -12,10 +12,10 @@ No more tracking prospects on spreadsheets and post-it notes, or wondering which
 
 The Interactions custom object, the centerpiece of this package, serves as a staging table that automates the matching and creation of records specifically built for student recruitment. Whether Interactions are created through an integration or manually, the results are the same: existing records are updated and new records are created by simply logging a single Interaction!
 
-We strongly recommend you review the [LINK HERE] User Guide if you haven’t already. The User Guide shows how the standard and custom objects used in the package work together and uses real-world examples to demonstrate how automation can help recruiters at your university.
+We strongly recommend you review the [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide) if you haven’t already. The User Guide shows how the standard and custom objects used in the package work together and uses real-world examples to demonstrate how automation can help recruiters at your university.
 
 # Custom Fields on Standard Objects
-It is important to note the new fields on Salesforce Standard objects before installing Interactions for Student Recruitment. Refer to the [LINK HERE] “Overview of the Interactions Package” and “Standard Objects Used” sections on the User Guide page of this wiki for information on each standard object with notes on the new custom fields. 
+It is important to note the new fields on Salesforce Standard objects before installing Interactions for Student Recruitment. Refer to the [Overview of the Interactions Package](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/What-is-Interactions-for-Student-Recruitment#overview-of-the-interactions-package) section of the User Guide for information on each standard object with notes on the new custom fields. 
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** This section will only touch on fields that are especially important to understand as an administrator.<br><br>
 For a complete list of all the fields included in the package (for all objects) including their help text, values for picklist fields and much more, see the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx).
@@ -78,11 +78,11 @@ Depending on other data provided on the Interaction (e.g. Recruitment Interest a
 
 We have included two Interaction models in the documentation to demonstrate when and which records are being created or updated when a new Interaction record is saved, including the other objects and processes involved (such as Duplicate Management and Lead Conversion). 
 
-These models can be found in the [LINK HERE] User Guide and on the [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Appendix) page of this guide. Take a moment to review the models if you have not seen them already.
+These models can be found in the [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide) and on the [Appendix](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Appendix) page of this guide. Take a moment to review the models if you have not seen them already.
 
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** We discuss best practices for setting up Duplicate Management and how it comes out-of-the-box in the [Create Duplicate and Matching Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#create-duplicate-and-matching-rules) section later on.
 ***
 
 # Apex Classes and Other Metadata
-A list of all Apex Classes and Triggers as well as all other metadata components included in Interactions for Student Recruitment are available in the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx). Visit the [LINK HERE] Technical Implementation Guide for additional information on how the code functions and tips on customization.
+A list of all Apex Classes and Triggers as well as all other metadata components included in Interactions for Student Recruitment are available in the [Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx). Visit the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) for additional information on how the code functions and tips on customization.
