@@ -1,15 +1,6 @@
 # Table of Contents
 - [Apex Classes](#apex-classes)
-  * [INT_InteractionMappingService](#intinteractionmappingservice)
-  * [INT_InteractionMappingService_TEST](#int-interactionmappingservice-test)
-  * [INT_InteractionProcessor](#int-interactionprocessor)
-  * [INT_InteractionProcessor_TEST](#int-interactionprocessor-test)
-  * [INT_OpportunityContactRoleHandler](#int-opportunitycontactrolehandler)
-  * [INT_OpportunityContactRoleHandler_TEST](#int-opportunitycontactrolehandler-test)
-  * [INT_TestDataFactory](#int-testdatafactory)
 - [Apex Triggers](#apex-triggers)
-  * [INT_Interaction.trigger](#int-interactiontrigger)
-  * [INT_InteractionMapping.trigger](#int-interactionmappingtrigger)
 - [Custom Objects](#custom-objects)
 
 # Apex Classes
