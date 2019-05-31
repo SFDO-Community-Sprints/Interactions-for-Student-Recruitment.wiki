@@ -20,7 +20,7 @@ Interactions for Student Recruitment requires an Enterprise or Unlimited edition
 # Install the Education Data Architecture (EDA)
 Interactions for Student Recruitment uses the Education Data Architecture (EDA) and references it in the Interactions Processor code. Therefore, to simply install the package from the link above, you must have EDA installed in your org first. See the [Install and Configure EDA](https://powerofus.force.com/articles/Resource/Install-and-Configure-the-Higher-Education-Data-Architecture-HEDA) Knowledge Article for step-by-step instructions on installing EDA.
 
-Although EDA is required to install the package, the components of the package are also available as open-source code through GitHub. The repository for Interactions for Student Recruitment is [here](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment). You will need a developer who is familiar with Apex code and implementing open-source solutions to go this route. See the [LINK HERE] Technical Implementation Guide for more information about the code.
+Although EDA is required to install the package, the components of the package are also available as open-source code through GitHub. The repository for Interactions for Student Recruitment is [here](https://github.com/SalesforceFoundation/Interactions-for-Student-Recruitment). You will need a developer who is familiar with Apex code and implementing open-source solutions to go this route. See the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) for more information about the code.
 
 # Installer Permissions for Interactions
 The user who installs Interactions for Student Recruitment must have certain permissions, which are typically already part of the System Administrator profile. If a non-administrator needs these permissions, enable them using either profiles or permission sets.
@@ -56,7 +56,7 @@ The package includes lookup fields that may create multiple relationships betwee
 
 The Object column describes where the lookup field was built. The Related Object is what the lookup field is connected to. The Related List Label references the related list that appears on the Related Object. Most of the table references Academic Interests vs Recruitment Interests, which are both a type of record from the new Plan object.
 
-See the [LINK HERE] User Guide for more information about this object.
+See the [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide) for more information about this object.
 
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The ability to differentiate these fields and relationships will be especially important for reporting as well as UI configuration, such as editing page layouts.
@@ -93,7 +93,7 @@ For Campaign Influence and other types of Campaign and Opportunity reporting to 
 # Creating Opportunity Record Types, Stages, and Sales Processes (recommended)
 Interactions for Student Recruitment includes two Opportunity page layouts to help you track separate recruitment and application processes and switch between the two. These page layouts and business processes are meant to be assigned to two record types, which are in turn related to two sales processes.
 
-The record types and sales processes are not included in the package nor are they required, but they are recommended to help you make the most of recruiting in Salesforce. The [LINK HERE] User Guide and other documentation assumes you will complete these steps.
+The record types and sales processes are not included in the package nor are they required, but they are recommended to help you make the most of recruiting in Salesforce. The [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide) and other documentation assumes you will complete these steps.
 
 Follow the steps in the following sub-sections to configure these customizations based on our best practices. Otherwise, skip to the [Installation Steps](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-Steps) section.
 
