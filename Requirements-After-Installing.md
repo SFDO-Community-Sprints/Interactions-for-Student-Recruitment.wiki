@@ -166,7 +166,7 @@ If you already have a Lead Duplicate Rule or Contact Duplicate rule setup to Blo
 4. Click **Save** and then **Activate** the Duplicate Rule
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** See the [Duplicate Matching](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Matching)section of the Technical Implementation Guide for more information about how the Interactions Processor uses these matching and duplicate rules.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** See the [Duplicate Matching](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Matching) section of the Technical Implementation Guide for more information about how the Interactions Processor uses these matching and duplicate rules.
 ***
 
 # Update Lead to Contact Standard Field Mapping
