@@ -3,7 +3,7 @@
   * [Activating Opportunity Key Update Workflow](#activating-opportunity-key-update-workflow)
   * [Updating Opportunity Key and Workflow](#updating-opportunity-key-and-workflow)
 
-Like Affiliation Key, the Opportunity Key field on Interactions and Opportunities and the Opportunity Key Workflow Rule work together to control how the Interactions code matches on and updates Opportunities. For a full explanation of the Opportunity Key and how to fit it into your recruitment model, see “Opportunities for Recruitment” in the [LINK HERE] User Guide. For a more technical explanation of how the Interaction’s code uses Opportunity Keys, see “Matching with Opportunity Key” in the [LINK HERE] Technical Implementation Guide.
+Like Affiliation Key, the Opportunity Key field on Interactions and Opportunities and the Opportunity Key Workflow Rule work together to control how the Interactions code matches on and updates Opportunities. For a full explanation of the Opportunity Key and how to fit it into your recruitment model, see “Opportunities for Recruitment” in the [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide). For a more technical explanation of how the Interaction’s code uses Opportunity Keys, see “Matching with Opportunity Key” in the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide).
 
 # The Opportunity Key Out-of-the-Box
 The Opportunity Key formula field on Interactions along with a workflow rule and field update allow the Interactions process to match on Opportunities for both a centralized (one Opportunity per Career and Term) and decentralized (one Opportunity per Career, Interest, and Term) recruitment model. 
