@@ -40,5 +40,5 @@ You may want to update how Affiliations are matched to better fit your business 
 4. Test your new configuration
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** After installing the package or making updates to the workflow rule, remember to Activate the rule so it runs as expected. See the [Activate Workflow Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Activate-Workflow-Rules) section to learn how.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** After installing the package or making updates to the workflow rule, remember to Activate the rule so it runs as expected. See the [Activate Workflow Rules](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Requirements-After-Installing#activate-workflow-rules) section to learn how.
 ***
