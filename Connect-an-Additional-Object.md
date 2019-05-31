@@ -12,7 +12,7 @@ It is possible to add functionality to the Interactions process by connecting an
 5. Update the Apex code with the additional processes
 6. Update the Apex test code with additional tests
 7. Update the Target Object API Name picklist on Interaction Mappings to include the API Name for the new object
-8. Create Interaction Mapping records for the fields added. See the “Interaction Mappings” section of the [LINK HERE] Technical Implementation Guide for more information
+8. Create Interaction Mapping records for the fields added. See the [Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interaction-Mappings) section of the Technical Implementation Guide for more information
 
 For more information about developing in Apex, review the following Salesforce resources:
 
