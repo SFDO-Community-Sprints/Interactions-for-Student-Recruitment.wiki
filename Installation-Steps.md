@@ -24,5 +24,5 @@ The components of the package can also be downloaded from the [GitHub Repository
 * Experience using Eclipse (for the Force.com IDE) or ANT (for the Force.com Migration Tool)
 
 ***
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Changing the source code before deploying it could break certain functionality. Please read the [LINK HERE] Technical Implementation Guide and EDA documentation to make sure you have a clear understanding of what this package does and how your changes could affect it.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Changing the source code before deploying it could break certain functionality. Please read the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) and EDA documentation to make sure you have a clear understanding of what this package does and how your changes could affect it.
 ***
