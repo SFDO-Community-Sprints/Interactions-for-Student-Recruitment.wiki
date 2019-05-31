@@ -2,6 +2,11 @@ Welcome to the Interactions-for-Student-Recruitment wiki! Our documents and guid
 
 * [Project Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Project-Overview)
 * [Implementation FAQs](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Implementation-FAQs)
+* [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
+  * [What is Interactions for Recruitment?](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/What-Is-Interactions-for-Recruitment)
+  * [In-Depth Features Dive](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/In-Depth-Features-Dive)
+  * [Campaign and Affiliation Considerations](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Campaign-and-Affiliation-Considerations)
+  * [Frequently Asked Questions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Frequently-Asked-Questions)
 * [Installation & Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
   * [About the Lightning Experience Interface](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/About-the-Lightning-Experience-Interface)
   * [Overview of Interactions for Student Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment)
