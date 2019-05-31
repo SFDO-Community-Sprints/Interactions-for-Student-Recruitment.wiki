@@ -1,3 +1,13 @@
+# Table of Contents
+- [What is the Interactions for Student Recruitment Project?](#what-is-the-interactions-for-student-recruitment-project)
+- [What are interactions?](#what-are-interactions)
+- [Are Interactions a part of EDA?](#are-interactions-a-part-of-eda)
+- [Is EDA required for the Interactions package?](#is-eda-required-for-the-interactions-package)
+- [Does the package work with Lightning?](#does-the-package-work-with-lightning)
+- [How customizable is the package?](#how-customizable-is-the-package)
+- [Can I use the package in a highly-customized org with multiple apps and custom code?](#can-i-use-the-package-in-a-highly-customized-org-with-multiple-apps-and-custom-code)
+- [How can I get more involved with the development of this project?](#how-can-i-get-more-involved-with-the-development-of-this-project)
+
 # What is the Interactions for Student Recruitment Project?
 It all started with University of Miami (UM)’s vision to take the lessons they learned and solutions they built with partners to help other universities recruit in Salesforce. UM was awarded a Salesforce.org technology innovation grant in 2016 to package an open source solution that extends the Education Data Architecture (EDA) for student recruitment. The grant project also includes technical, implementation, user and learning guides as well as other helpful resources. Many groups have been involved in this project, including Salesforce.org, higher education partners, and other higher education institutions. We welcome your feedback and participation, join our Chatter Group ([Interactions Community Project](https://powerofus.force.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9800000008jcN)) and get involved!
 
