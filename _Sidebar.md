@@ -3,4 +3,5 @@
   * [Implementation FAQs](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Implementation-FAQs)  
   * [User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
   * [Installation & Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
+  * [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
   * [Discovery](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Discovery)
