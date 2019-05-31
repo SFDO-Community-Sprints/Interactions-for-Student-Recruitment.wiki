@@ -1,6 +1,6 @@
 # Table of Contents
 - [Apex Classes](#apex-classes)
-  * [INT_InteractionMappingService](#int-interactionmappingservice)
+  * [INT_InteractionMappingService](#intinteractionmappingservice)
   * [INT_InteractionMappingService_TEST](#int-interactionmappingservice-test)
   * [INT_InteractionProcessor](#int-interactionprocessor)
   * [INT_InteractionProcessor_TEST](#int-interactionprocessor-test)
