@@ -219,6 +219,9 @@ Emily saves the Interaction once she has hung up with Shannon and watches as Sha
 ### Creating Interactions Best Practices
 As you can see, Emily greatly benefitted from using Interactions. She was impressed with the ability to update or create multiple records through one Interaction. Emily also appreciated the “New Interaction” button on the Contact record, which allowed her to focus on the important aspects of her conversation with Shannon without having to take time re-entering existing information for Shannon.
 The Contact record is not the only place where such a button exists and there are other use cases for using the other object-specific buttons or the new global action that comes with the Interactions Package. All the object-specific Custom Actions come pre-filled with data from the record you click from to make logging Interactions quick and easy.
-Take a look at the table on the next page to find out where these other custom actions are and some use case examples for each.
+Take a look at the following table on to find out where these other custom actions are and some use case examples for each.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/14_userguide_cc.png" width="100%" /><br>
+
 
 
