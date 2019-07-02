@@ -99,7 +99,7 @@ Out-of-the-box, the Interactions Package comes ready to support both a centraliz
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your implementation may not separate inquiries vs. applicants. Check with your administrator to discover how the inquiry to applicant pipeline is setup in your org. Admins, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide).
 ***
-## The Student Recruitment Model
+### The Student Recruitment Model
 The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/06_userguide_cc.png" width="100%" /><br>
 
@@ -108,5 +108,6 @@ This chart follows Luke Andrews through his recruitment experience and shows how
 Recruiters market to the Contact through the Opportunity record with personalized emails and phone calls as well as inviting them to events on campus. **(4)** The student submits their application. **(5)** Now, the Inquiry Opportunity is converted into an Applicant Opportunity record type to include additional application fields as well as Application stages to track their progress. **(6)** The Contact is eventually admitted to the university and decides to matriculate and enroll. **(7)** The Contact is now a current student. 
 **(8)** Down the line, the Contact successfully finishes their degree on time and this information is added to his Applicant Opportunity for reporting purposes.
 
-## The Opportunity Pipeline
+### The Opportunity Pipeline
 The full Opportunity Pipeline for recruitment starts at the point of inquiry (numbers 2 and 3 in the Student Recruitment Model) and tracks the Contact’s progress through the Inquiry stages:
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/07_userguide_cc.png" width="100%" /><br>
