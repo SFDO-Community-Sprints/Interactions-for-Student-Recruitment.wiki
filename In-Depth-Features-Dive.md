@@ -303,14 +303,14 @@ Now, as a user, you would typically not be the one creating these records; your 
 Admins, to learn more about how to set up Interaction Mapping records, see the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) as well as the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide).
 
 The Interactions Package comes with six list views for the Interaction Mappings object. Each list view returns all mapping records by target object:
-* Affiliation<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/20_userguide_cc.png" width="100%" padding=3px/>
+* Affiliation
 * Campaign Member
 * Contact
 * Interaction to Lead
 * Lead to Interaction
 * Opportunity
 
-
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/20_userguide_cc.png" width="30%" padding=3px/>
 
 
 
