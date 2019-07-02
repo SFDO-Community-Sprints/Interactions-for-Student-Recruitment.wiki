@@ -270,6 +270,15 @@ Congratulations! You’ve now created a new Contact and Affiliation for a high s
 Sometimes, Interactions fail to do all the magical things we have come to expect from them. When an Interaction fails, its Status is updated to “Audit Required” instead of “Imported.”
 In moments like these, it is important to review the Interaction record and try to determine why it failed and what you can do to fix it. Luckily, the Interactions code can provide reasons for why an Interaction has failed in the Audit Reasons field, right on the Interaction record.
 
+| Error Name| Message | Notes | 
+|--------|-----------|----------------------|
+| Opportunity Update Error|Reason: Interaction has an Opportunity Key, but could not find associated Opportunity in the system. Please verify that the Opportunity Key is valid.|An Opportunity was created via the Interaction Processor but, for some reason, it was not connected back to the Interaction that created it. This could be because it’s missing the required field(s) for correctly creating an Opportunity. To troubleshoot, check that the Interaction has all the required fields populated for creating an Opportunity, update any fields and re-process\*.|
+|Interaction Duplicate Error|Reason: this Interaction was not processed because it is a possible duplicate of - ' + filteredMap.get(filterKey).Id + ': ' + filteredMap.get(filterKey).First_Name__c + '' + filteredMap.get(filterKey).Last_Name__c + '' + filteredMap.get(filterKey).Email__c;|Interaction loads sometimes have duplicate rows in them. To help solve this, the Interaction Processor has code at the beginning that concatenates First Name + Last Name + Email to create a key that will allow the potential “duplicate” Interaction to be created, but they will go straight to Audit Required and the code will not run for those Interactions. To troubleshoot, compare the 'Audit Required' Interaction record to the Interaction it matched with and decide whether to delete one of the Interactions or update any fields and re-process\*.|
+
+
+
+
+
 
 
 
