@@ -31,3 +31,14 @@ Whether Interaction records are created through an integration or manually, the 
 
 Before we delve deeper into exactly how the Interactions Package functions, let’s define some of the standard Salesforce and EDA objects in terms of recruitment as well as the custom objects included in the package.
 
+| Object | Type of Object | Recruitment Definition |
+|--------|-----------|----------------------|
+| Leads | Salesforce Standard | A Lead represents a name from a purchased list. In other words, these are names of students that have not directly reached out to the university but whose names were gathered for marketing purposes. Each Lead represents a potential, marketable student. If your institution only uses Contacts and forgoes the use of Leads, don’t fret! It’s not a requirement to use Leads.|
+| Opportunity | Opportunity Key | X | 
+| Opportunity | Application Number | X |
+| Contact | Constituent ID |  | 
+| Lead | Constituent ID |  |  
+| Campaign | Campaign Key | X | 
+| Campaign Member | Campaign Member Key | X |
+
+
