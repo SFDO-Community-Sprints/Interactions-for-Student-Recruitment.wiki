@@ -296,6 +296,20 @@ Whether it’s simply a typo in a field or for troubleshooting Audit Required In
 * Therefore, take caution in re-processing Interactions that are old and with information that is no longer current as these values will overwrite existing, current information
 ***
 
+## Interaction Mappings
+
+Interaction Mappings is the other custom object that comes with the Interactions Package. Interaction Mapping records dictate how a field on an Interaction gets mapped to a field on one of the connected objects (Leads, Contacts, Opportunities, Affiliations and Campaign Members). For every field that needs to be written to a field on particular object, an Interaction Mapping record needs to be created.
+Now, as a user, you would typically not be the one creating these records; your system administrators would. You may or may not have access to these records. Check with your administrator to find out if you can view Interaction Mapping records.
+Admins, to learn more about how to set up Interaction Mapping records, see the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) as well as the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide).
+
+The Interactions Package comes with six list views for the Interaction Mappings object. Each list view returns all mapping records by target object:
+* Affiliation<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/20_userguide_cc.png" width="100%" padding=3px/>
+* Campaign Member
+* Contact
+* Interaction to Lead
+* Lead to Interaction
+* Opportunity
+
 
 
 
