@@ -184,5 +184,16 @@ In practice, this means that each time a student requests more information about
 
 Admins, remember these are only two use cases for how to implement a centralized or decentralized recruitment model. Opportunity Key field customizations along with Sharing Settings allow you to implement a variety of models to find the best fit for your business processes. Check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) and [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) for more about customizing Opportunity Keys.
 ***
+## Interactions Features
+And now, the moment you’ve all been waiting for: Interactions! In this section, we’ll look at exactly how the Interaction code functions (its order of operations), discuss some best practices for creating Interactions, and troubleshooting. You’ll even create some Interaction records to see them in action!
+
+## How Do Interactions Work? – The Interaction Model
+Each Interaction record that is created has the potential to:
+* Convert an existing Lead record into a Contact
+* Create or update a Campaign Member
+* Create or update a Contact
+* Create or update an Opportunity
+* Create or update an Affiliation
+These powerful records provide historical snapshots to recruiters of every noteworthy moment when a prospective student (Contact) has reached out to the university. They also keep a prospect’s Contact record and its related records up-to-date, whether it be their bio/demo information or academic interests.
 
 
