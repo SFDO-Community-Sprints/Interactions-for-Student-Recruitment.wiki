@@ -167,7 +167,7 @@ The Graduate programs at CU have a very different set of needs because they deal
 [Remember Emily?](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/What-Is-Interactions-for-Student-Recruitment) She’s the Executive MBA recruiter for the School of Business at Connected University. Because the graduate admissions process requires prospects to submit a specified Executive MBA application, Emily and her colleagues at the School of Business needed Opportunity records for prospects to be separated by Plan of interest as well as Term to connect with their prospects effectively.<br>
 Not only does each recruiter have their own point of contact with the prospect, they can also see each other’s Opportunities, making it easy to work together to ensure potential students are being matched with the right programs to apply. A win for the School of Business is a win for all the recruiters, regardless of the program they represent.
 Therefore, Opportunities with a “Graduate” Career (based on the Academic Interest, if there is one; otherwise, based on the Recruitment Interest) have their Opportunity Key built by concatenating four fields:<br>
-**Contact’s 18-digit ID + Career (Graduate) + *Plan of Interest’s 15-digit ID + Term’s 15-digit ID**<br>
+**Contact’s 18-digit ID + Career (Graduate) + Plan of Interest’s 15-digit ID + Term’s 15-digit ID** <br>
 
 _(the Plan’s ID is based on the Academic Interest, if there is one; otherwise it is based on the Recruitment Interest)_<br>
 
