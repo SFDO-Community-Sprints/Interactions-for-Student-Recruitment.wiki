@@ -139,13 +139,11 @@ If you are an administrator, please visit the [Duplicate Management](https://hel
 ### Key Fields for Related Objects
 Opportunities, Affiliations, Campaigns, and Campaign Members all come equipped with “Key” fields in the Interactions Package. These fields allow the Interaction Package code to know whether to create a new record or update an existing record, preventing duplicates and keeping your data up to date. All “Key” fields are built using specialized formula fields on the Interactions object and the value is passed to the appropriate related object field via a workflow rule and field update.
 
-The Affiliation Key is built by concatenating two fields: 
-**Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**
-
-The Campaign Key is simply the 18-digit ID of the Campaign.
-
-The Campaign Member Key is built by concatenating two fields:
-**Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**
+The Affiliation Key is built by concatenating two fields: <br>
+**Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**<br>
+The Campaign Key is simply the 18-digit ID of the Campaign.<br>
+The Campaign Member Key is built by concatenating two fields:<br>
+**Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**<br>
 
 These keys allow you to change the Role or Primary designation of an Affiliation without creating a new record as well as updating an existing Campaign Member in a Campaign without creating duplicates. You’ll see all of these in action a little later on. But first, let’s look more closely at the Opportunity Key and the Centralized and Decentralized recruitment models.
 
@@ -160,7 +158,7 @@ If you are an administrator, see the [Installation and Configuration Guide](http
 CU’s Undergraduate Admissions department utilizes a single-stream general admissions process whereby, regardless of what declared Major or other academic interests a prospective student has, the prospect submits a single application for admission into the undergraduate programs. Due to this single-stream application process and the many times students can change their academic interests before and even after they apply, the Undergraduate Admissions department at CU requires a prospective student (Contact) to have a single Opportunity record (regardless of academic interest) per Term of interest.
 This means that a student can change their academic interest on web form submissions, event registrations, or other activities that result in an Interaction record without creating a brand new Opportunity record each time. Additionally, since Interaction records serve as a log, a recruiter or admissions officer can easily view all of a potential student’s academic interests in one place, helping them to connect the prospect with current students or faculty in their areas of interest.
 So, how does the Interaction code know not to create a new Opportunity for each different academic interest a student may have for a particular term? By using the Opportunity Key!
-Opportunities with an “Undergraduate” Career (based on the Academic Interest, if there is one; otherwise, based on the Recruitment Interest) have their Opportunity Key built by concatenating three fields:
-**Contact’s 18-digit ID + Career value (Undergraduate) + Term’s 15-digit ID**
+Opportunities with an “Undergraduate” Career (based on the Academic Interest, if there is one; otherwise, based on the Recruitment Interest) have their Opportunity Key built by concatenating three fields:<br>
+**Contact’s 18-digit ID + Career value (Undergraduate) + Term’s 15-digit ID**<br>
 As long as the Career value is “Undergraduate” for a Plan of interest and the Term on the Interaction matches an existing “Undergraduate” Opportunity for a particular Contact, the existing Opportunity record related to that Contact will be updated with data from the Interaction. The Interaction is then connected to that existing Opportunity.
 
