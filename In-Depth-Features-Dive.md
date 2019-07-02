@@ -37,9 +37,9 @@ Typically, Contacts are used in recruitment to represent a potential student who
 Opportunities are used as the primary recruitment records and the package leverages Salesforce’s standard Opportunity functionality such as stages. The added fields (listed on the next page) allow a recruiter to view a Contact’s first and current academic interest(s) for a particular term, quickly identify them as an inquiry or an applicant, and much more from a single Opportunity record.
 
 **Additional Opportunity fields include:**<br>
-**Contact\*** – a Contact lookup field to relate the Opportunity to a Contact
-Term1 – a Term lookup field to relate the Opportunity to a Term
-Academic Interest1|2 – a Plan lookup field filtered by “Academic” Plan record type; the related record represents the actual degree being applied for
+**Contact\*** – a Contact lookup field to relate the Opportunity to a Contact<br>
+**Term\**** – a Term lookup field to relate the Opportunity to a Term<br>
+**Academic Interest\*|\**** – a Plan lookup field filtered by “Academic” Plan record type; the related record represents the actual degree being applied for<br>
 Recruitment Interest1 – a Plan lookup field filtered by “Recruitment” Plan record type; the marketable value of a degree (Academic type) or group of degrees
 Career1 – a formula field that displays the Career (i.e. Graduate) of the Academic Interest, if there is one; otherwise based on the Career of the Recruitment Interest
 Opportunity Key – a calculated, unique external ID text field which determines whether an Interaction will create a new Opportunity or edit an existing Opportunity; it is built using a concatenation of related record IDs (and some other magic!) to ensure uniqueness and support of both a central and decentral business process (for more, see the Opportunity Key section later in this guide)
