@@ -100,8 +100,8 @@ Out-of-the-box, the Interactions Package comes ready to support both a centraliz
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your implementation may not separate inquiries vs. applicants. Check with your administrator to discover how the inquiry to applicant pipeline is setup in your org. Admins, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide).
 ***
 ## The Student Recruitment Model
-The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/05_userguide_cc.png" width="30%" />
+The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:<br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/05_userguide_cc.png" width="30%" /><br>
 
 
 
