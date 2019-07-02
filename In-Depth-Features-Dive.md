@@ -197,10 +197,12 @@ Each Interaction record that is created has the potential to:
 These powerful records provide historical snapshots to recruiters of every noteworthy moment when a prospective student (Contact) has reached out to the university. They also keep a prospect’s Contact record and its related records up-to-date, whether it be their bio/demo information or academic interests.
 
 The **Interaction Model** shows when and which records are created or updated by logging a single Interaction, including the other objects and processes involved (such as Duplicate Management) each step of the way. When an Interaction record is created, the Interaction Processor (the behind-the-scenes custom code) searches for any existing records via Lead and/or Contact Matching Rules. If existing records are found, they are updated as applicable. Depending on other data provided on the Interaction such as academic interest information or current school data, other related records may be created or updated.
-Since everyone learns differently, we’ve provided the same Interaction Model as both a flow chart and a swim lane diagram for your convenience. Take a moment to read through the models and then we’ll follow Emily, the recruiter from the School of Business at CU, as she logs her very first Interaction in the next section.<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/09_userguide_cc.jpg" width="100%" /><br>
-
+Since everyone learns differently, we’ve provided the same Interaction Model as both a flow chart and a swim lane diagram for your convenience. Take a moment to read through the models and then we’ll follow Emily, the recruiter from the School of Business at CU, as she logs her very first Interaction in the next section.<br><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/09_userguide_cc.jpg" width="100%" /><br><br>
+***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/10_userguide_cc.jpg" width="100%" /><br>
-
-
+### Emily Logs her First Interaction
+Emily gets a call from Shannon, a student who is interested in pursuing an Executive MBA degree at CU’s School of Business. Emily asks Shannon for her full name and email address to search for her in Salesforce while asking Shannon about her past educational experience and what she hopes to gain from receiving her Master’s degree.
+As it turns out, Shannon completed her Bachelor’s degree at CU and already has a Contact record as well as an old, closed/won undergraduate Opportunity record in Salesforce. As Emily continues talking to Shannon, she clicks the “New Interaction” button on Shannon’s Contact record.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11_userguide_cc.png" width="100%" /><br>
 
