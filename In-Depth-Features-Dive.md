@@ -91,4 +91,17 @@ Additional Lead fields include:
 ### Campaigns and Campaign Members
 Campaigns help you and your department track specific marketing and recruitment efforts. The additional fields on Campaigns and Campaign Members are specifically used to create unique, identifying fields (keys). These are used by the Interaction Processor code to match records and can also be used for integrations and/or manual data loading processes. As an end user, you may not have access to view these fields. If you are an administrator or data loading user, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) for more information about these fields.
 
+## Opportunities for Recruitment
+Opportunities are an awesome standard Salesforce object with tons of baked-in sales functionality. This is exactly why Interactions for Student Recruitment makes use of this powerful object since you (the recruiter) are, in essence, selling the educational value and experience of your university to prospective students.
+To learn more about how Opportunities work for Sales, visit the [Leads & Opportunities](https://trailhead.salesforce.com/trails/getting_started_crm_basics/modules/admin_intro_opptys_leads) module in Trailhead. The rest of this section assumes you have some knowledge of standard Opportunity functionality including Sales Processes and Opportunity Stage trend reporting.
+As we’ve covered in previous sections, Opportunities represent a potential or actual application for your university. Further, unlike standard Salesforce functionality, the Interactions Package connects Opportunities to Contacts via a lookup field on the Opportunity. That way, a Contact (prospective student) can have multiple Opportunities (applications) associated to them.
+Out-of-the-box, the Interactions Package comes ready to support both a centralized and decentralized recruiting process. Additionally, it is recommended to add two sales processes and record types to Opportunities (Inquiry and Applicant) to support different inquiry-level and applicant-level stages. We will talk more about the centralized vs. decentralized model in Matching Records.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your implementation may not separate inquiries vs. applicants. Check with your administrator to discover how the inquiry to applicant pipeline is setup in your org. Admins, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide).
+***
+## The Student Recruitment Model
+The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/05_userguide_cc.png" width="30%" />
+
+
 
