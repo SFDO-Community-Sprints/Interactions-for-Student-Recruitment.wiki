@@ -311,6 +311,12 @@ The Interactions Package comes with six list views for the Interaction Mappings 
 * Lead to Interaction
 * Opportunity
 
+### Skip Mapping and Interaction Sources
+These records do more than just write to fields; they can also be skipped for particular sources. So far, we’ve mostly covered entering Interactions manually. However, Interactions can also be created via integrations with other systems, mass uploads, or other automated methods. Some of these external sources are more reliable than others, so Interaction Mappings allows the administrator to customize from which sources the value in a certain field overwrites a value in the field it is mapped to. This is controlled via a multi-select picklist in Interaction Mappings called “Skip Mapping.” Selected sources on the list ignore the field’s mapping so that the existing value in the field cannot be overwritten.
+For example, CU has a field for each student’s ID number. Only their integration with their SIS is considered an accurate source for the ID field on the Contact record. Therefore, the Interaction Mapping record would have all the sources selected in the “Skip Mapping” field except the name of the one reliable integration source.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/21_userguide_cc.png" width="30%"/>
+
 
 
 
