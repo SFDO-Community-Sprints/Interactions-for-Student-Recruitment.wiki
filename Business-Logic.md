@@ -16,7 +16,7 @@ If the "Lead Only" checkbox is not checked, the Apex process uses native Lead co
 
 Here is an overview of this process:
 
-![Interactions Creation Overview]()
+![Interactions Creation Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/01_Technical_BL.png)
 
 # Table of Contents
 * [Leveraged Functionality](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Leveraged-Functionality)
