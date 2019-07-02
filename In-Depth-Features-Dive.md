@@ -159,7 +159,9 @@ CU’s Undergraduate Admissions department utilizes a single-stream general admi
 This means that a student can change their academic interest on web form submissions, event registrations, or other activities that result in an Interaction record without creating a brand new Opportunity record each time. Additionally, since Interaction records serve as a log, a recruiter or admissions officer can easily view all of a potential student’s academic interests in one place, helping them to connect the prospect with current students or faculty in their areas of interest.
 So, how does the Interaction code know not to create a new Opportunity for each different academic interest a student may have for a particular term? By using the Opportunity Key!
 Opportunities with an “Undergraduate” Career (based on the Academic Interest, if there is one; otherwise, based on the Recruitment Interest) have their Opportunity Key built by concatenating three fields:<br>
+
 **Contact’s 18-digit ID + Career value (Undergraduate) + Term’s 15-digit ID**<br>
+
 As long as the Career value is “Undergraduate” for a Plan of interest and the Term on the Interaction matches an existing “Undergraduate” Opportunity for a particular Contact, the existing Opportunity record related to that Contact will be updated with data from the Interaction. The Interaction is then connected to that existing Opportunity.
 
 ### Decentralized Recruitment Model – Graduate Programs at CU
