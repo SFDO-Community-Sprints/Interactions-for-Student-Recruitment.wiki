@@ -130,3 +130,8 @@ The Closed/Won stage at the Applicant level included in the package is “Enroll
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Don’t forget to check with your admin to learn about how the Opportunity Pipeline is setup for your org, including what portions (if any) are automated, best practices for each stage, and which stages designate “Closed/Lost” Opportunities at both the Inquiry and Applicant level.
 ***
+## Matching Records
+The Interactions Package leverages both standard and custom solutions to solve the challenges of matching records and preventing duplicates. Standard Salesforce Duplicate Management tools (duplicate and matching rules) are used to avoid the creation of duplicate Leads and Contacts while custom “Key” fields ensure that related records (such as Opportunities or Affiliations) are being created or updated appropriately.
+### Duplicate Management for Leads and Contacts
+The recommended Duplicate Management rules for both Leads and Contacts are the most basic, using First Name, Last Name, Email address, and/or Constituent ID. Check with your administrator to learn about the duplicate and matching rules setup for your org.
+If you are an administrator, please visit the [Duplicate Management](https://help.salesforce.com/articleView?id=managing_duplicates_overview.htm&type=0&language=en_US&release=208.7) Salesforce help page and the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) for more information about customization options.
