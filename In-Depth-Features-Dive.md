@@ -141,7 +141,7 @@ Opportunities, Affiliations, Campaigns, and Campaign Members all come equipped w
 
 The Affiliation Key is built by concatenating two fields: <br>
 **Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**<br><br>
-The Campaign Key is simply the 18-digit ID of the Campaign.<br>
+The Campaign Key is simply the 18-digit ID of the Campaign.<br><br>
 The Campaign Member Key is built by concatenating two fields:<br>
 **Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**<br><br>
 
@@ -162,3 +162,7 @@ Opportunities with an “Undergraduate” Career (based on the Academic Interest
 **Contact’s 18-digit ID + Career value (Undergraduate) + Term’s 15-digit ID**<br>
 As long as the Career value is “Undergraduate” for a Plan of interest and the Term on the Interaction matches an existing “Undergraduate” Opportunity for a particular Contact, the existing Opportunity record related to that Contact will be updated with data from the Interaction. The Interaction is then connected to that existing Opportunity.
 
+##Decentralized Recruitment Model – Graduate Programs at CU
+The Graduate programs at CU have a very different set of needs because they deal with much fewer prospects than Undergraduate Admissions, and the graduate program application process is not single-stream. Many graduate programs require prospective students to submit an application for the specific degree program they wish to pursue at the School or College within the University, not only general admission into the University (like with Undergraduate Admissions). Let’s look again at the School of Business at CU.
+Remember Emily? She’s the Executive MBA recruiter for the School of Business at Connected University. Because the graduate admissions process requires prospects to submit a specified Executive MBA application, Emily and her colleagues at the School of Business needed Opportunity records for prospects to be separated by Plan of interest as well as Term to connect with their prospects effectively.
+Not only does each recruiter have their own point of contact with the prospect, they can also see each other’s Opportunities, making it easy to work together to ensure potential students are being matched with the right programs to apply. A win for the School of Business is a win for all the recruiters, regardless of the program they represent.
