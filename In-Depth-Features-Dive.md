@@ -89,6 +89,6 @@ Additional Lead fields include:
   * Female
 
 ### Campaigns and Campaign Members
-Campaigns help you and your department track specific marketing and recruitment efforts. The additional fields on Campaigns and Campaign Members are specifically used to create unique, identifying fields (keys). These are used by the Interaction Processor code to match records and can also be used for integrations and/or manual data loading processes. As an end user, you may not have access to view these fields. If you are an administrator or data loading user, check out the Installation and Configuration Guide for more information about these fields.
+Campaigns help you and your department track specific marketing and recruitment efforts. The additional fields on Campaigns and Campaign Members are specifically used to create unique, identifying fields (keys). These are used by the Interaction Processor code to match records and can also be used for integrations and/or manual data loading processes. As an end user, you may not have access to view these fields. If you are an administrator or data loading user, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) for more information about these fields.
 
 
