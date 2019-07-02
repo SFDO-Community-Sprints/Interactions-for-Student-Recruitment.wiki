@@ -111,3 +111,22 @@ Recruiters market to the Contact through the Opportunity record with personalize
 ### The Opportunity Pipeline
 The full Opportunity Pipeline for recruitment starts at the point of inquiry (numbers 2 and 3 in the Student Recruitment Model) and tracks the Contact’s progress through the Inquiry stages:
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/07_userguide_cc.png" width="100%" /><br>
+
+As the Contact accumulates more meaningful Interactions, the recruiter (you) can manually push the Opportunity through the stages as you build a relationship with the student and they accrue Interactions. The ultimate goal of the Inquiry level is to reach the stage of “Applied.” Reaching this stage will automatically convert the Opportunity record’s record type from Inquiry to Applicant.
+There is no Closed/Won stage at the Inquiry Level. The Closed/Lost stage at the Inquiry level included in the package is “No Longer Interested.”
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your administrator may have automated or changed some of the recommended stages to customize them to your school’s recruitment process. Check with them to find out your org’s best practices and at exactly what point the Inquiry Opportunity is converted to an Applicant Opportunity.
+***
+
+Once the Opportunity record for a Contact is converted from the Inquiry record type to the Applicant record type, the Opportunity stages displayed are updated to reflect the second half of the Opportunity Pipeline, the Applicant stages:
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/08_userguide_cc.png" width="100%" /><br>
+
+Applicant stages are designed to help you track the student’s progress through the application process. They may still be accumulating Interactions during these stages which can be used by admissions officers to identify prospective students with the highest level of interest in coming to your university, if admitted.
+The Closed/Won stage at the Applicant level included in the package is “Enrolled.” The Closed/Lost stages at the Applicant level included are “Withdrawn” and “Denied.”
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Just like with the inquiry stages, it is probable that your administrator has customized these stages to align with your university’s best practices and may have even automated some of the pipeline, depending on your integrations.
+***
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Don’t forget to check with your admin to learn about how the Opportunity Pipeline is setup for your org, including what portions (if any) are automated, best practices for each stage, and which stages designate “Closed/Lost” Opportunities at both the Inquiry and Applicant level.
+***
