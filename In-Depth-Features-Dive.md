@@ -249,7 +249,7 @@ You are now going to create your very first Interaction records! First, you will
 
 Congratulations! You’ve just created a new Contact with an Opportunity for a prospective student. Now, let’s create a Contact with an Affiliation for an advisor from a local high school.
 
-### Create an Interaction for a High School Advisor
+**Create an Interaction for a High School Advisor**
 1. Select New Interaction from the Global Quick-Action menu
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/17_userguide_cc.png" width="100%" /><br>
 2. Fill in the bio/demo information for the advisor
