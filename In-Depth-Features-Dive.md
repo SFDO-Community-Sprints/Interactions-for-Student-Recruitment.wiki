@@ -1,5 +1,6 @@
 ## Navigating the Interactions App
 Once the Interactions Package is installed, there will be a new application available to you called “Interactions” you can select from the App Launcher (seen below). 
+
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/02_userguide_cc.png" width="100%" /> 
 The Interactions App is a Lightning Console Application. Below is a quick look at how to navigate this type of Lightning App:
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/03_userguide_cc.jpg" width="100%" /> 
