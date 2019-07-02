@@ -1,9 +1,11 @@
 The following sections summarize the steps of the process in the order in which they occur.
 
-## Lead Conversion
+## Lead Creation
 
 The Interaction process always starts by creating or updating a Lead. If the "Lead Only" checkbox is set to true, the process will not attempt to convert the Lead into a new or existing Contact. This may be used to import purchase lists, update information about individuals who have not yet raised their hands, etc. 
+
 The Apex process leverages native Salesforce Duplicate Management to update any existing Leads rather than create new ones. For more information about the basic matching and duplicate rule functionality, review Salesforce’s Managing Duplicate Records in Salesforce resource.
+
 If the Interaction data does not trigger the Lead Duplicate rule based on the Lead Matching rule, the new Lead will be saved with data from the Interaction record, based on the Interaction Mapping records. The process then sets the Lead lookup field on the Interaction record to the created Lead using the Salesforce ID.
 
 ## Lead Update
@@ -44,3 +46,47 @@ A university has several options for addressing this situation:
 * Write a custom Apex Trigger to create an Affiliation from the Lead field upon conversion and do not map to the Primary Educational Institution field on Contact.
 * Do not map to the Primary Educational Institution field on Contact. Use the Primary Institution field on Lead only to prepopulate the Lead Action when manually creating an Interaction. Include the Institution on an any mass uploads to Interactions that need it. This is the design used in this package.
 
+## Contact Creation
+
+If the Lead conversion errors because of the Contact Duplicate rule, the process uses the Salesforce ID provided in the error to merge the Lead into the existing Contact instead of creating a new Contact. Any values on the Lead record that are mapped using standard Lead Mapping on the Lead object will be updated on the Contact. After this happens, the process updates any fields on the Contact based on the values on the Interaction record using the Interaction Mappings. The process then sets the Contact lookup field on the Interaction record to the existing Contact using the Salesforce ID.
+
+## Contact Update
+
+If the Lead conversion errors because of the Contact Duplicate rule, the process uses the Salesforce ID provided in the error to merge the Lead into the existing Contact instead of creating a new Contact. Any values on the Lead record that are mapped using standard Lead Mapping on the Lead object will be updated on the Contact. After this happens, the process updates any fields on the Contact based on the values on the Interaction record using the Interaction Mappings. The process then sets the Contact lookup field on the Interaction record to the existing Contact using the Salesforce ID.
+
+## Lead to Interaction Mappings
+
+If the process stored values from an existing Lead, those values are written to the Interaction record based on the Interaction Mapping records.
+
+## Opportunity Creation
+
+The Interaction Process attempts to create a new Opportunity when there is a value in the Opportunity Key formula field. By default, the Opportunity Key formula field is blank unless there is a value in the Recruitment Interest or Academic Interest field. See Matching with Opportunity Key for detailed information about the Opportunity Key. If the Opportunity Key is blank, the Interaction skips all Opportunity create or update steps. This is helpful when logging data that does not contain reliable or sufficient recruitment information. 
+
+If the Opportunity Key on the Interaction matches an existing Opportunity, Salesforce returns an error and the existing Opportunity is updated. 
+
+If no Opportunity with this Opportunity Key exists in Salesforce, the record saves with data from the Interaction based on the Interaction Mapping records. The process then sets the Opportunity lookup field on the Interaction record to the created Opportunity using the Salesforce ID.
+
+## Opportunity Update
+
+If the process attempts to create an Opportunity with the same Opportunity Key as a record that exists in Salesforce, the system returns an error, which includes the Salesforce ID of the existing Opportunity. The process then updates this existing Opportunity with data from the Interaction record based on the Interaction Mapping records instead of creating a new record.
+The process then sets the Opportunity lookup field on the Interaction record to the updated Opportunity using the Salesforce ID.
+
+## Affiliation Creation
+The Affiliation Key is a formula field on Interaction that represents a unique value leveraged in the Affiliation creation process, similar to Opportunity creation. By default, it is set using the following formula, which ensures only one Affiliation exists per Contact and Account combination:
+
+```
+IF(ISBLANK(TEXT(Affiliation_Account__c)), "", "." + CASESAFEID(Affiliated_Account__r.Id)
+```
+
+If the Affiliated Account lookup field on the Interaction is populated, the process will attempt to create a new Affiliation, setting the Upsert Key to the Salesforce ID of the Contact created or updated earlier plus the Salesforce ID of the Account saved in the Affiliated Account lookup field on Interaction. If no Affiliation with this Upsert Key exists in Salesforce, the record will save with data from the Interaction record based on the Interaction Mapping records.
+
+A workflow rule ensures the Upsert Key field on Affiliation is kept up-to-date in case details on the Affiliation change or an Affiliation is created outside of Interactions. 
+An admin can change the way this Upsert Key works. For example, Role could be added to the formula as an attribute, which would allow multiple Affiliations to exist per Contact and Account combination, as long as they have different Roles. See the Installation and Configuration Guide for more information.
+
+## Affiliation Update
+
+If the process attempts to create an Affiliation with the same Upsert Key as a record that exists in Salesforce, the system will return an error including the Salesforce ID of the existing Affiliation. The process will then update this existing Affiliation with data from the Interaction record based on the Interaction Mapping records instead of creating a new record.
+
+## Campaign Member Creation or Update
+
+If “Lead Only” is false and one of the Campaign fields is filled out, the same process as described in the Campaign Member Creation for Lead Only or Campaign Member Update for Lead Only section is completed to create or update a Campaign Member, but the records are associated to the new or updated Contact instead of the Lead.
