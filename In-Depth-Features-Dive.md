@@ -187,7 +187,7 @@ Admins, remember these are only two use cases for how to implement a centralized
 ## Interactions Features
 And now, the moment you’ve all been waiting for: Interactions! In this section, we’ll look at exactly how the Interaction code functions (its order of operations), discuss some best practices for creating Interactions, and troubleshooting. You’ll even create some Interaction records to see them in action!
 
-## How Do Interactions Work? – The Interaction Model
+### How Do Interactions Work? – The Interaction Model
 Each Interaction record that is created has the potential to:
 * Convert an existing Lead record into a Contact
 * Create or update a Campaign Member
@@ -195,5 +195,10 @@ Each Interaction record that is created has the potential to:
 * Create or update an Opportunity
 * Create or update an Affiliation
 These powerful records provide historical snapshots to recruiters of every noteworthy moment when a prospective student (Contact) has reached out to the university. They also keep a prospect’s Contact record and its related records up-to-date, whether it be their bio/demo information or academic interests.
+
+The **Interaction Model** shows when and which records are created or updated by logging a single Interaction, including the other objects and processes involved (such as Duplicate Management) each step of the way. When an Interaction record is created, the Interaction Processor (the behind-the-scenes custom code) searches for any existing records via Lead and/or Contact Matching Rules. If existing records are found, they are updated as applicable. Depending on other data provided on the Interaction such as academic interest information or current school data, other related records may be created or updated.
+Since everyone learns differently, we’ve provided the same Interaction Model as both a flow chart and a swim lane diagram for your convenience. Take a moment to read through the models and then we’ll follow Emily, the recruiter from the School of Business at CU, as she logs her very first Interaction in the next section.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/09_userguide_cc.png" width="100%" /><br>
+
 
 
