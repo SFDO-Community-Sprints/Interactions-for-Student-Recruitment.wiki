@@ -289,8 +289,12 @@ Oops, Emily logged an Interaction for Shannon with the wrong birthdate and forgo
 3. Note the Status of the Interaction after it saved, it should have gone back to “Imported”
 4. Review the Contact and any affected related records to ensure your updates were successful
 
-
-
+Whether it’s simply a typo in a field or for troubleshooting Audit Required Interactions, re-processing gives you the ability to resolve the error quickly and efficiently.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Before re-processing Interactions for actual prospects, remember these two things:
+* Re-processing Interaction records runs the Interaction code again as if each is a brand new Interaction record
+* Therefore, take caution in re-processing Interactions that are old and with information that is no longer current as these values will overwrite existing, current information
+***
 
 
 
