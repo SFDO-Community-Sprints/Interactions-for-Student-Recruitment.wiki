@@ -101,7 +101,7 @@ Out-of-the-box, the Interactions Package comes ready to support both a centraliz
 ***
 ## The Student Recruitment Model
 The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/05_userguide_cc.png" width="30%" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/05_userguide_cc.png" width="75%" /><br>
 
 
 
