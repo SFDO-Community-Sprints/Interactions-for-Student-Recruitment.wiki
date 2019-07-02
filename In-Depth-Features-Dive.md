@@ -223,5 +223,14 @@ Take a look at the following table on to find out where these other custom actio
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/14_userguide_cc.png" width="100%" /><br>
 
+### Create Contact Interaction Records
+You are now going to create your very first Interaction records! First, you will create an Interaction for a new prospective student for your university, which results in brand new Contact and Opportunity records. Then, you’ll create an Interaction for a non-recruit (a high school advisor in this example), resulting in a new Contact and Affiliation record.
+
+**Create an Interaction for a Prospect**
+
+1. Select New Interaction from the Global Quick Action menu:
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/15_userguide_cc.png" width="70%" /><br>
+
+
 
 
