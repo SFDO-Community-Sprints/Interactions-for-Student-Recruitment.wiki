@@ -49,5 +49,5 @@ Opportunities are used as the primary recruitment records and the package levera
 * Transfer Student
 * Other
 
-#### \* Fields used to build an Opportunity Key<br>
-#### \* Fields only displayed on the Applicant Opportunity page layout<br>
+ \* Fields used to build an Opportunity Key<br>
+ \* Fields only displayed on the Applicant Opportunity page layout<br>
