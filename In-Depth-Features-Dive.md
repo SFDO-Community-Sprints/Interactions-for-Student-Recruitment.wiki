@@ -140,10 +140,10 @@ If you are an administrator, please visit the [Duplicate Management](https://hel
 Opportunities, Affiliations, Campaigns, and Campaign Members all come equipped with “Key” fields in the Interactions Package. These fields allow the Interaction Package code to know whether to create a new record or update an existing record, preventing duplicates and keeping your data up to date. All “Key” fields are built using specialized formula fields on the Interactions object and the value is passed to the appropriate related object field via a workflow rule and field update.
 
 The Affiliation Key is built by concatenating two fields: <br>
-**Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**<br>
+**Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**<br><br>
 The Campaign Key is simply the 18-digit ID of the Campaign.<br>
 The Campaign Member Key is built by concatenating two fields:<br>
-**Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**<br>
+**Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**<br><br>
 
 These keys allow you to change the Role or Primary designation of an Affiliation without creating a new record as well as updating an existing Campaign Member in a Campaign without creating duplicates. You’ll see all of these in action a little later on. But first, let’s look more closely at the Opportunity Key and the Centralized and Decentralized recruitment models.
 
