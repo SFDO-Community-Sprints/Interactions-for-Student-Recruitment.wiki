@@ -73,3 +73,22 @@ Additional Lead fields include:
   * Student
   * Advisor
 * **Primary Affiliation** – a checkbox field used to designate if an Affiliation between an Account and a Contact should be primary after Lead conversion
+* **Constituent ID** – an external, unique ID field used for integrations or duplicate management; check with your administrator to find out if and how this field is being used in your org
+* **Birthdate** – a date field for the Birthdate of the Lead
+* **Race** – a multi-select picklist with the following out-of-the-box options:
+  * American Indian or Alaska Native
+  * Black or African American
+  * Native Hawaiian or Other Pacific Islander
+  * White
+  * Asian
+* **Ethnicity** – a single-select picklist with the following out-of-the-box options:
+  * Hispanic or Latino
+  * Not Hispanic or Latino
+* Gender – a single-select picklist with the following out-of-the-box options:
+  * Male
+  * Female
+
+## Campaigns and Campaign Members
+Campaigns help you and your department track specific marketing and recruitment efforts. The additional fields on Campaigns and Campaign Members are specifically used to create unique, identifying fields (keys). These are used by the Interaction Processor code to match records and can also be used for integrations and/or manual data loading processes. As an end user, you may not have access to view these fields. If you are an administrator or data loading user, check out the Installation and Configuration Guide for more information about these fields.
+
+
