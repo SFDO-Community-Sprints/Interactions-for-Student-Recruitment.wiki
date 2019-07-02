@@ -45,9 +45,9 @@ Opportunities are used as the primary recruitment records and the package levera
 * **Opportunity Key** – a calculated, unique external ID text field which determines whether an Interaction will create a new Opportunity or edit an existing Opportunity; it is built using a concatenation of related record IDs (and some other magic!) to ensure uniqueness and support of both a central and decentral business process (for more, see the Opportunity Key section later in this guide)<br>
 * **School/College** – a formula field that displays the School/College (i.e. School of Business) of the Academic Interest, if there is one; otherwise it displays the School/College of the Recruitment Interest<br>
 * **Admit Type** – a single-select picklist with the following out-of-the-box options:<br>
- * New Student
- * Transfer Student
- * Other
+  * New Student
+  * Transfer Student
+  * Other
 * **Inquiry Date** – a calculated date field that displays the date the Opportunity was created<br>
 * **First Inquiry Source** – a text field that displays the Lead Source of the Interaction which created the Opportunity<br>
 * **First Recruitment Interest** – a text field that displays the Recruitment Interest of the Interaction that created the Opportunity <br>
