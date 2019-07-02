@@ -72,6 +72,6 @@ Out-of-the-box, the Interactions App has the following items (tabs) to select fr
 * Interaction Mappings
 * Reports
 * Dashboards
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/04_userguide_cc.png" width="100%" /> 
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/04_userguide_cc.png" width="60%" /> 
 
 
