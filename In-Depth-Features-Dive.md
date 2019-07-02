@@ -204,5 +204,5 @@ Since everyone learns differently, we’ve provided the same Interaction Model a
 ### Emily Logs her First Interaction
 Emily gets a call from Shannon, a student who is interested in pursuing an Executive MBA degree at CU’s School of Business. Emily asks Shannon for her full name and email address to search for her in Salesforce while asking Shannon about her past educational experience and what she hopes to gain from receiving her Master’s degree.
 As it turns out, Shannon completed her Bachelor’s degree at CU and already has a Contact record as well as an old, closed/won undergraduate Opportunity record in Salesforce. As Emily continues talking to Shannon, she clicks the “New Interaction” button on Shannon’s Contact record.
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11_userguide_cc.png" width="100%" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11a_userguide_cc.png" width="100%" /><br>
 
