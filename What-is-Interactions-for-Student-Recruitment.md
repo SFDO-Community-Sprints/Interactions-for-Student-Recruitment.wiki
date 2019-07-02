@@ -1,6 +1,5 @@
 - [Why Use Interactions?](#why-use-interactions)
 - [Overview of the Interactions Package](#overview-of-the-interactions-package)
-- [In-Depth Features Dive](#in-depth-features-dive)
 
 Interactions for Student Recruitment is a kit for implementing a recruitment solution for universities by using Salesforce. The kit includes an unmanaged package (the Interactions Package), resource documents (such as this guide), and much more. This guide shows you the best practices of how to use the Interactions Package along with the Education Data Architecture (EDA) to match the right student with your university.
 
