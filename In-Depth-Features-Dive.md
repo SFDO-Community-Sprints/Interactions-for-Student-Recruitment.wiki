@@ -61,7 +61,7 @@ Opportunities are used as the primary recruitment records and the package levera
 Typically, Lead names come from third-party vendors and are purchased by your institution. Leads are used to house both bio/demo and academic interest data for potential students that have not directly reached out to your university. These added Lead fields allow for this dual purpose and are, therefore, similar to existing Contact fields and the extra Opportunity fields.
 
 Additional Lead fields include:
-* **Term **– a Term lookup field to relate the Lead to a Term
+* **Term** – a Term lookup field to relate the Lead to a Term
 * **Recruitment Interest** – a Plan lookup field filtered by “Recruitment” type
 * **Career** – a formula field that displays the Career (i.e. Graduate) of the Recruitment Interest, if there is one
 * **Admit Type** – a single select picklist with the following out-of-the-box options:
