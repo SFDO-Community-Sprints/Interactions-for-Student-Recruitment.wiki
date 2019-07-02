@@ -27,7 +27,7 @@ Out-of-the-box, the Interactions App has the following items (tabs) to select fr
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Users may not see all these tabs, depending on your level of access and profile customizations.
 ***
-##Standard Objects Used
+## Standard Objects Used
 Before we get into the main features of the package, it is important to note the new fields on Salesforce Standard objects such as Contacts and Opportunities. We provide a quick definition of each Standard object before presenting the new fields. Refer to the table in the [Overview of the Interactions Package](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Overview-of-Interactions-for-Student-Recruitment) for more information on each object.
 
 ### Contacts
