@@ -302,7 +302,8 @@ Interaction Mappings is the other custom object that comes with the Interactions
 Now, as a user, you would typically not be the one creating these records; your system administrators would. You may or may not have access to these records. Check with your administrator to find out if you can view Interaction Mapping records.
 Admins, to learn more about how to set up Interaction Mapping records, see the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) as well as the [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide).
 
-The Interactions Package comes with six list views for the Interaction Mappings object. Each list view returns all mapping records by target object:
+The Interactions Package comes with six list views for the Interaction Mappings object. Each list view returns all mapping records by target object:<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/20_userguide_cc.png" width="30%" align="right"/>
+
 * Affiliation
 * Campaign Member
 * Contact
@@ -310,7 +311,6 @@ The Interactions Package comes with six list views for the Interaction Mappings 
 * Lead to Interaction
 * Opportunity
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/20_userguide_cc.png" width="30%" padding=3px/>
 
 
 
