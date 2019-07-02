@@ -135,3 +135,14 @@ The Interactions Package leverages both standard and custom solutions to solve t
 ### Duplicate Management for Leads and Contacts
 The recommended Duplicate Management rules for both Leads and Contacts are the most basic, using First Name, Last Name, Email address, and/or Constituent ID. Check with your administrator to learn about the duplicate and matching rules setup for your org.
 If you are an administrator, please visit the [Duplicate Management](https://help.salesforce.com/articleView?id=managing_duplicates_overview.htm&type=0&language=en_US&release=208.7) Salesforce help page and the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) for more information about customization options.
+
+# Key Fields for Related Objects
+Opportunities, Affiliations, Campaigns, and Campaign Members all come equipped with “Key” fields in the Interactions Package. These fields allow the Interaction Package code to know whether to create a new record or update an existing record, preventing duplicates and keeping your data up to date. All “Key” fields are built using specialized formula fields on the Interactions object and the value is passed to the appropriate related object field via a workflow rule and field update.
+
+The Affiliation Key is built by concatenating two fields: Contact’s 18-digit ID + Affiliated Account’s 15-digit ID
+
+The Campaign Key is simply the 18-digit ID of the Campaign.
+
+The Campaign Member Key is built by concatenating two fields:Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID
+
+These keys allow you to change the Role or Primary designation of an Affiliation without creating a new record as well as updating an existing Campaign Member in a Campaign without creating duplicates. You’ll see all of these in action a little later on. But first, let’s look more closely at the Opportunity Key and the Centralized and Decentralized recruitment models.
