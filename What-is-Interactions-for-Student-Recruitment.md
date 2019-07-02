@@ -46,6 +46,6 @@ Before we delve deeper into exactly how the Interactions Package functions, let�
 |Recruitment (Plans Record Type)|Custom|The Recruitment record type represents the marketable value of a degree (Academic record type) or group of degrees. These values may be displayed on a web page, event registration, or web form. Additionally, they can be used to market degrees that are not yet offered to vet interest in a new or upcoming degree plan.|
 |Interaction Mappings|Custom|Similar to HEDA settings, Interaction Mappings make it easy for your administrator to specify which Interaction fields get written to another object’s fields as well as what Interaction Sources are reliable sources of data. We will cover the basics of Interaction Mappings later on in this guide. Your system administrator will decide whether or not to grant access to these records to their users (that’s you!). Our best practice recommendation is to give read only access to high-level users so they are aware of how data will be mapped. Users, check with your admin to find out if you have access to these records and learn how they are setup in your org.|
 
-
+Below is a diagram that displays the objects (or process, in the case of Lead conversion) Interactions can directly write to or use. This does not show the order of operations for Interactions – you’ll see that flowchart a little later on.
 
 
