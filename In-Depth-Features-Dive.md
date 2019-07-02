@@ -274,6 +274,24 @@ In moments like these, it is important to review the Interaction record and try 
 |--------|-----------|----------------------|
 | Opportunity Update Error|Reason: Interaction has an Opportunity Key, but could not find associated Opportunity in the system. Please verify that the Opportunity Key is valid.|An Opportunity was created via the Interaction Processor but, for some reason, it was not connected back to the Interaction that created it. This could be because it’s missing the required field(s) for correctly creating an Opportunity. To troubleshoot, check that the Interaction has all the required fields populated for creating an Opportunity, update any fields and re-process\*.|
 |Interaction Duplicate Error|Reason: this Interaction was not processed because it is a possible duplicate of - ' + filteredMap.get(filterKey).Id + ': ' + filteredMap.get(filterKey).First_Name__c + '' + filteredMap.get(filterKey).Last_Name__c + '' + filteredMap.get(filterKey).Email__c;|Interaction loads sometimes have duplicate rows in them. To help solve this, the Interaction Processor has code at the beginning that concatenates First Name + Last Name + Email to create a key that will allow the potential “duplicate” Interaction to be created, but they will go straight to Audit Required and the code will not run for those Interactions. To troubleshoot, compare the 'Audit Required' Interaction record to the Interaction it matched with and decide whether to delete one of the Interactions or update any fields and re-process\*.|
+|Catch-All Lead Insert Error|Reason: Error during Lead insert - ' + error.getMessage() + '.';|For some reason, there was an error when the Lead was being created. This could be because there are missing required fields for creating a Lead. To troubleshoot, check that all the required fields are populated on the Interaction, update any fields, and re-process/*.|
+|Catch-All Lead Conversion Error|Reason: Error during Lead conversion - ' + error.getMessage();|For some reason, there was an error when the Lead was being converted. This could be because there are missing required fields for creating a Contact. To troubleshoot, check that all the required fields are populated on the Interaction, change any fields and re-process\*.|
+
+###Re-Processing Interactions
+Oops, Emily logged an Interaction for Shannon with the wrong birthdate and forgot to include her in a Campaign by mistake. Instead of editing the birthdate field on the Interaction and Contact, as well as adding the Contact to the Campaign manually, Emily is able to re-run the Interaction with the correct birthdate and Campaign information to quickly rectify her mistake.
+
+**But how, do you ask? Follow the steps below to find out:**
+1. Open one of your previous Interaction records.
+2. Edit the Interaction
+   * Set the Status from “Imported” to “New”
+   * Update erroneous information or add new data to the Interaction
+   * Click the Save button
+3. Note the Status of the Interaction after it saved, it should have gone back to “Imported”
+4. Review the Contact and any affected related records to ensure your updates were successful
+
+
+
+
 
 
 
