@@ -136,13 +136,27 @@ The Interactions Package leverages both standard and custom solutions to solve t
 The recommended Duplicate Management rules for both Leads and Contacts are the most basic, using First Name, Last Name, Email address, and/or Constituent ID. Check with your administrator to learn about the duplicate and matching rules setup for your org.
 If you are an administrator, please visit the [Duplicate Management](https://help.salesforce.com/articleView?id=managing_duplicates_overview.htm&type=0&language=en_US&release=208.7) Salesforce help page and the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) for more information about customization options.
 
-# Key Fields for Related Objects
+### Key Fields for Related Objects
 Opportunities, Affiliations, Campaigns, and Campaign Members all come equipped with “Key” fields in the Interactions Package. These fields allow the Interaction Package code to know whether to create a new record or update an existing record, preventing duplicates and keeping your data up to date. All “Key” fields are built using specialized formula fields on the Interactions object and the value is passed to the appropriate related object field via a workflow rule and field update.
 
-The Affiliation Key is built by concatenating two fields: Contact’s 18-digit ID + Affiliated Account’s 15-digit ID
+The Affiliation Key is built by concatenating two fields: 
+**Contact’s 18-digit ID + Affiliated Account’s 15-digit ID**
 
 The Campaign Key is simply the 18-digit ID of the Campaign.
 
-The Campaign Member Key is built by concatenating two fields:Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID
+The Campaign Member Key is built by concatenating two fields:
+**Lead or Contact’s 18-digit ID + Campaign’s 18-digit ID**
 
 These keys allow you to change the Role or Primary designation of an Affiliation without creating a new record as well as updating an existing Campaign Member in a Campaign without creating duplicates. You’ll see all of these in action a little later on. But first, let’s look more closely at the Opportunity Key and the Centralized and Decentralized recruitment models.
+
+### Opportunity Keys – Centralized vs. Decentralized Models
+Because each university and even departments within one university can have very different requirements for how many Opportunities a Contact should have for a single Term, the Interactions Package comes prepared to support two different recruitment models: a centralized model and a decentralized model. For the purposes of this guide, we’ll go back to CU to see how their Undergraduate Admissions office uses the Centralized Recruitment Model while the Graduate programs use the Decentralized Recruitment Model.
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The following discussion is based on how Opportunity Keys come out-of-the-box. Check with your administrator to find out what, if any, customizations have been implemented for your org.
+***
+If you are an administrator, see the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) to learn how you can customize these models to fit your university’s business processes.
+
+### Centralized Recruitment Model – Undergraduate Admissions at CU
+CU’s Undergraduate Admissions department utilizes a single-stream general admissions process whereby, regardless of what declared Major or other academic interests a prospective student has, the prospect submits a single application for admission into the undergraduate programs. Due to this single-stream application process and the many times students can change their academic interests before and even after they apply, the Undergraduate Admissions department at CU requires a prospective student (Contact) to have a single Opportunity record (regardless of academic interest) per Term of interest.
+This means that a student can change their academic interest on web form submissions, event registrations, or other activities that result in an Interaction record without creating a brand new Opportunity record each time. Additionally, since Interaction records serve as a log, a recruiter or admissions officer can easily view all of a potential student’s academic interests in one place, helping them to connect the prospect with current students or faculty in their areas of interest.
+So, how does the Interaction code know not to create a new Opportunity for each different academic interest a student may have for a particular term? By using the Opportunity Key!
