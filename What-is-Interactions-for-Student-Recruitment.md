@@ -48,4 +48,6 @@ Before we delve deeper into exactly how the Interactions Package functions, let�
 
 Below is a diagram that displays the objects (or process, in the case of Lead conversion) Interactions can directly write to or use. This does not show the order of operations for Interactions – you’ll see that flowchart a little later on.
 
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/01_userguide_cc.png" width="100%" /> 
+
 
