@@ -206,3 +206,19 @@ Emily gets a call from Shannon, a student who is interested in pursuing an Execu
 As it turns out, Shannon completed her Bachelor’s degree at CU and already has a Contact record as well as an old, closed/won undergraduate Opportunity record in Salesforce. As Emily continues talking to Shannon, she clicks the “New Interaction” button on Shannon’s Contact record.
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11a_userguide_cc.png" width="100%" /><br>
 
+A pop-up appears to create a new Interaction and is pre-filled with most of the information from Shannon’s Contact record. Emily asks Shannon if any of her bio/demo information has changed, and fills in or updates fields for the new Interaction record:
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/12_userguide_cc.png" width="100%" /><br>
+
+Emily also asks about Shannon’s academic interests, adding the “MBA – Business Administration” Recruitment Interest to the Interaction as well as the “Fall 2018” Term. Since Shannon seems very interested in pursuing her Master’s at CU, Emily sets the Opportunity Stage to “Confirmed Interest.” Emily then connects the Interaction to CU’s Educational Institution Account record for Shannon with a Role of “Student” and Status of “Former.”
+Finally, because Shannon has asked Emily to include her in any mailing lists for information about upcoming events, Emily adds the “Fall 2018 - MBA Mailing List” Campaign to the Interaction with a Campaign Member Status of “Sent.”
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/13_userguide_cc.png" width="100%" /><br>
+
+Emily saves the Interaction once she has hung up with Shannon and watches as Shannon’s bio/demo information on her Contact record is updated, a new Opportunity record is created, the existing Affiliation related to her Contact record is updated from Status “Current” to “Former,” and Shannon is added as a Campaign Member to the “Fall 2018 – MBA Mailing List” Campaign. All of this, just by logging a single Interaction.
+### Creating Interactions Best Practices
+As you can see, Emily greatly benefitted from using Interactions. She was impressed with the ability to update or create multiple records through one Interaction. Emily also appreciated the “New Interaction” button on the Contact record, which allowed her to focus on the important aspects of her conversation with Shannon without having to take time re-entering existing information for Shannon.
+The Contact record is not the only place where such a button exists and there are other use cases for using the other object-specific buttons or the new global action that comes with the Interactions Package. All the object-specific Custom Actions come pre-filled with data from the record you click from to make logging Interactions quick and easy.
+Take a look at the table on the next page to find out where these other custom actions are and some use case examples for each.
+
+
