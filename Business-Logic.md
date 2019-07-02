@@ -18,3 +18,6 @@ Here is an overview of this process:
 
 ![Interactions Creation Overview]()
 
+# Table of Contents
+* [Leveraged Functionality](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Leveraged-Functionality)
+* [Process Overview](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Process-Overview)
