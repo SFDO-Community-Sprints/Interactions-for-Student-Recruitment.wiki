@@ -232,11 +232,11 @@ You are now going to create your very first Interaction records! First, you will
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/15_userguide_cc.png" width="45%" /><br>
 2. Fill in the bio/demo information for the prospect
 3. Fill in the academic interest information for the prospect:
-  * Enter in a future Term (e.g. Fall 2018)
-  * Enter a Recruitment Interest (e.g. MBA – Business Administration)
-  * Select a Lead Source (e.g. Office Visit)
-  * Choose an Admit Type (e.g. New Freshman)
-  * Leave the Opportunity Stage at the default value of “Inquired”
+   * Enter in a future Term (e.g. Fall 2018)
+   * Enter a Recruitment Interest (e.g. MBA – Business Administration)
+   * Select a Lead Source (e.g. Office Visit)
+   * Choose an Admit Type (e.g. New Freshman)
+   * Leave the Opportunity Stage at the default value of “Inquired”
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** If you do not fill in a Term, Recruitment Interest and Opportunity Stage, an Opportunity will not be created. See Troubleshooting Interactions for more!
 ***
