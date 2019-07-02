@@ -242,6 +242,30 @@ You are now going to create your very first Interaction records! First, you will
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/16_userguide_cc.png" width="100%" /><br>
 
+4. Click the **Save **button
+5. Click through the newly created Interaction, Contact, and Opportunity records
+6. Note the “Status” of the Interaction, it should be “Imported”
+7. Note the “Inquiry Date” and “First Inquiry Source” fields on the Opportunity. These fields will not change as new Interactions are logged for the Opportunity.
+
+Congratulations! You’ve just created a new Contact with an Opportunity for a prospective student. Now, let’s create a Contact with an Affiliation for an advisor from a local high school.
+
+# Create an Interaction for a High School Advisor
+1. Select New Interaction from the Global Quick-Action menu
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/17_userguide_cc.png" width="100%" /><br>
+2. Fill in the bio/demo information for the advisor
+3. Fill in the Affiliated Account information for the advisor:
+   * Enter an Affiliated Account (e.g. Liberty High School)
+   * Select an Affiliation Role (e.g. Advisor)
+   * Choose an Affiliation Status (e.g. Current)
+   * Check the Primary Affiliation checkbox
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/18_userguide_cc.png" width="100%" /><br>
+4. Click the **Save **button
+5. Click through the newly created Interaction, Contact, and Affiliation records
+6. Note the “Status” of the Interaction, it should be “Imported”
+7. Note that, because we checked “Primary Affiliation,” Liberty High School is the Primary Educational Institution on the Contact record.
+
+Congratulations! You’ve now created a new Contact and Affiliation for a high school advisor. Read on to find out what you can do if you mistakenly enter incorrect information on an Interaction, and other troubleshooting tips.
+
 
 
 
