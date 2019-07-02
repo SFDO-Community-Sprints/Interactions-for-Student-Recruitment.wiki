@@ -23,3 +23,7 @@ Out-of-the-box, the Interactions App has the following items (tabs) to select fr
 * Reports
 * Dashboards
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/04_userguide_cc.png" width="30%" /> 
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Users may not see all these tabs, depending on your level of access and profile customizations.
+***
