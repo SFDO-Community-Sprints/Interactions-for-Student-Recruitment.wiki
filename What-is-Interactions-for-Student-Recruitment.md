@@ -1,5 +1,6 @@
 - [Why Use Interactions?](#why-use-interactions)
 - [Overview of the Interactions Package](#overview-of-the-interactions-package)
+- [In-Depth Features Dive](#in-depth-features-dive)
 
 Interactions for Student Recruitment is a kit for implementing a recruitment solution for universities by using Salesforce. The kit includes an unmanaged package (the Interactions Package), resource documents (such as this guide), and much more. This guide shows you the best practices of how to use the Interactions Package along with the Education Data Architecture (EDA) to match the right student with your university.
 
@@ -49,5 +50,11 @@ Before we delve deeper into exactly how the Interactions Package functions, let�
 Below is a diagram that displays the objects (or process, in the case of Lead conversion) Interactions can directly write to or use. This does not show the order of operations for Interactions – you’ll see that flowchart a little later on.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/01_userguide_cc.png" width="100%" /> 
+
+# In-Depth Features Dive
+## Navigating the Interactions App
+Once the Interactions Package is installed, there will be a new application available to you called “Interactions” you can select from the App Launcher (seen below). 
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/02_userguide_cc.png" width="100%" /> 
+
 
 
