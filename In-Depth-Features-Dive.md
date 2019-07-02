@@ -94,8 +94,10 @@ Campaigns help you and your department track specific marketing and recruitment 
 ## Opportunities for Recruitment
 Opportunities are an awesome standard Salesforce object with tons of baked-in sales functionality. This is exactly why Interactions for Student Recruitment makes use of this powerful object since you (the recruiter) are, in essence, selling the educational value and experience of your university to prospective students.
 To learn more about how Opportunities work for Sales, visit the [Leads & Opportunities](https://trailhead.salesforce.com/trails/getting_started_crm_basics/modules/admin_intro_opptys_leads) module in Trailhead. The rest of this section assumes you have some knowledge of standard Opportunity functionality including Sales Processes and Opportunity Stage trend reporting.
+
 As we’ve covered in previous sections, Opportunities represent a potential or actual application for your university. Further, unlike standard Salesforce functionality, the Interactions Package connects Opportunities to Contacts via a lookup field on the Opportunity. That way, a Contact (prospective student) can have multiple Opportunities (applications) associated to them.
-Out-of-the-box, the Interactions Package comes ready to support both a centralized and decentralized recruiting process. Additionally, it is recommended to add two sales processes and record types to Opportunities (Inquiry and Applicant) to support different inquiry-level and applicant-level stages. We will talk more about the centralized vs. decentralized model in Matching Records.
+
+Out-of-the-box, the Interactions Package comes ready to support both a centralized and decentralized recruiting process. Additionally, it is recommended to add two sales processes and record types to Opportunities (Inquiry and Applicant) to support different inquiry-level and applicant-level stages. We will talk more about the centralized vs. decentralized model in [Matching Records](## Matching Records).
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your implementation may not separate inquiries vs. applicants. Check with your administrator to discover how the inquiry to applicant pipeline is setup in your org. Admins, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide).
 ***
@@ -171,9 +173,16 @@ The Graduate programs at CU have a very different set of needs because they deal
 
 Not only does each recruiter have their own point of contact with the prospect, they can also see each other’s Opportunities, making it easy to work together to ensure potential students are being matched with the right programs to apply. A win for the School of Business is a win for all the recruiters, regardless of the program they represent.
 Therefore, Opportunities with a “Graduate” Career (based on the Academic Interest, if there is one; otherwise, based on the Recruitment Interest) have their Opportunity Key built by concatenating four fields:<br>
+
 **Contact’s 18-digit ID + Career (Graduate) + Plan of Interest’s 15-digit ID + Term’s 15-digit ID** <br>
 
 _(the Plan’s ID is based on the Academic Interest, if there is one; otherwise it is based on the Recruitment Interest)_<br>
 
 In practice, this means that each time a student requests more information about a different graduate program within the School of Business, individual Opportunity records are created for each area of academic interest (even if they are inquiring about the same Term).
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Users, remember to check with your administrator to find out how Opportunity Keys have been set up for your program, department, and/or school.
+
+Admins, remember these are only two use cases for how to implement a centralized or decentralized recruitment model. Opportunity Key field customizations along with Sharing Settings allow you to implement a variety of models to find the best fit for your business processes. Check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) and [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) for more about customizing Opportunity Keys.
+***
+
 
