@@ -1,3 +1,7 @@
-The Interaction process utilizes native Salesforce Data.com
-Administration Duplicate Management Matching Rules and Duplicate
-Rules.
+The Interaction process utilizes native Salesforce Data.com Administration Duplicate Management Matching Rules and Duplicate Rules. Review the [Customize Duplicate Management Rules and Reports](https://help.salesforce.com/articleView?id=duplicate_prevention_map_of_tasks.htm&type=0) Salesforce Knowledge article for more information about creating duplicate and matching rules in Salesforce.
+
+A Lead Duplicate Rule, Lead Matching Rule, Contact Duplicate Rule and Contact Matching Rule are required for the Interactions process to work, and steps for creating basic versions of these rules are included in the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide). These rules can be altered by a system administrator to meet a university’s business processes, but there are parameters to follow to ensure Interactions work properly.
+
+# Table of Contents
+- [Leveraging Duplicate Management](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/leveraging-duplicate-management)
+- [Matching with Opportunity Key](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/matching-with-opportunity-key)
