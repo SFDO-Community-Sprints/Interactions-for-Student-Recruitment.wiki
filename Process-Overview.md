@@ -1,3 +1,7 @@
+# Table of Contents
+- [Lead Creation](##lead-creation)
+- [Lead Update](##lead-update)
+
 The following sections summarize the steps of the process in the order in which they occur.
 
 ## Lead Creation
