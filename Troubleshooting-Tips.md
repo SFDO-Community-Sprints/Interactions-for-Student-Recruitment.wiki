@@ -1,0 +1,14 @@
+There are some common errors you may run into when the Interaction Process does not run as expected. The Audit Reasons field is designed to help, but here are some tips for narrowing down the issue quickly:
+* If the Interaction Status is at “Imported” but you notice inconsistencies in the way the fields were updated or if duplicate records were created by the process, check the following:
+  * Review the data on the Interaction record involved in the process to see if it could be causing individual fields that are mapped to error (See [Managing Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Managing-Interaction-Mappings)).
+  * Review Duplicate Rules and Matching Rules and compare the Interaction record involved to see if it could be matching to an unexpected record (See [Duplicate Matching](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Matching)).
+* If the Interaction Status is at “Audit Needed,” check if a Lead or Contact is associated at the bottom of the Interaction record. If not, the process hung up on matching to or creating a Lead or Contact.
+  * Search for a matching Lead and/or Contact to see if there is a matching record and compare their fields to see if you can determine what information caused it. It’s possible fields are blank that are preventing duplicate matching from working, but standard Salesforce functionality is identifying the duplicate another way, like through a field that is set as unique but not in the matching criteria.
+  * Look over the data to see if any required field to create a Lead or Contact is missing.
+* For “Audit Needed,” if there is a Contact and there is an Opportunity Key, check if an Opportunity is associated at the bottom of the Interaction record. If not, the process hung up on matching to or creating an Opportunity.
+  * Look at the Opportunity Key Formula field on Interaction. The value will contain the part of the key following the Contact ID. If this key is missing information (like Term), the process may have trouble matching to an existing Opportunity or determining whether a new Opportunity should be created.
+  * Look at other fields required on Opportunity that are not part of the Opportunity Key. If any of these are blank, the process will not be able to create an Opportunity.
+  * Search for the Opportunity in Salesforce using the Last Name and Term. If an Opportunity was created but not written back to the Interaction, another system error prevented this step from occurring.
+
+If you have read the Audit Reason and tried these tips and still cannot identify the problem, turn on debug logs and edit and save the Interaction to find more information about the issue. See the [Debug Log](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Debug-Log) section in the Salesforce Developer Guide for more information.
+
