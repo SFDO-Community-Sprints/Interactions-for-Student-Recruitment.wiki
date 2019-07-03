@@ -24,5 +24,5 @@ The following fields are included on the Interaction Mapping record:
 # Table of Contents
 * [Managing Interactions Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Managing-Interaction-Mappings)
 * [Interaction Mappings Advanced Functionality](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interaction-Mappings-Advanced-Functionality)
-* [Errors](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interaction-Mappings-Errors)
+* [Interaction Mappings Errors](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interaction-Mappings-Errors)
 * [Connect an Additional Object](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Connect-an-Additional-Object)
