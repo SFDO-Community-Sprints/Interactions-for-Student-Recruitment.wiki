@@ -332,6 +332,7 @@ Interaction Mappings also include the ability to write Lead fields directly to a
 The Interactions Package comes out-of-the-box with some new report types, sample reports, and sample dashboards for recruiters and administrators. We will only cover the new Recruiter Dashboard in this section. See the Installation and Configuration Guide for reports and a dashboard specific to admins.
 ### New Report Types
 The new report types are:
+
 |Report Type Name|Objects (In order of Primary, Secondary, and/or Tertiary)|Report Type Category|Sample Report Name(s) and Use Cases|
 |---------------|------------|--------------------------|------------------|
 |Campaigns with Contacts with Opportunities|Campaigns, Contacts, Opportunities|Campaign|This report type can be used to bring in data from Campaigns, Contact, and Opportunities. The sample report “Campus Visit Academic Info” allows recruiters to quickly see Campaign Member’s academic interest information per Campus Visit Campaign along with Campaign Member’s Contact information.|
