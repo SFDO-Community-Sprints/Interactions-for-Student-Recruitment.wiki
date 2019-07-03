@@ -86,7 +86,7 @@ Additional Lead fields include:
 * **Ethnicity** – a single-select picklist with the following out-of-the-box options:
   * Hispanic or Latino
   * Not Hispanic or Latino
-* Gender – a single-select picklist with the following out-of-the-box options:
+* **Gender** – a single-select picklist with the following out-of-the-box options:
   * Male
   * Female
 
@@ -104,7 +104,7 @@ Out-of-the-box, the Interactions Package comes ready to support both a centraliz
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your implementation may not separate inquiries vs. applicants. Check with your administrator to discover how the inquiry to applicant pipeline is setup in your org. Admins, check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide).
 ***
 ### The Student Recruitment Model
-The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:<br>
+The Student Recruitment Model demonstrates the common path a prospective student goes through from being a purchased list name to a graduate of your university. Additionally, it is the primary data model that Interactions for Student Recruitment follows:<br><br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/06_userguide_cc.png" width="100%" /><br>
 
 This chart follows Luke Andrews through his recruitment experience and shows how Interactions played a role at both the Inquiry and Applicant levels for Luke. 
@@ -113,17 +113,17 @@ Recruiters market to the Contact through the Opportunity record with personalize
 **(8)** Down the line, the Contact successfully finishes their degree on time and this information is added to his Applicant Opportunity for reporting purposes.
 
 ### The Opportunity Pipeline
-The full Opportunity Pipeline for recruitment starts at the point of inquiry (numbers 2 and 3 in the Student Recruitment Model) and tracks the Contact’s progress through the Inquiry stages:
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/07_userguide_cc.png" width="100%" /><br>
+The full Opportunity Pipeline for recruitment starts at the point of inquiry (numbers 2 and 3 in the Student Recruitment Model) and tracks the Contact’s progress through the Inquiry stages:<br><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/07_userguide_cc.png" width="100%" /><br><br>
 
 As the Contact accumulates more meaningful Interactions, the recruiter (you) can manually push the Opportunity through the stages as you build a relationship with the student and they accrue Interactions. The ultimate goal of the Inquiry level is to reach the stage of “Applied.” Reaching this stage will automatically convert the Opportunity record’s record type from Inquiry to Applicant.
-There is no Closed/Won stage at the Inquiry Level. The Closed/Lost stage at the Inquiry level included in the package is “No Longer Interested.”
+There is no Closed/Won stage at the Inquiry Level. The Closed/Lost stage at the Inquiry level included in the package is “No Longer Interested.”<br>
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** Your administrator may have automated or changed some of the recommended stages to customize them to your school’s recruitment process. Check with them to find out your org’s best practices and at exactly what point the Inquiry Opportunity is converted to an Applicant Opportunity.
 ***
-
-Once the Opportunity record for a Contact is converted from the Inquiry record type to the Applicant record type, the Opportunity stages displayed are updated to reflect the second half of the Opportunity Pipeline, the Applicant stages:
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/08_userguide_cc.png" width="100%" /><br>
+<br>
+Once the Opportunity record for a Contact is converted from the Inquiry record type to the Applicant record type, the Opportunity stages displayed are updated to reflect the second half of the Opportunity Pipeline, the Applicant stages:<br><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/08_userguide_cc.png" width="100%" /><br><br>
 
 Applicant stages are designed to help you track the student’s progress through the application process. They may still be accumulating Interactions during these stages which can be used by admissions officers to identify prospective students with the highest level of interest in coming to your university, if admitted.
 The Closed/Won stage at the Applicant level included in the package is “Enrolled.” The Closed/Lost stages at the Applicant level included are “Withdrawn” and “Denied.”
