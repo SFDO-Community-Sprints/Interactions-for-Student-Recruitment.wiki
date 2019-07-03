@@ -13,7 +13,7 @@ To resolve this error, an admin should find the Interaction record that matched 
 
 ## Opportunity Update Error
 
-This error occurs if there is no Opportunity associated to the Interaction, but the Opportunity Key is not blank. This could be because no Opportunity was created, or an Opportunity was created and another error prevented it from being written back to the Interaction. See Troubleshooting Tips.
+This error occurs if there is no Opportunity associated to the Interaction, but the Opportunity Key is not blank. This could be because no Opportunity was created, or an Opportunity was created and another error prevented it from being written back to the Interaction. See [Troubleshooting Tips](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Troubleshooting-Tips).
 
 ```
 Reason: Interaction has an Opportunity Key, but could not find 
