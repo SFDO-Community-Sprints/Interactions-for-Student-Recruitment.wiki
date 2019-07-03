@@ -340,6 +340,10 @@ The new report types are:
 
 To learn more about creating your own custom report types, see the [Set Up a Custom Report Type](https://help.salesforce.com/articleView?id=reports_report_type_setup.htm&type=0&language=en_US) documentation in Salesforce help.
 
+### Recruiter Dashboard
+The Recruiter Dashboard is specifically designed with the recruiter in mind with graphics like “This Month’s Academic Interactions,” “Opportunities Created This Week,” and many others! Check it out:
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/22_userguide_cc.jpg" width="80%"/><br>
 
 
 
