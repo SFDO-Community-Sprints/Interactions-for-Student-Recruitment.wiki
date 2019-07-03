@@ -317,6 +317,30 @@ For example, CU has a field for each student’s ID number. Only their integrati
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/21_userguide_cc.png" width="30%"/>
 
+**Insert Null**
+
+Normally, Interaction Mapping records will not overwrite an existing value on a target object’s field with a blank value from an Interaction record. However, Insert Null is a checkbox on Interaction Mappings that does allow a blank or “null” value to be passed from a source field on an Interaction to its target field. There are a variety of reasons why an administrator would choose to check this box.
+
+***
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** For both Skip Mapping and Insert Null, remember to check with your administrators to find out which Interaction Mappings have these settings enabled and what you should expect.
+***
+
+**Lead to Interactions**
+Interaction Mappings also include the ability to write Lead fields directly to an Interaction if that Interaction is used to convert an existing Lead. This prevents information from being lost on converted Leads during the Interaction process and allows those fields to be mapped directly to other supported objects where Standard Lead Field Mapping is unavailable (i.e. to Opportunities, Affiliations and Campaign Member).
+
+## Reports and Dashboards
+The Interactions Package comes out-of-the-box with some new report types, sample reports, and sample dashboards for recruiters and administrators. We will only cover the new Recruiter Dashboard in this section. See the Installation and Configuration Guide for reports and a dashboard specific to admins.
+### New Report Types
+The new report types are:
+|Report Type Name|Objects (In order of Primary, Secondary, and/or Tertiary)|Report Type Category|Sample Report Name(s) and Use Cases|
+|---------------|------------|--------------------------|------------------|
+|Campaigns with Contacts with Opportunities|Campaigns, Contacts, Opportunities|Campaign|This report type can be used to bring in data from Campaigns, Contact, and Opportunities. The sample report “Campus Visit Academic Info” allows recruiters to quickly see Campaign Member’s academic interest information per Campus Visit Campaign along with Campaign Member’s Contact information.|
+|Contacts with Opportunities|Contacts, Opportunities|Accounts & Contacts|This report type shows only Contacts with Opportunities. The sample report “Opportunities Stage Pipeline” shows all Opportunities and their stages. The details of the report provide the recruiter with the prospective student’s Contact information.|
+
+To learn more about creating your own custom report types, see the [Set Up a Custom Report Type](https://help.salesforce.com/articleView?id=reports_report_type_setup.htm&type=0&language=en_US) documentation in Salesforce help.
+
+
+
 
 
 
