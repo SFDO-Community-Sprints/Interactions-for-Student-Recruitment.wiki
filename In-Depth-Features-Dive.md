@@ -186,6 +186,7 @@ In practice, this means that each time a student requests more information about
 
 Admins, remember these are only two use cases for how to implement a centralized or decentralized recruitment model. Opportunity Key field customizations along with Sharing Settings allow you to implement a variety of models to find the best fit for your business processes. Check out the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) and [Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide) for more about customizing Opportunity Keys.
 ***
+<br>
 ## Interactions Features
 And now, the moment you’ve all been waiting for: Interactions! In this section, we’ll look at exactly how the Interaction code functions (its order of operations), discuss some best practices for creating Interactions, and troubleshooting. You’ll even create some Interaction records to see them in action!
 
@@ -205,23 +206,24 @@ Since everyone learns differently, we’ve provided the same Interaction Model a
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/10_userguide_cc.jpg" width="100%" /><br>
 ### Emily Logs her First Interaction
 Emily gets a call from Shannon, a student who is interested in pursuing an Executive MBA degree at CU’s School of Business. Emily asks Shannon for her full name and email address to search for her in Salesforce while asking Shannon about her past educational experience and what she hopes to gain from receiving her Master’s degree.
-As it turns out, Shannon completed her Bachelor’s degree at CU and already has a Contact record as well as an old, closed/won undergraduate Opportunity record in Salesforce. As Emily continues talking to Shannon, she clicks the “New Interaction” button on Shannon’s Contact record.
+As it turns out, Shannon completed her Bachelor’s degree at CU and already has a Contact record as well as an old, closed/won undergraduate Opportunity record in Salesforce. As Emily continues talking to Shannon, she clicks the “New Interaction” button on Shannon’s Contact record.<br><br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11a_userguide_cc.png" width="100%" /><br>
 
-A pop-up appears to create a new Interaction and is pre-filled with most of the information from Shannon’s Contact record. Emily asks Shannon if any of her bio/demo information has changed, and fills in or updates fields for the new Interaction record:
+A pop-up appears to create a new Interaction and is pre-filled with most of the information from Shannon’s Contact record. Emily asks Shannon if any of her bio/demo information has changed, and fills in or updates fields for the new Interaction record:<br>
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/12_userguide_cc.png" width="100%" /><br>
 
 Emily also asks about Shannon’s academic interests, adding the “MBA – Business Administration” Recruitment Interest to the Interaction as well as the “Fall 2018” Term. Since Shannon seems very interested in pursuing her Master’s at CU, Emily sets the Opportunity Stage to “Confirmed Interest.” Emily then connects the Interaction to CU’s Educational Institution Account record for Shannon with a Role of “Student” and Status of “Former.”
-Finally, because Shannon has asked Emily to include her in any mailing lists for information about upcoming events, Emily adds the “Fall 2018 - MBA Mailing List” Campaign to the Interaction with a Campaign Member Status of “Sent.”
+Finally, because Shannon has asked Emily to include her in any mailing lists for information about upcoming events, Emily adds the “Fall 2018 - MBA Mailing List” Campaign to the Interaction with a Campaign Member Status of “Sent.”<br>
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/13_userguide_cc.png" width="100%" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/13_userguide_cc.png" width="85%" /><br>
 
 Emily saves the Interaction once she has hung up with Shannon and watches as Shannon’s bio/demo information on her Contact record is updated, a new Opportunity record is created, the existing Affiliation related to her Contact record is updated from Status “Current” to “Former,” and Shannon is added as a Campaign Member to the “Fall 2018 – MBA Mailing List” Campaign. All of this, just by logging a single Interaction.
+
 ### Creating Interactions Best Practices
 As you can see, Emily greatly benefitted from using Interactions. She was impressed with the ability to update or create multiple records through one Interaction. Emily also appreciated the “New Interaction” button on the Contact record, which allowed her to focus on the important aspects of her conversation with Shannon without having to take time re-entering existing information for Shannon.
 The Contact record is not the only place where such a button exists and there are other use cases for using the other object-specific buttons or the new global action that comes with the Interactions Package. All the object-specific Custom Actions come pre-filled with data from the record you click from to make logging Interactions quick and easy.
-Take a look at the following table on to find out where these other custom actions are and some use case examples for each.
+Take a look at the following table on to find out where these other custom actions are and some use case examples for each.<br><br>
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/14_userguide_cc.png" width="100%" /><br>
 
@@ -230,7 +232,7 @@ You are now going to create your very first Interaction records! First, you will
 
 **Create an Interaction for a Prospect**
 
-1. Select New Interaction from the Global Quick Action menu:
+1. Select New Interaction from the Global Quick Action menu:<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/15_userguide_cc.png" width="45%" /><br>
 2. Fill in the bio/demo information for the prospect
 3. Fill in the academic interest information for the prospect:
@@ -238,7 +240,7 @@ You are now going to create your very first Interaction records! First, you will
    * Enter a Recruitment Interest (e.g. MBA – Business Administration)
    * Select a Lead Source (e.g. Office Visit)
    * Choose an Admit Type (e.g. New Freshman)
-   * Leave the Opportunity Stage at the default value of “Inquired”
+   * Leave the Opportunity Stage at the default value of “Inquired”<br>
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** If you do not fill in a Term, Recruitment Interest and Opportunity Stage, an Opportunity will not be created. See [Troubleshooting Interactions](#Troubleshooting-Interactions) for more!
 ***
@@ -252,7 +254,7 @@ You are now going to create your very first Interaction records! First, you will
 Congratulations! You’ve just created a new Contact with an Opportunity for a prospective student. Now, let’s create a Contact with an Affiliation for an advisor from a local high school.
 
 **Create an Interaction for a High School Advisor**
-1. Select New Interaction from the Global Quick-Action menu
+1. Select New Interaction from the Global Quick-Action menu<br>
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/17_userguide_cc.png" width="100%" /><br>
 2. Fill in the bio/demo information for the advisor
 3. Fill in the Affiliated Account information for the advisor:
