@@ -343,7 +343,7 @@ To learn more about creating your own custom report types, see the [Set Up a Cus
 ### Recruiter Dashboard
 The Recruiter Dashboard is specifically designed with the recruiter in mind with graphics like “This Month’s Academic Interactions,” “Opportunities Created This Week,” and many others! Check it out:
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/22_userguide_cc.jpg" width="80%"/><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/22_userguide_cc.jpg" width="100%"/><br>
 
 
 
