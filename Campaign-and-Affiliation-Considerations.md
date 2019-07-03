@@ -5,4 +5,4 @@ When setting up a Campaign that has its Campaign Members created via Interaction
 ## Campaign Active Checkbox
 To add a Campaign on an Interaction record via either of the Campaign lookup fields, the Campaign must have its Active checkbox field set to true, or checked. If a Campaign does not have the Active checkbox checked, it will not be searchable via the Campaign lookup fields.
 # Affiliations
-The Interactions Package leverages native HEDA functionality to create Affiliations. Check out HEDA’s [Create Accounts and Affiliations](https://trailhead.salesforce.com/en/modules/highered_heda_build/units/highered_heda_build_affiliations) module in Trailhead to learn more about Affiliation records.
+The Interactions Package leverages native HEDA functionality to create Affiliations. Check out EDA’s [Create Accounts and Affiliations](https://trailhead.salesforce.com/en/modules/highered_heda_build/units/highered_heda_build_affiliations) module in Trailhead to learn more about Affiliation records.
