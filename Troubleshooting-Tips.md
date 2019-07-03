@@ -10,5 +10,5 @@ There are some common errors you may run into when the Interaction Process does 
   * Look at other fields required on Opportunity that are not part of the Opportunity Key. If any of these are blank, the process will not be able to create an Opportunity.
   * Search for the Opportunity in Salesforce using the Last Name and Term. If an Opportunity was created but not written back to the Interaction, another system error prevented this step from occurring.
 
-If you have read the Audit Reason and tried these tips and still cannot identify the problem, turn on debug logs and edit and save the Interaction to find more information about the issue. See the [Debug Log](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Debug-Log) section in the Salesforce Developer Guide for more information.
+If you have read the Audit Reason and tried these tips and still cannot identify the problem, turn on debug logs and edit and save the Interaction to find more information about the issue. See the [Debug Log](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debugging_debug_log.htm) section in the Salesforce Developer Guide for more information.
 
