@@ -77,3 +77,15 @@ For the Interactions process to receive all the information needed in the error 
 ```
 (Matching Criteria) AND (Account EXACT OR (Matching Criteria))
 ```
+
+Here is how it looks in the Contact Matching Rule used in the documentation:
+
+```
+(Contact FirstName is a FUZZY match AND Contact LastName is an EXACT match AND (Contact Email is an EXACT match OR Constituent ID is an EXACT match)) AND (Account is an EXACT match OR (Contact FirstName is a FUZZY match AND Contact LastName is an EXACT match AND (Contact Email is an EXACT match OR Constituent ID is an EXACT match))
+```
+
+Keep the following in mind when altering this Matching Rule:
+* Follow the formatting described above, including the parentheses
+* The matching criteria on the Contact Matching Rule must match the matching criteria from the Lead Matching rule as closely as possible
+* Any field included in the matching criteria must be mapped to the Contact in the standard Lead Mappings in setup on the Lead Object
+* Any field included in the matching criteria must be mapped from Interaction to Contact using an Interaction Mapping record
