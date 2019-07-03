@@ -255,7 +255,7 @@ Congratulations! You’ve just created a new Contact with an Opportunity for a p
 
 **Create an Interaction for a High School Advisor**
 1. Select New Interaction from the Global Quick-Action menu<br>
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/17_userguide_cc.png" width="85%" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/17_userguide_cc.png" width="60%" /><br>
 2. Fill in the bio/demo information for the advisor
 3. Fill in the Affiliated Account information for the advisor:
    * Enter an Affiliated Account (e.g. Liberty High School)
