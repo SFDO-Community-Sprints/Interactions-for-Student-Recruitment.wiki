@@ -1,6 +1,18 @@
-# Table of Contents
-- [Lead Creation](##lead-creation)
-- [Lead Update](##lead-update)
+## Table of Contents
+- [Lead Creation](#lead-creation)
+- [Lead Update](#lead-update)
+- [Storing Values From Existing Leads](#storing-values-from-existing-leads)
+- [Campaign Member Creation for Lead Only](#campaign-member-creation-for-lead-only)
+- [Campaign Member Update for Lead Only](#campaign-member-update-for-lead-only)
+- [Lead Conversion](#lead-conversion)
+- [Contact Creation](#contact-creation)
+- [Contact Update](#contact-update)
+- [Lead to Interaction Mappings](#lead-to-interaction-mappings)
+- [Opportunity Creation](#opportunity-creation)
+- [Opportunity Update](#opportunity-update)
+- [Affiliation Creation](#affiliation-creation)
+- [Affiliation Update](#affiliation-update)
+- [Campaign Member Creation or Update](#campaign-member-creation-or-update)
 
 The following sections summarize the steps of the process in the order in which they occur.
 
