@@ -46,3 +46,34 @@ Please note the following:
 * If both Academic Interest and Recruitment Interest are blank or have no Career listed, the formula will return NULL, and will skip the Opportunity steps in the process.
 * If the Term is blank, the Opportunity Key will not contain all the necessary information, and this could cause duplicate issues.
 * Because inquiries normally provide only a Recruitment Interest and applications an Academic Interest, the Recruitment Interest associated to the Academic Interest is used in the decentralized model when possible so applications received can be easily matched to previous inquiries. Associate Academic Interests to Recruitment Interests where possible to take advantage of this design and prevent duplicate Opportunities from being created.
+
+## Apex Code Opportunity Key Creation
+
+The Interactions process attempts to create an Opportunity with a CloseDate of Today, a StageName matching the Opportunity_Stage__c field on Interaction, the AccountId of the Administrative Account found or created in an earlier step in the process, and the Opportunity_Key__c equaling the Contact ID of the Contact found or created in an earlier step plus the Opportunity_Key__c field on Interaction, shown below.
+
+![Apex Code Opportunity Key Creation Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/08_Technical_ACOKC.png)
+
+Because the Opportunity Key field on Opportunity is a unique text field, Salesforce will send back an error if the key matches an existing Opportunity. This error will include the ID of the existing Opportunity, which the code will use to update the record instead of creating a new one.
+
+### Opportunity Key Workflow
+
+Opportunities can be created or updated outside of Interactions, so it is necessary to ensure the Opportunity Key is set and correct for all Opportunity records. This is done through a workflow rule and field update.
+
+![Opportunity: Update Opportunity Key Workflow](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/09_Technical_OKW.png)
+
+The workflow rule evaluates to true when an Opportunity is created or edited and the Opportunity_Key__c does not match the expected value based on the Contact ID followed by the Opportunity Key formula. 
+When the workflow rule evaluates to true, the field update runs, which sets the Opportunity_Key__c field to the Contact ID + the Opportunity Key formula.
+
+![Opportunity Key Field Update](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/10_Technical_OKW.png)
+
+### Centralized Opportunity Key Example
+
+![Centralized Opportunity Key Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/11_Technical_COKE.png)
+
+The Opportunity Key is Contact ID.Undergraduate.Term ID
+
+### Decentralized Opportunity Key Example
+
+![Decentralized Opportunity Key Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/12_Technical_DOKE.png)
+
+There is no Academic Interest on this record, so the Opportunity Key is Contact ID.Graduate.Recruitment Interest ID.Term ID
