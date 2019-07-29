@@ -1,10 +1,18 @@
 ## Table of Contents
 * [Unit 3.1 – Get Started with Campaigns for Recruitment](#unit-31--get-started-with-campaigns-for-recruitment)
+  * [Learning Objectives](#31-learning-objectives)
   * [Campaigns, Interactions and Recruitment](#campaigns-interactions-and-recruitment)
     * [Campaigns and Interactions](#campaigns-and-interactions)
   * [Lead Sources for Recruitment](#lead-sources-for-recruitment)
     * [Create an Interaction with a Lead Source](#create-an-interaction-with-a-lead-source)
   * [Resources](#31-resources)
+* [Unit 3.2 – Create and Report on Campaign Members and Interactions](#unit-32--create-and-report-on-campaign-members-and-interactions)
+  * [Learning Objectives](#32-learning-objectives)
+  * [Campaign Member Statuses](#campaign-member-statuses)
+    * [Add new Campaign Member Statuses to Campaigns and Interactions](#add-new-campaign-member-statuses-to-campaigns-and-interactions)
+  * [Analyze Recruitment Data](#analyze-recruitment-data)
+    * [Using the Recruiter Dashboard to Report on Campaigns](#using-the-recruiter-dashboard-to-report-on-campaigns)
+  * [Resources](#32-resources)
 
 ## Unit 3.1 – Get Started with Campaigns for Recruitment
 
@@ -68,3 +76,77 @@ Carmen has created the records and tracked the necessary information for Shannon
 * [Interactions Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
 * [Configure Campaign Influence Salesforce documentation](https://help.salesforce.com/articleView?id=campaigns_influence_setup.htm&type=5)
 * [Add or create a new Lead Source Salesforce Knowledge article](https://help.salesforce.com/articleView?id=000321510&language=en_US&type=1&mode=1)
+
+## Unit 3.2 – Create and Report on Campaign Members and Interactions
+
+#### 3.2 Learning Objectives
+After completing this module, you will be able to:
+* Describe the process of adding a Campaign Member Status to Interactions
+* Create Campaign Members with Interactions
+* Report on Campaign Members and Lead Sources
+
+### Campaign Member Statuses
+
+CU is now using Campaigns to track their events to see how many people registered and attended, or registered but were no shows. To identify those who registered previously and attended or not, recruiters use custom Campaign Member Statuses such as “Registered”, “Attended” and “No Show”.
+
+Additionally, they’ve created workflows to automatically send a confirmation email after registration and an event reminder email to all those with a status of “Registered” two days before the event to provide them with a daily parking pass and campus map. Take a look at a Campus Tour Campaign:
+
+![Campus Tour Campaign Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2a.png)
+
+In the last unit, we followed Carmen, an Undergraduate Admissions officer. When hosting a Campus Tour event, Carmen logs Interactions for each student that signs in with her to update their Campaign Member Status to “Attended” and any other information the prospective student gives her. However, she’s realized that with every Campus Tour that is held, there are always a few students who simply show up for the tour without having registered. Since the “Attended” status indicates a prospect who registered and attended the event, she wants to add a new status for walk-ins.
+
+To do this, Carmen needs to add the new Campaign Member Status value to both the Campaign and the Interactions object. She adds the new Status to the Campaign via the Campaign Member Statuses related list on the “Campus Tour” Campaign, and asks the system administrator, Stella, to update the Campaign Member Status picklist field on Interactions. Follow along using the steps below:
+
+#### Add new Campaign Member Statuses to Campaigns and Interactions
+
+1. Click on the New Interaction button on the Campaign record.
+2. Select New Interaction
+3. Fill in the details for Bryan Smith. Specifically include...
+    1. His first and last name: Bryan Smith
+    2. An email address
+    3. A Lead Source of “Campus Visit”
+    4. A Recruitment Plan of “Bachelor – English”
+    5. A Term of “Spring 2018”
+    6. Ensure the Campaign, “Campus Tour”, is pre-filled
+    7. Set the Campaign Member Status to “Walk-In”
+4. Click the Save button
+5. View Bryan’s Contact record. Look at the Campaign History related list and note that he was added with a status of “Walk-In.”
+
+Additionally, check out the Campaign and/or Opportunity to see how they’re connected. Since Bryan is new to the system and this is his first Campaign and Opportunity, the Opportunity should have been added to the Opportunities related list on the Campus Tour Campaign record.
+
+### Analyze Recruitment Data
+
+Carmen wants to report on the Contacts and Opportunities related to the Campus Tours she’s held in the past week. She utilizes the Recruiter Dashboard Stella, the system administrator, told her and her team about as a starting point:
+
+#### Using the Recruiter Dashboard to Report on Campaigns
+
+1. Select the Dashboards tab
+2. Click on All Folders
+3. Select Interaction Dashboards
+4. Click on Recruiter Dashboard
+
+![Dashboard Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2b.png)
+
+5. Locate the Campus Visit Academic Info component in the bottom right of the Dashboard and click on the “Campus Tour” label at the bottom to open a filtered version of the report
+
+![Campus Visit Academic Information Dashboard Widget Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2c.png)
+
+6. Click the gear icon to access Options, check the box next to Details and Apply to see more information about the Opportunity and Contact found in the report
+
+![Report Widget Options Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2d.png)
+
+Carmen was able to identify the Opportunities created from Campus Tours, and drill down to see the Oppor- tunity and Contact data. However, Carmen’s director wants a high-level understanding of all their data sources for this year. Carmen’s steps are below:
+
+1. Select the Dashboards tab
+2. Click on the Recruiter Dashboard from the Recent section
+3. Find the component called This Year’s First Inquiry Sources in the top middle of the Dashboard
+
+![First Year Inquiry Sources Dashboard Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2e.png)
+
+4. Your graph should return at least one record with a First Inquiry Source of Campus Visit
+
+Now that you know how Interactions uses Campaigns, Campaign Members, and Lead Sources to easily track how data enters Salesforce to help you analyze the best way to connect with prospects, it’s time to try it out for yourself. Create more test data, update the dashboard to fit your unique use cases, and you will see for yourself how these tools can greatly enhance your recruitment processes.
+
+### 3.2 Resources
+* [Interactions User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
+* [Lightning Experience Reports & Dashboards Trailhead Module](https://trailhead.salesforce.com/en/content/learn/modules/lex_implementation_reports_dashboards)
