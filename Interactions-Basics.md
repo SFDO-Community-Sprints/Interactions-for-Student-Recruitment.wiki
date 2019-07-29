@@ -170,3 +170,52 @@ As you know, Interactions act as a staging table and audit log for inbound data.
 Interaction Mapping records determine where the values from each field on an Interaction go. A single Interaction field can be mapped to multiple target fields, such as these mappings from the Affiliated Account field on Interactions, which populate fields on Affiliations, Leads, and Opportunities, depending on which of those records are created or modified.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3d.png" width="75%" />
+
+The Plan object contains a Recruitment Plan record type and Academic Plan record type, each with their own page layout. Academic Plans represent the official degrees or programs of study a student applies to and is enrolled in. Often, these records are integrated with other resources, such as an online application, an online course catalog, or a student information system. Academic Plans can be grouped under Recruitment Plans, which are marketable values that may be used in Request for Information forms, event registrations, or to test interest in degrees or programs that are not currently offered. 
+
+Additionally, Plan records (whether it’s the Academic or Recruitment type) also have an Account lookup field to connect to the departments, schools, or colleges at your university with related lists on those Account records. This gives the ability to view all the Academic or Recruitment Plans associated to a particular department, school, or college.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3e.png" width="75%" />
+
+**Important Fields**
+Next, let’s look at some of the fields that have been added to standard Salesforce and EDA objects:
+
+|Object|Field|Description|
+|-|-|-|
+|Affiliation|Upsert Key|A unique external ID used by the Interaction process to upsert Affiliation records and prevent duplicates. (ContactID.AccountID)|
+|Campaign|Campaign Key|An external ID for websites or integrations to reference this Campaign. If left blank when the Campaign is created or edited, a workflow rule sets it to the 18-digit Salesforce ID.|
+|Campaign Member|Campaign Member Key|A unique external ID used by the Interaction process to upsert Campaign Members and prevent duplicates. (LeadID.CampaignID)|
+|Contact|Constituent ID|A unique external ID to identify contacts using ID’s from other databases, such as a student information system.|
+|Opportunity|Contact|A lookup field to Contact. A trigger creates a Contact Role on the Opportunity based on this field for standard reporting and to track Campaign Influence. Used in building the Opportunity Key.|
+|Opportunity|Recruitment Plan|The marketable degree or program the Contact is interested in. By default, it is used in the Opportunity Key unless an Academic Plan is provided on the Opportunity.|
+|Opportunity|Academic Plan|The official degree or program the Contact has applied to.|
+|Opportunity|Term|The academic period the Contact is interested in. By default, it is used in building the Opportunity Key.|
+|Opportunity|Opportunity Key|An external ID used by the Interaction process to upsert Opportunities and prevent duplicates. (ContactID.Undergrad.TermID) or (ContactID.Graduate.RecruitmentPlanID.TermID)|
+
+Here is an example Opportunity record with some of the new fields populated:
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3f.png" width="75%" />
+
+See the [Interactions Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx) for a full list of objects, fields, and other metadata included in Interactions for Student Recruitment.
+
+### Adding Lightning Actions
+Now that Stella has familiarized herself with navigating and identifying new objects and fields in Interactions for Student Recruitment, she turns her attention to the custom Quick Actions included in the package. Because Interaction records allow users to create and update multiple records at once while leveraging duplicate matching rules, Stella wants to encourage her users to create new Contacts, Affiliations, Opportunities, and Campaign Members by creating Interaction records. The most effective way to do this is to remove the standard Convert, Create, and Edit buttons from these objects.
+
+Stella knows that these object-specific Quick Actions can help by also providing the following benefits:
+* Adding Actions directly to the record layouts users are looking at means fewer clicks
+* Object-specific actions can be prefilled with information from the record they appear on
+* Prefilled fields can be included on the Action layout or hidden, depending on whether the user will need to edit them for specific use cases
+* Actions include only the fields users need to see and populate based on the use case
+
+**Note:** Picklist fields cannot be prefilled using a formula, so picklist fields on Actions will often be blank, even if the matching field on the record has a value.
+
+Stella followed the steps below to add the Actions provided in Interactions for Student Recruitment to the Global Actions menu, and the Lead, Contact, Opportunity, and Campaign layouts.
+
+**Add the New Interaction action to Global Actions**
+1. Log into the org where Interactions for Student Recruitment is installed. 
+1. Go to Setup > User Interface > Global Actions > Publisher Layouts.
+1. Click Edit next to the Global Layout.
+1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and          Lightning Experience Actions section.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3f.png" width="75%" /><br>
+1. Save.
+1. The Action can now be access from Global Actions menu found on most Lightning pages.
+
+ 
