@@ -50,7 +50,7 @@ With the help of these products and the Salesforce platform, the stakeholders at
 * Describe how the Interactions data model relates to the Salesforce and EDA data models
 * Understand how the Interactions process leverages EDA
 
-# How Interactions Can Help CU 
+### How Interactions Can Help CU 
 In the last unit, you met CU, a higher education institution that is ready to transform their recruitment using Salesforce, EDA, and Interactions for Student Recruitment. Now, meet Stella, the newest member of the Connected University family and their new Salesforce system administrator! Stella knows they need an innovative, strong, and flexible CRM tool to accomplish their needs and that Salesforce’s platform and EDA will deliver when it comes to current students. But will Interactions for Student Recruitment meet all their needs when it comes to recruitment?
 
 Let’s take a look at the specific requirements Stella gathered from the teams that are most interested in adopting Salesforce for recruitment and how Interactions can fulfill each requirement.
@@ -76,3 +76,55 @@ Stella knows that when it comes to integrating other databases with Salesforce, 
 **User-friendly record creation and modification**<br>
 While collecting these requirements, it is clear to Stella that admissions staff members want to focus on connecting with prospects and helping applicants, not entering data. But data is important! Interactions for Student Recruitment streamlines the data entry process by using customizable global and object-specific Actions. Object-specific Actions give the ability to create New Interactions from Leads, Contacts, Opportunities, and Campaigns, saving Stella’s end-users clicks, keeping records in context, and ensuring entered data ends up in the right place. Some of the fields even come pre-filled, so the recruiters don’t have to waste time re-typing information that is pre-existing on the various records.
 
+**The ability to track points of contact and data sources**<br>
+With all this awesomeness, Stella realizes that the marketing teams and admissions managers will also greatly benefit from Interactions for Student Recruitment. These users need a clear idea of what recruitment strategies are working, and where data is coming from, to continue to attract the best students to Connected University. By funneling all data loads and updates through the Interactions object, the university can track vital information such as Lead Source and Campaign Influence to give due credit to successful marketing efforts.
+
+**A strong and industry-proven data model**<br>
+Stella is familiar with Salesforce but she is new to higher education’s use of Salesforce. She does some research and finds out that Salesforce officially launched EDA (Education Data Architecture) in March 2016 to provide an object structure and functionality that supports higher education institutions and sets them up for success on the Salesforce platform. Institutions are able to build upon a foundation supported by Salesforce and the Higher Ed community. Interactions for Student Recruitment uses the core EDA functionality and expands on it to provide additional functionality within that same trusted framework. With these tools, Stella is excited to use Interactions for Student Recruitment and sees the potential for supporting the entire student life-cycle with EDA on Salesforce.
+
+### Salesforce and EDA Standard Objects for Recruiting
+We’ve talked a lot about how Interactions for Student Recruitment builds upon the core Salesforce and EDA objects and functionality to help universities make the best use of the technology Salesforce provides. This not only ensures universities are aligned with best practices in the higher education industry, it also keeps them at the forefront of technology used across industries.
+
+We introduced you to most of the objects used in Interactions for Student Recruitment in the previous section. Before continuing, let’s look at the Interactions for Student Recruitment data model, so you can see how all the objects, standard and custom, are connected.
+
+The icon in the left corner of the object box (to the left of the object’s name) marks if it is a standard Salesforce object or a EDA custom object. If there is no icon, it is an Interactions for Student Recruitment custom object. Gray arrows indicate a process that leads to the creation of a record, but there is no tangible, permanent link directly between the originating record and the created record.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.2a.png" width="80%"/> 
+
+Now, let’s define some of the key standard Salesforce and EDA objects used, in recruitment terms:
+
+|Object|Type|How it is Used by Interactions for Student Recruitment|
+|------|----|------------------------------------------------------|
+|Leads|Salesforce|Leads can represent suspect’s names gathered from third-party vendors (purchased lists). Leads usually receive light marketing in order to entice potential prospects to request more information about the university.|
+|Contacts|Salesforce|Contacts represent individuals with a relationship to the university, such as a prospect, applicant, advisor, parent, etc. Prospects are those potential students who have, in some way, contacted the university such as by filling out a web form or coming in for a campus visit.|
+|Accounts|Salesforce|Accounts represent entities with a relationship to the university, such as a business or institution. EDA also uses Accounts to represent departments, households, and more, and each Contact has an Account through the 1-to-1 Administrative Account Model to ensure Opportunities and other key functionality can be leveraged by universities. More information can be found here.|
+|Opportunities|Salesforce|Opportunities are the central recruitment record, housing data such as academic and term interest for prospects (Contacts) as well as application data when prospects become applicants. Opportunity records represent the potential to recruit a prospect for a specific plan (also known as a program) and, hopefully, these records eventually represent applications.|
+|Campaigns|Salesforce|Campaigns can be used to track marketing efforts such as mass emails, advertising, direct mail, and much more. They can also be used to track events to quickly see, of the prospects invited, who attended, canceled, showed up unannounced, or did not show up at all.|
+|Campaign Members|Salesforce|Campaign Members connect Contacts and Leads to Campaigns to track individuals who are part of the marketing effort or were interested in or attended an event.|
+|Affiliations|EDA|Affiliations represent connections between a Contact and an Account. EDA uses Accounts to represent business organizations, educational institutions, departments, and more.|
+|Terms|EDA|Terms represent a period of study, or a period during which a set of courses are offered. These can vary between universities and within universities, so EDA allows Terms to be connected to Accounts for better organization and flexibility. Create Terms globally for your entire university or support departments with differing Terms by connecting their Term records to their department’s Account.|
+
+### Salesforce and EDA Leveraged Processes
+
+The other important table to take a look at defines the uses of key native Salesforce and EDA processes that are leveraged by Interactions for Student Recruitment:
+|Functionality|Type|How it is Used by Interactions for Student Recruitment|
+|-------------|----|------------------------------------------------------|
+|Lead Conversion|Salesforce|The conversion process allows a Lead to be converted into a Contact, Account, and Opportunity in one process. For recruiting, when a Lead reaches out in a way that results in an Interaction record (i.e. registering for an event), they are converted into a Contact with powerful related records.|
+|Duplicate Management|Salesforce|Duplicate and matching rules can be created for many standard and custom objects to prevent duplicate records from being created.|
+|Campaign Influence|Salesforce|Campaign Influence tracks the campaigns that have had an impact on Opportunities based on criteria determined by your university, such as the end date of the Campaign.|
+|Primary Affiliation Fields|EDA|EDA includes the ability to create additional Account record types and connect Account records to a Contact through a Primary Affiliation lookup. These are automatically updated when an Affiliation is marked as primary and can lead to the creation of an Affiliation when they are set.|
+
+### How Interactions for Student Recruitment Works 
+This all sounds great, right? But you’re probably still wondering, how does all this magic happen? 
+
+The main way Interactions for Student Recruitment accomplishes all these things is through custom code (an Apex Trigger, for those in the know) called the Interactions Processor and the Interactions custom object. When an Interaction is saved with a “New” status, the code is run. Leads and Contacts are searched through to prevent duplicates via Lead and Contact matching rules. Any existing records found are converted or merged with, as applicable, or a new Contact record is created if no existing records are found.
+
+For brand-new records, related records are created if the appropriate data to create the record exists on the Interactions (i.e. academic and term interest, in the case of Opportunities). With existing records, the Processor is able to determine whether a new related record should be created or if an existing related record matches the information provided on the Interaction. Campaign Membership works in the same manner, existing Campaign Members are matched with an updated, if applicable, or new Campaign Members are created if none exist. This matching happens via custom “Key” fields, we’ll get to how those are built a little later!
+
+### Interactions and EDA Resources
+Use the following resources for more information about EDA and Interactions for Student Recruitment.
+* [Education Data Architecture (EDA) Data Sheet](https://www.salesforce.org/highered/data-architecture/)
+* Get Started with EDA Unit | Salesforce Trailhead
+* Install and Configure EDA
+* Interactions Installation and Configuration Guide
+* Interactions Technical Implementation Guide
+* Interactions Sample Data
