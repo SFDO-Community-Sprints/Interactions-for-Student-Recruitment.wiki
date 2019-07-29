@@ -6,7 +6,7 @@
   * [Lead Conversion Error](#lead-conversion-error)
 * [Interaction Source](#interaction-source)
 * [Creating Interactions](#creating-interactions)
-  * [Integration/List Load](#integration-list-load)
+  * [Integration/List Load](#integrationlist-load)
   * [Manually By a User](#manually-by-a-user)
   * [Quick Action Overview](#quick-action-overview)
     * [Lead Quick Action](#lead-quick-action)
@@ -41,7 +41,7 @@ To resolve this error, an admin should find the Interaction record that matched 
 
 ### Opportunity Update Error
 
-This error occurs if there is no Opportunity associated to the Interaction, but the Opportunity Key is not blank. This could be because no Opportunity was created, or an Opportunity was created and another error prevented it from being written back to the Interaction. See [Troubleshooting Tips](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Troubleshooting-Tips).
+This error occurs if there is no Opportunity associated to the Interaction, but the Opportunity Key is not blank. This could be because no Opportunity was created, or an Opportunity was created and another error prevented it from being written back to the Interaction. See [Troubleshooting Tips](#troubleshooting-tips).
 
 ```
 Reason: Interaction has an Opportunity Key, but could not find 
@@ -91,7 +91,7 @@ Any user with access to the Interactions tab can create an Interaction record th
 
 ![Creating Interaction Manually](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/13_Technical_MBAU.png)
 
-The most important fields to fill out are the ones included in the Duplicate Matching Rules (See [Duplicate Management](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Management)). By default, these fields are First Name, Last Name, and Email or Constituent ID.
+The most important fields to fill out are the ones included in the Duplicate Matching Rules (see [Duplicate Management](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Matching#leveraging-duplicate-management)). By default, these fields are First Name, Last Name, and Email or Constituent ID.
 
 Checking the Lead Only checkbox causes the process to ignore Contacts and only match on or create Leads. 
 
@@ -123,7 +123,7 @@ The Opportunity quick action defaults fields from the Opportunity and associated
 
 There are some common errors you may run into when the Interaction Process does not run as expected. The Audit Reasons field is designed to help, but here are some tips for narrowing down the issue quickly:
 * If the Interaction Status is at “Imported” but you notice inconsistencies in the way the fields were updated or if duplicate records were created by the process, check the following:
-  * Review the data on the Interaction record involved in the process to see if it could be causing individual fields that are mapped to error (See [Managing Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Managing-Interaction-Mappings)).
+  * Review the data on the Interaction record involved in the process to see if it could be causing individual fields that are mapped to error (See [Managing Interaction Mappings](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interaction-Mappings#managing-interaction-mappings)).
   * Review Duplicate Rules and Matching Rules and compare the Interaction record involved to see if it could be matching to an unexpected record (See [Duplicate Matching](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Duplicate-Matching)).
 * If the Interaction Status is at “Audit Needed,” check if a Lead or Contact is associated at the bottom of the Interaction record. If not, the process hung up on matching to or creating a Lead or Contact.
   * Search for a matching Lead and/or Contact to see if there is a matching record and compare their fields to see if you can determine what information caused it. It’s possible fields are blank that are preventing duplicate matching from working, but standard Salesforce functionality is identifying the duplicate another way, like through a field that is set as unique but not in the matching criteria.
