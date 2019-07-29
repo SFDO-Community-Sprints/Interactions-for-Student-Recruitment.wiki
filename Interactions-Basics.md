@@ -253,22 +253,72 @@ Stella has gotten her first enhancement request! And she knows just how to handl
 Armed with the admissions team’s requirements and use case, Stella is ready to customize Interactions for Student Recruitment. First, she will need to add a T-Shirt Size field to both Interactions and Campaign Members. Then, she will create an Interaction Mapping record to copy the value from an Interaction to a Campaign Member. Read through the steps below to learn how Stella did all this:
 
 **Add new fields and create Interaction Mapping record **
-Go to Setup > Object Manager > Interaction > Fields & Relationships.
-1. Click the New button in the upper right.
-1. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:   ** S
-** M
-** L
-** XL
-1. Set the field-level security as Visible to System Administrator, add the field to the Interaction    Layout, and click Save.
-1. Go to Object Manager > Campaign Member > Fields & Relationships
-1. Click the New button in the upper right.
-1. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:   ** S
-** M
-** L
-** XL
-1. Set the field-level security as Visible to System Administrator, add the field to the Interaction Layout, and click Save.
-1. Go to App Launcher > Interactions, and select the Interaction Mappings tab from the tab menu.
-1. Click the New button in the upper right corner to create a new Interaction Mapping record with the following values:   ** Target Object API Name = CampaignMember
-** Active = checked
-** Target Field API Name = T_Shirt_Size__c
-** Interaction Source Field API Name = T_Shirt_Size__c
+1. Go to Setup > Object Manager > Interaction > Fields & Relationships.
+2. Click the New button in the upper right. <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4a.png" width="50%" /><br>
+3. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:     
+   * S
+   * M
+   * L
+   * XL <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4b.png" width="50%" /><br>
+4. Set the field-level security as Visible to System Administrator, add the field to the Interaction    Layout, and click Save.
+5. Go to Object Manager > Campaign Member > Fields & Relationships
+6. Click the New button in the upper right.
+7. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:    
+   * S
+   * M
+   * L
+   * XL
+8. Set the field-level security as Visible to System Administrator, add the field to the Interaction Layout, and click Save.
+9. Go to App Launcher > Interactions, and select the Interaction Mappings tab from the tab menu.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4c.png" width="50%" /><br>
+10. Click the New button in the upper right corner to create a new Interaction Mapping record with the following values:    
+   * Target Object API Name = CampaignMember
+   * Active = checked
+   * Target Field API Name = T_Shirt_Size__c
+   * Interaction Source Field API Name = T_Shirt_Size__c <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4d.png" width="50%" /><br>
+
+As confident as Stella is with her system admin skills, she knows the importance of testing a new configuration. Follow her steps below to see how she validated that her new mapping worked before giving users access to the new fields:
+
+**Test the new configuration and give access**
+
+1. Select the New Interaction Action from the Global Action Layout and create an Interaction record with the following values:      
+   * T-Shirt Size = M
+   * First Name = Sally
+   * Last Name = Test
+   * Email = STest@email.com
+   * Campaign = Fall 2018 Transfers
+   * Campaign Member Status = Invited <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4e.png" width="50%" /><br>
+2. The Interaction should look like this after it is saved:
+<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4f.png" width="50%" /><br>
+3. Click on the name of the Contact at the top of the Interaction to open the Contact record. 
+4. Select the Related tab on the Contact, scroll down to Campaign History, and select Edit from the dropdown menu next to the Fall 2018 Transfers Campaign Member entry.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4g.png" width="50%" /><br>
+5. You will not edit anything on the Campaign Member record. Opening the record in edit mode this way allows you to easily view the fields that were set from the Interaction. The record should look like this: <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4h.png" width="50%" /><br>
+6. Go to Setup > Object Manager > Interaction > Fields & Relationships > T-Shirt Size. 
+7. Click the Set Field-Level Security button. 
+8. Grant access to the appropriate profiles. 
+9. Repeat steps 6-8 for Setup > Object Manager > Campaign Member > Fields & Relationships > T-Shirt Size
+
+The event was a huge success, and the recruitment office saved money by more accurately estimating which t-shirts would be needed for that event. The admissions team decides this data would also be valuable on Contact records to coordinate other T-shirt giveaways like surprising new admits with official CU shirts. Stella’s steps to meet this new enhancement are below:
+
+**Map an existing Interaction field to a new object field and test**
+1. Go to Setup > Object Manager > Contact > Fields & Relationships and create a new field with the following values:   
+   * Field Type = Picklist
+   * Field Name = T-Shirt Size
+   * API Name = T_Shirt_Size
+   * Enter values = 
+      * S
+      * M
+      * L
+      * XL
+   * Set Field Security to Visible for System Administrator
+   * Add field to Contact Layout 
+2. Go to App Launcher > Interactions, select the Interaction Mappings tab from the tab menu, and create a new Interaction Mapping record with the following values:  
+   * Target Object API Name = Contact  
+   * Active = checked
+   * Target Field API Name = T_Shirt_Size__c
+   * Interaction Source Field API Name = T_Shirt_Size__c
+3. Select the Interactions tab from the tab menu, and open the Interaction record you created when you tested the Campaign Member mapping earlier. 
+4. Double-click the Interaction Status field, change the value to “New” and Save. 
+5. Click on the name of the Contact at the top of the Interaction record to open the Contact. 
+6. Click on the Details tab on the Contact record and confirm the T-Shirt Size field appears and is now set to “M”. 
+7. Go to Setup > Object Manager > Contact > Fields & Relationships > T-Shirt Size. 
+8. Click the Set Field-Level Security button. 9. Grant access to the appropriate profiles.
