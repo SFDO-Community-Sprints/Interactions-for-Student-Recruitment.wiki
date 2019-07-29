@@ -136,3 +136,37 @@ Use the following resources for more information about EDA and Interactions for 
 * Find your way around Interactions for Student Recruitment
 * Identify new fields on leads, contacts, opportunities, and campaign members
 * Describe how to add Actions to your layouts
+
+### Navigating Interactions for Student Recruitment Remember
+Stella, Connected University’s new Salesforce system administrator? Since we last saw her, she has successfully installed Interactions for Student Recruitment and is now learning how to navigate and use this new tool as well as how she can configure Interactions to meet all her end-user’s needs. First, let’s look at navigation. The new Interactions App is a user-friendly Lightning Console App that keeps records in context of each other while also making other aspects of the UI available to users at lightning speed. Below are some tricks Stella learned to navigate the Interactions App. The object tab menu appears to the right of the App Launcher and App name. Click the dropdown arrow to select one of the objects included in the App.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3a.png" width="80%" />
+
+* Any newly opened records appear as primary tabs, listed horizontally to the right of the tab menu.
+* Records opened from a primary tab appear in the subtabs area below the primary tab.
+* When subtabs are open, primary tabs are also accessible on the subtab level, all the way to the left. This subtab matches the primary tab’s icon and record name.
+* The plus sign in the upper right next to the Favorites menu contains all the global actions the user has access to. Interactions for Student Recruitment includes a global action for quickly creating a new Interaction, which will appear here once it is added
+
+Check out the [Creating a Lightning Console App](https://trailhead.salesforce.com/en/content/learn/projects/workshop-platform-events/create-app) Trailhead unit to learn how to customize this app.
+
+### Included List Views
+While exploring the Interactions App, Stella discovers that many of the tabs included in Interactions for Student Recruitment contain helpful list views for managing recruitment processes, such as these list views found in the Interaction Mappings tab. These list views will be especially helpful when Stella needs to edit or add new mappings between fields on Interactions and other objects in Salesforce.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3b.png" width="75%" />
+
+Recommended list views are also provided for Opportunities and the custom object Plans (we’ll talk about plans in the next section!).
+
+### New Objects and Important Fields 
+
+Interactions for Student Recruitment includes three new objects and a few new fields on standard objects to support any university’s recruitment processes.
+
+**New Objects**
+So far, we’ve covered how Salesforce and EDA’s standard objects are used for recruitment purposes. Interactions for Student Recruitment also includes three new objects (two of which you should already be familiar with!): Interactions, Interaction Mappings, and Plans.
+
+As you know, Interactions act as a staging table and audit log for inbound data. Whether Interaction records are loaded in batch or created individually, they are responsible for kicking off the processes that push data to other objects in Salesforce such as Leads, Contacts, Opportunities, Affiliations, and Campaign Members.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3c.png" width="75%" />
+
+Interaction Mapping records determine where the values from each field on an Interaction go. A single Interaction field can be mapped to multiple target fields, such as these mappings from the Affiliated Account field on Interactions, which populate fields on Affiliations, Leads, and Opportunities, depending on which of those records are created or modified.
+
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3d.png" width="75%" />
