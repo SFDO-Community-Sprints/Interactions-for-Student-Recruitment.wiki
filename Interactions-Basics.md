@@ -242,14 +242,14 @@ Now that Stella has installed Interactions for Student Recruitment, learned to n
 * Describe the advanced features of Interaction Mappings
 * Create Interaction Mappings and understand how they are leveraged
 
-# Taking Interactions to the Next Level
+### Taking Interactions to the Next Level
 Stella, CU’s awesome Salesforce system admin, has learned about Interactions for Student Recruitment can do to revamp CU’s recruiting, she successfully implemented Interactions for Student Recruitment, and she on-boarded recruiters from a variety of schools and colleges. So far, the recruiters love that they can add a Contact with an Administrative Account, Affiliation, Opportunity, and Campaign Membership by creating a single Interaction record all while not having to worry about creating duplicates. The recruiters are also impressed with the Quick Actions, which have made their experience more efficient and streamlined so they can focus on building relationships with their recruits.
 
 Now that the recruiters have been using Interactions for Student Recruitment, they want to add some customizations. The Undergraduate Admissions team is organizing a big event for Undergraduate transfers to encourage prospects to apply to Connected University, and they need to collect the t-shirt sizes of everyone who registers so they know how many shirts to make for the event. They ask Stella if that information can be collected on event registration Interactions and added to the Campaign Members created for the event.
 
 Stella has gotten her first enhancement request! And she knows just how to handle it, she can deliver this enhancement with a few easy steps using Interaction Mappings.
 
-# Using Interaction Mappings to Meet Enhancement Requests
+### Using Interaction Mappings to Meet Enhancement Requests
 Armed with the admissions team’s requirements and use case, Stella is ready to customize Interactions for Student Recruitment. First, she will need to add a T-Shirt Size field to both Interactions and Campaign Members. Then, she will create an Interaction Mapping record to copy the value from an Interaction to a Campaign Member. Read through the steps below to learn how Stella did all this:
 
 **Add new fields and create Interaction Mapping record **
@@ -322,3 +322,9 @@ The event was a huge success, and the recruitment office saved money by more acc
 6. Click on the Details tab on the Contact record and confirm the T-Shirt Size field appears and is now set to “M”. 
 7. Go to Setup > Object Manager > Contact > Fields & Relationships > T-Shirt Size. 
 8. Click the Set Field-Level Security button. 9. Grant access to the appropriate profiles.
+
+After completing these two enhancement requests with ease, Stella continues to be impressed by Interactions for Student Recruitment’s easy maintenance and customization features.
+
+### Additional Features of Interaction Mappings
+A new request has come across Stella’s desk; the Undergraduate Admissions team now wants to load and track a special prospect list that was gathered from an event, before Salesforce and Interactions were implemented, so they can communicate with them from Salesforce. After a month of marketing communication, the team would like to be able to quickly tell which of those prospects reached out in response by filling out a web form to request information, registering for an event, or using some other method of contact that results in an Interaction. Any Interaction coming from a purchase list load or the Student Information System (SIS) should not count as “reaching out”. Stella thinks that this can be done with reports, but the team would like to see these Contacts in a simple list view, so Stella has decided to create a checkbox on Contact called New Prospect. She will load the list of prospects with this checkbox checked for all of them to designate them as new. The New Prospect checkbox should reset to unchecked when Interactions are created from some data sources (i.e. web form) but not others (i.e. purchase list). Stella will need to use two additional settings found on Interaction Mapping records:
+
