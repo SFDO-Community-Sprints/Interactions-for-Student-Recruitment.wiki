@@ -5,8 +5,6 @@
   * [Designing Opportunities for Recruitment](#designing-opportunities-for-recruitment)
   * [Opportunity Lifecycle](#opportunity-lifecycle)
   * [Opportunity Record Types](#opportunity-record-types)
-    * [Inquiry Opportunity](#inquiry-opportunity)
-    * [Applicant Opportunity](#applicant-opportunity)
   * [Customize Stage on Opportunities and Interactions](#customize-stage-on-opportunities-and-interactions)
   * [Resources](#unit-11-resources)
 * [Unit 2.2: Create Opportunities with Interactions](#unit-22-create-opportunities-with-interactions)
@@ -62,7 +60,7 @@ To do this, Stella is looking at these main functions offered through the Sales 
 
 ### Designing Opportunities for Recruitment
 
-Connected University will be using Opportunities to track a prospect’s unique interest in the University, but what does that mean? That depends on the admissions department! Let’s talk about some common recruit- ment processes applied by CU.
+Connected University will be using Opportunities to track a prospect’s unique interest in the University, but what does that mean? That depends on the admissions department! Let’s talk about some common recruitment processes applied by CU.
 
 When it comes to undergraduate prospects, their interest is in the undergraduate-level majors starting in a defined term. An undergraduate student who wants to start school next September may have their educational career mapped out, but they don’t need to. They may inquire about various majors such as business, psychology, and English, but they ultimately submit a general application to the Undergraduate Admissions department for a certain term. This is called centralized recruiting because an applicant need not apply for each major of interest.
 
@@ -83,7 +81,7 @@ Stella now understands what makes an Opportunity unique, but what steps does it 
 
 ![Opportunity Lifecycle](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_2.1a.png)
 
-If we translate the diagram directly to Salesforce, the Inquiry Opportunity section becomes three Stages in an Inquiry Sales Process, with the end goal of “Start Application,” and the Applicant Opportunity section be- comes five Stages in an Applicant Sales Process, with the end goal of “Enroll.”
+If we translate the diagram directly to Salesforce, the Inquiry Opportunity section becomes three Stages in an Inquiry Sales Process, with the end goal of “Start Application,” and the Applicant Opportunity section becomes five Stages in an Applicant Sales Process, with the end goal of “Enroll.”
 
 Undergraduate and graduate admissions processes probably include different steps, so they may want their own Sales Processes and Stages. That can be done as well, but for now we’re going to focus this standard model.
 
@@ -152,7 +150,7 @@ recruitment model
 
 ### Centralized vs. Decentralized Recruitment Models
 
-The undergraduate and graduate admissions teams at CU recruit in different ways. They not only employ dis- tinct strategies, their recruitment teams often operate differently too.
+The undergraduate and graduate admissions teams at CU recruit in different ways. They not only employ distinct strategies, their recruitment teams often operate differently too.
 
 As you have seen, undergraduate recruitment at CU manages applicants in one place regardless of their major of interest, which is considered a centralized model. Graduate recruitment at CU uses a decentralized model, and manages applicants based on their major of interest. This is reflected in the way a university defines a unique undergraduate Opportunity (Prospect, Level, and Term) versus a unique graduate Opportunity (Prospect, Level, Plan, and Term).
 
