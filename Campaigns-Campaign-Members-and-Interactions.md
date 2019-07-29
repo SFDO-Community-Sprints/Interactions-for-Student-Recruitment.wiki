@@ -2,16 +2,12 @@
 * [Unit 3.1 – Get Started with Campaigns for Recruitment](#unit-31--get-started-with-campaigns-for-recruitment)
   * [Learning Objectives](#31-learning-objectives)
   * [Campaigns, Interactions and Recruitment](#campaigns-interactions-and-recruitment)
-    * [Campaigns and Interactions](#campaigns-and-interactions)
   * [Lead Sources for Recruitment](#lead-sources-for-recruitment)
-    * [Create an Interaction with a Lead Source](#create-an-interaction-with-a-lead-source)
   * [Resources](#31-resources)
 * [Unit 3.2 – Create and Report on Campaign Members and Interactions](#unit-32--create-and-report-on-campaign-members-and-interactions)
   * [Learning Objectives](#32-learning-objectives)
   * [Campaign Member Statuses](#campaign-member-statuses)
-    * [Add new Campaign Member Statuses to Campaigns and Interactions](#add-new-campaign-member-statuses-to-campaigns-and-interactions)
   * [Analyze Recruitment Data](#analyze-recruitment-data)
-    * [Using the Recruiter Dashboard to Report on Campaigns](#using-the-recruiter-dashboard-to-report-on-campaigns)
   * [Resources](#32-resources)
 
 ## Unit 3.1 – Get Started with Campaigns for Recruitment
@@ -27,7 +23,7 @@ reported on
 
 ### Campaigns, Interactions and Recruitment
 
-So far, we’ve seen how a system administrator can implement and customize Interactions for Student Recruitment as well as how the recruiters at CU are starting to use Interactions and Opportunities to manage their recruitment data and connect with students. In this chapter we will follow Carmen, a recruiter in the Under- graduate Admissions office at CU, as she learns how to leverage Salesforce’s native Campaign functionality for recruitment. But first, a little more about Campaigns.
+So far, we’ve seen how a system administrator can implement and customize Interactions for Student Recruitment as well as how the recruiters at CU are starting to use Interactions and Opportunities to manage their recruitment data and connect with students. In this chapter we will follow Carmen, a recruiter in the Undergraduate Admissions office at CU, as she learns how to leverage Salesforce’s native Campaign functionality for recruitment. But first, a little more about Campaigns.
 
 Natively, campaigns are used to organize and track specific marketing efforts and hosted events. Whether it’s a web form on Connected University’s website or a campus tour event, Campaigns allow recruiters and marketers to give credit to the marketing efforts that were most successful in recruiting the best students by linking them with Opportunities, leveraging the standard Salesforce Campaign Influence functionality.
 
@@ -55,7 +51,7 @@ Campaigns provide a lot of source information, but what about tracking other sou
 
 #### Create an Interaction with a Lead Source
 
-Shannon Jones is a high school student who has walked into CU’s Undergraduate Admissions department. She speaks to Carmen about her plans for applying to CU for the upcoming Fall semester and her interest in Marine Biology. Carmen logs an Interaction to mark that Shannon came into the office and creates an Op- portunity for her so she can continue to communicate with her and help her through the application process. Follow the steps below to log the Interaction for Shannon:
+Shannon Jones is a high school student who has walked into CU’s Undergraduate Admissions department. She speaks to Carmen about her plans for applying to CU for the upcoming Fall semester and her interest in Marine Biology. Carmen logs an Interaction to mark that Shannon came into the office and creates an Opportunity for her so she can continue to communicate with her and help her through the application process. Follow the steps below to log the Interaction for Shannon:
 1. Click on the Global Action menu (+)
 2. Select New Interaction
 3. Fill in the details for Shannon Jones. Specifically include...
@@ -135,7 +131,7 @@ Carmen wants to report on the Contacts and Opportunities related to the Campus T
 
 ![Report Widget Options Example](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_3.2d.png)
 
-Carmen was able to identify the Opportunities created from Campus Tours, and drill down to see the Oppor- tunity and Contact data. However, Carmen’s director wants a high-level understanding of all their data sources for this year. Carmen’s steps are below:
+Carmen was able to identify the Opportunities created from Campus Tours, and drill down to see the Opportunity and Contact data. However, Carmen’s director wants a high-level understanding of all their data sources for this year. Carmen’s steps are below:
 
 1. Select the Dashboards tab
 2. Click on the Recruiter Dashboard from the Recent section
