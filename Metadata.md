@@ -1,7 +1,6 @@
-## Table of Contents
-- [Apex Classes](#apex-classes)
-- [Apex Triggers](#apex-triggers)
-- [Custom Objects](#custom-objects)
+* [Apex Classes](#apex-classes)
+* [Apex Triggers](#apex-triggers)
+* [Custom Objects](#custom-objects)
 
 ## Apex Classes
 
