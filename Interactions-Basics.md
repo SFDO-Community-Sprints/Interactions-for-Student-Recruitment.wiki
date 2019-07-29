@@ -123,8 +123,15 @@ For brand-new records, related records are created if the appropriate data to cr
 ### Interactions and EDA Resources
 Use the following resources for more information about EDA and Interactions for Student Recruitment.
 * [Education Data Architecture (EDA) Data Sheet](https://www.salesforce.org/highered/data-architecture/)
-* Get Started with EDA Unit | Salesforce Trailhead
-* Install and Configure EDA
-* Interactions Installation and Configuration Guide
-* Interactions Technical Implementation Guide
-* Interactions Sample Data
+* [Get Started with EDA Unit | Salesforce Trailhead](https://trailhead.salesforce.com/en/content/learn/modules/highered_heda_basics/highered_heda_basics_intro)
+* [Install and Configure EDA](https://powerofus.force.com/s/article/EDA-Install-and-Configure)
+* [Interactions Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
+* [Interactions Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
+* [Interactions Sample Data](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Sample%20Data%20-%20Interactions%20for%20Student%20Recruitment.xlsx)
+
+# Unit 1.3: Find Your Way Around Interactions
+
+**Learning Objectives**
+* Find your way around Interactions for Student Recruitment
+* Identify new fields on leads, contacts, opportunities, and campaign members
+* Describe how to add Actions to your layouts
