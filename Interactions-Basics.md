@@ -328,3 +328,66 @@ After completing these two enhancement requests with ease, Stella continues to b
 ### Additional Features of Interaction Mappings
 A new request has come across Stella’s desk; the Undergraduate Admissions team now wants to load and track a special prospect list that was gathered from an event, before Salesforce and Interactions were implemented, so they can communicate with them from Salesforce. After a month of marketing communication, the team would like to be able to quickly tell which of those prospects reached out in response by filling out a web form to request information, registering for an event, or using some other method of contact that results in an Interaction. Any Interaction coming from a purchase list load or the Student Information System (SIS) should not count as “reaching out”. Stella thinks that this can be done with reports, but the team would like to see these Contacts in a simple list view, so Stella has decided to create a checkbox on Contact called New Prospect. She will load the list of prospects with this checkbox checked for all of them to designate them as new. The New Prospect checkbox should reset to unchecked when Interactions are created from some data sources (i.e. web form) but not others (i.e. purchase list). Stella will need to use two additional settings found on Interaction Mapping records:
 
+1. **Insert Null checkbox:** Allows a null (or blank) value to overwrite a populated field. This is how the New Prospect checkbox will go from checked to unchecked.
+2. **Skip Mapping multi-select picklist:** Interaction records with an Interaction Source selected in this picklist will ignore the mapping record for that particular field and the existing or blank value on the target object will be preserved. This is how the New Prospect checkbox will only go from checked to unchecked for certain sources.
+
+Armed with this new knowledge, Stella is ready to add the New Prospect checkbox on Contact and create an Interaction Mapping record to set the checkbox to blank for Web form or Manual Entry Interactions but do nothing for Purchase List and Student Information System Interactions. Follow her steps below:
+
+**Create new checkbox fields and Interaction Mapping**
+
+1. Go to Setup > Object Manager > Interaction > Fields & Relationships and create a new field with the following information:
+   * Field type = checkbox
+   * Field Label = New Prospect
+   * Default Value = unchecked
+   * Field Name =  New_Prospect
+   * Set field-level security set to Visible for System Administrator
+   * Add the field to the Interaction layout and save 
+2. Go to Setup > Object Manager > Contact > Fields & Relationships and create a new field with the following information:      
+   * Field type = checkbox
+   * Field Label = New Prospect
+   * Default Value = unchecked
+   * Field Name =  New_Prospect
+   * Lead field-level security set to Visible for System Administrator
+   * Add the field to any Contact layouts and save
+3. Go to App Launcher > Interactions, select the Interaction Mappings tab from the tab menu and create a new Interaction Mapping record with the following values:
+   * Target Object API Name = Contact
+   * Active = checked
+   * Target Field API Name = New_Prospect__c
+   * Insert Null = checked
+   * Interaction Source Field API Name = New_Prospect__c
+   * Skip Mapping = Purchase List; Student Information System<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.4i.png" width="50%" /><br>
+
+**Note:** To select multiple values on a multi-select picklist in Lightning, hold Shift and click (Windows) or hold Command and click (Mac). 
+
+Stella is now ready to test her new Interaction Mapping configuration. Follow her steps below:
+
+**Test Insert Null and Skip Mapping Functionality**
+1. Use the New Interaction Global Action to create and Interaction record with the following data filled out:
+   * New Prospect = checked
+   * First Name = Paul
+   * Last Name = Prospect
+   * Email = pprospect@email.com
+2. After you save, click the linked name of the Contact at the top of the record to open it, and    confirm the New Prospect checkbox is checked on the Details tab of the Contact.
+3. Go to the Related tab, scroll down to the Interactions related list and open the Interaction you just created.
+4. Click the Clone button in the upper right and change these fields: 
+   * Interaction Source = Purchase List 
+   * New Prospect = unchecked 
+5. After you save the record, click the linked name of the Contact to open it. The New Prospect checkbox should still be checked, because Purchase List Interactions should be skipped for that mapping. 
+6. Go to the Related tab, scroll down to the Interactions related list and open the most recent Interaction you created.
+7. Click the Clone button in the upper right and change these fields: 
+   * Interaction Source = Web form
+   * New Prospect = unchecked (it should already be unchecked if you chose the right Interaction record)
+8. After you save the record, click the linked name of the Contact to open it. The New Prospect checkbox should no longer be checked. 
+9. Go to Setup > Object Manager > Contact > Fields & Relationships > New Prospect. 
+10. Click the Set Field-Level Security button. 
+11. Grant access to the appropriate profiles. 
+12. Repeat steps 9-11 for Setup > Object Manager > Interaction > Fields & Relationships > New Prospect. 
+
+Now that the functionality has been setup and tested, Stella can import the list of prospects with “New Prospect” set to checked. This checkbox will remain unchecked on all Interactions created, but only the Interactions with the desired Interaction Source will overwrite it set it to unchecked. The admissions team can now periodically look at the list view they created to see which records are still marked as new prospects.
+
+### Resources 
+Use the following resources for more information about Interactions for Student Recruitment.
+* [Interactions User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
+* [Interactions Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
+* [Interactions Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
+
