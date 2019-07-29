@@ -42,7 +42,7 @@ EDA forms a foundation to help colleges and universities leverage Salesforce for
 
 With the help of these products and the Salesforce platform, the stakeholders at CU know they can achieve their goals. Join us in the next unit as we follow CU’s new Salesforce system administrator, Stella, on her journey to learn how to transform Connected University’s recruitment processes using Salesforce, EDA, and Interactions for Student Recruitment.
 
-# Unit 1.2: Get Started with Interactions
+## Unit 1.2: Get Started with Interactions
 **Learning Objectives**
 
 * Describe the benefits of managing recruitment data using Interactions
@@ -130,7 +130,7 @@ Use the following resources for more information about EDA and Interactions for 
 * [Interactions Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
 * [Interactions Sample Data](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Sample%20Data%20-%20Interactions%20for%20Student%20Recruitment.xlsx)
 
-# Unit 1.3: Find Your Way Around Interactions
+## Unit 1.3: Find Your Way Around Interactions
 
 **Learning Objectives**
 * Find your way around Interactions for Student Recruitment
@@ -214,8 +214,61 @@ Stella followed the steps below to add the Actions provided in Interactions for 
 1. Log into the org where Interactions for Student Recruitment is installed. 
 1. Go to Setup > User Interface > Global Actions > Publisher Layouts.
 1. Click Edit next to the Global Layout.
-1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and          Lightning Experience Actions section.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3f.png" width="75%" /><br>
+1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and Lightning Experience Actions section.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3g.png" width="75%" /><br>
 1. Save.
 1. The Action can now be access from Global Actions menu found on most Lightning pages.
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3i.png" width="75%" /><br>
 
- 
+**Add the New Interaction object-specific actions to the Lead layout and other object layouts**
+1. Go to Setup > Object Manager > Lead > Page Layouts.
+1. Select Edit using the dropdown menu next to the Lead Layout.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3h.png" width="75%" /><br>
+1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and Lightning Experience Actions section. <br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3k.png" width="75%" /><br>
+1. Save.
+1. The Action can now be access from Global Actions menu found on most Lightning pages.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3l.png" width="75%" /><br>
+1. Repeat steps 1 through 6 for the Contact, Opportunity, and Campaign Page Layouts.
+
+Now that Stella has installed Interactions for Student Recruitment, learned to navigate it, and added quick actions for easy record creation, she is ready to let the recruiters at Connected University start recruiting with Interactions for Student Recruitment. Join Stella in the next unit as she receives her first enhancement requests and learns more about the additional functionality Interactions provides.
+
+### Resources Use the following resources for more information about Interactions for Student Recruitment.
+* [Interactions User Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/User-Guide)
+* [Interactions Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide)
+* [Interactions Technical Implementation Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Technical-Implementation-Guide)
+* [Interactions Data Dictionary](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/Data%20Dictionary%20-%20Interactions%20for%20Student%20Recruitment.xlsx)
+
+## Unit 1.4: Learn About and Create Interactions
+
+**Learning Objectives**
+* Understand how one university wants to expand Interactions
+* Describe the advanced features of Interaction Mappings
+* Create Interaction Mappings and understand how they are leveraged
+
+# Taking Interactions to the Next Level
+Stella, CU’s awesome Salesforce system admin, has learned about Interactions for Student Recruitment can do to revamp CU’s recruiting, she successfully implemented Interactions for Student Recruitment, and she on-boarded recruiters from a variety of schools and colleges. So far, the recruiters love that they can add a Contact with an Administrative Account, Affiliation, Opportunity, and Campaign Membership by creating a single Interaction record all while not having to worry about creating duplicates. The recruiters are also impressed with the Quick Actions, which have made their experience more efficient and streamlined so they can focus on building relationships with their recruits.
+
+Now that the recruiters have been using Interactions for Student Recruitment, they want to add some customizations. The Undergraduate Admissions team is organizing a big event for Undergraduate transfers to encourage prospects to apply to Connected University, and they need to collect the t-shirt sizes of everyone who registers so they know how many shirts to make for the event. They ask Stella if that information can be collected on event registration Interactions and added to the Campaign Members created for the event.
+
+Stella has gotten her first enhancement request! And she knows just how to handle it, she can deliver this enhancement with a few easy steps using Interaction Mappings.
+
+# Using Interaction Mappings to Meet Enhancement Requests
+Armed with the admissions team’s requirements and use case, Stella is ready to customize Interactions for Student Recruitment. First, she will need to add a T-Shirt Size field to both Interactions and Campaign Members. Then, she will create an Interaction Mapping record to copy the value from an Interaction to a Campaign Member. Read through the steps below to learn how Stella did all this:
+
+**Add new fields and create Interaction Mapping record **
+Go to Setup > Object Manager > Interaction > Fields & Relationships.
+1. Click the New button in the upper right.
+1. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:   ** S
+** M
+** L
+** XL
+1. Set the field-level security as Visible to System Administrator, add the field to the Interaction    Layout, and click Save.
+1. Go to Object Manager > Campaign Member > Fields & Relationships
+1. Click the New button in the upper right.
+1. Create a field with a type of Picklist, the name “T-Shirt Size”, the API Name “T_Shirt_Size”, and the following values:   ** S
+** M
+** L
+** XL
+1. Set the field-level security as Visible to System Administrator, add the field to the Interaction Layout, and click Save.
+1. Go to App Launcher > Interactions, and select the Interaction Mappings tab from the tab menu.
+1. Click the New button in the upper right corner to create a new Interaction Mapping record with the following values:   ** Target Object API Name = CampaignMember
+** Active = checked
+** Target Field API Name = T_Shirt_Size__c
+** Interaction Source Field API Name = T_Shirt_Size__c
