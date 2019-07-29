@@ -1,4 +1,12 @@
 ## Table of Contents
 * [Chapter 1 - Interaction Basics](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interactions-Basics)
+  * [Unit 1.1: Get Started with Recruiting in Salesforce – Higher Ed Recruitment Essentials](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interactions-Basics#unit-11-get-started-with-recruiting-in-salesforce---higher-ed-recruitment-essentials)
+  * [Unit 1.2: Get Started with Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interactions-Basics#unit-12-get-started-with-interactions)
+  * [Unit 1.3: Find Your Way around Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interactions-Basics#unit-13-find-your-way-around-interactions)
+  * [Unit 1.4: Learn About and Create Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Interactions-Basics#unit-14-learn-about-and-create-interactions)
 * [Chapter 2 - Boost Opportunities with Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Boost-Opportunities-with-Interactions)
+  * [Unit 2.1: Get Started with Opportunities for Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Boost-Opportunities-with-Interactions#unit-21-get-started-with-opportunities-for-recruitment)
+  * [Unit 2.2: Create Opportunities with Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Boost-Opportunities-with-Interactions#unit-22-create-opportunities-with-interactions)
 * [Chapter 3 - Campaigns, Campaign Members, and Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Campaigns-Campaign-Members-and-Interactions)
+  * [Unit 3.1 – Get Started with Campaigns for Recruitment](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Campaigns-Campaign-Members-and-Interactions#unit-31--get-started-with-campaigns-for-recruitment)
+  * [Unit 3.2 – Create and Report on Campaign Members and Interactions](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Campaigns-Campaign-Members-and-Interactions#unit-32--create-and-report-on-campaign-members-and-interactions)
