@@ -1,4 +1,27 @@
 # Chapter 1 – Interaction Basics
+- [Chapter 1 – Interaction Basics](#chapter-1---interaction-basics)
+  * [Unit 1.1: Get Started with Recruiting in Salesforce –  Higher Ed Recruitment Essentials](#unit-11--get-started-with-recruiting-in-salesforce----higher-ed-recruitment-essentials)
+    + [Meet Connected University (CU)](#meet-connected-university--cu-)
+    + [CU’s Recruitment Challenges and Opportunities to Grow](#cu-s-recruitment-challenges-and-opportunities-to-grow)
+    + [Where to Start?](#where-to-start-)
+  * [Unit 1.2: Get Started with Interactions](#unit-12--get-started-with-interactions)
+    + [How Interactions Can Help CU](#how-interactions-can-help-cu)
+    + [Salesforce and EDA Standard Objects for Recruiting](#salesforce-and-eda-standard-objects-for-recruiting)
+    + [Salesforce and EDA Leveraged Processes](#salesforce-and-eda-leveraged-processes)
+    + [How Interactions for Student Recruitment Works](#how-interactions-for-student-recruitment-works)
+    + [Interactions and EDA Resources](#interactions-and-eda-resources)
+  * [Unit 1.3: Find Your Way Around Interactions](#unit-13--find-your-way-around-interactions)
+    + [Navigating Interactions for Student Recruitment](#navigating-interactions-for-student-recruitment)
+    + [Included List Views](#included-list-views)
+    + [New Objects and Important Fields](#new-objects-and-important-fields)
+    + [Adding Lightning Actions](#adding-lightning-actions)
+    + [Resources Use the following resources for more information about Interactions for Student Recruitment.](#resources-use-the-following-resources-for-more-information-about-interactions-for-student-recruitment)
+  * [Unit 1.4: Learn About and Create Interactions](#unit-14--learn-about-and-create-interactions)
+    + [Taking Interactions to the Next Level](#taking-interactions-to-the-next-level)
+    + [Using Interaction Mappings to Meet Enhancement Requests](#using-interaction-mappings-to-meet-enhancement-requests)
+    + [Additional Features of Interaction Mappings](#additional-features-of-interaction-mappings)
+    + [Resources](#resources)
+
 ## Unit 1.1: Get Started with Recruiting in Salesforce –  Higher Ed Recruitment Essentials
 **Learning Objectives**
 * Describe the recruitment lifecycle for one university, from inquiry to application to enrollment
