@@ -215,10 +215,10 @@ Stella followed the steps below to add the Actions provided in Interactions for 
 1. Log into the org where Interactions for Student Recruitment is installed. 
 1. Go to Setup > User Interface > Global Actions > Publisher Layouts.
 1. Click Edit next to the Global Layout.
-1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and Lightning Experience Actions section.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3g.png" width="75%" /><br>
+1. Select Salesforce1 & Lightning Actions and drag the New Interaction action to the Salesforce1 and Lightning Experience Actions section.<br><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3g.png" width="50%" /><br>
 1. Save.
 1. The Action can now be access from Global Actions menu found on most Lightning pages.
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3i.png" width="75%" /><br>
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3i.png" width="50%" /><br>
 
 **Add the New Interaction object-specific actions to the Lead layout and other object layouts**
 1. Go to Setup > Object Manager > Lead > Page Layouts.
