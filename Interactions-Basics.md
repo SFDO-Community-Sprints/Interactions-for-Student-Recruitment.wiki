@@ -176,7 +176,7 @@ The Plan object contains a Recruitment Plan record type and Academic Plan record
 
 Additionally, Plan records (whether it’s the Academic or Recruitment type) also have an Account lookup field to connect to the departments, schools, or colleges at your university with related lists on those Account records. This gives the ability to view all the Academic or Recruitment Plans associated to a particular department, school, or college.
 
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3e.png" width="75%" />
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3e.png" width="50%" />
 
 **Important Fields**
 Next, let’s look at some of the fields that have been added to standard Salesforce and EDA objects:
