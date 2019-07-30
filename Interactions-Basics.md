@@ -8,15 +8,16 @@ Salesforce has been shaping the recruitment processes of higher education instit
 
 ### Meet Connected University (CU)
 CU receives around 16,000 applications a year and has an annual enrollment of 10,000 students. The university offers over 60 bachelor’s degrees and 40 master’s degrees organized within schools and colleges that support both undergraduate and graduate students. Courses are offered during the spring and fall terms, with some options available in the summer. The graduate programs recruit year-round whereas the undergraduate recruitment team primarily focuses on recruiting for the traditional fall or spring semesters.
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.1a.png" width="80%"/> 
+<p align="center">
+<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.1a.png" width="60%"/> </p>
 
 CU, as a whole, collects around 100,000 inquiries from potential students every year from a vast variety of sources including event registrations, web form submissions, in-person office visits, and college assessment companies. The recruiters at CU must respond quickly to potential student’s requests for more information with personal, helpful and exciting information through methods that are convenient to these potential students. Keeping these requests in context of a potential student’s record helps recruiters to build meaningful rapport and ensure they are focusing on impressive prospects who are likely to enroll if admitted to the University.
 
 Capturing accurate data is critical, but so is the ability to use it efficiently. This is where automation comes in to play, so CU’s recruiters can spend time on the most important aspects of building relationships with prospective students, like making sure they are matching the right student with the right program. Today’s potential students are looking for a university that is both modern and responsive as well as being able to help them reach their educational and personal goals.
  
 CU’s recruitment and admission process includes several stages. The first step for any admissions team at CU is to reach out to prospects and confirm that they are truly interested in the University and the career or program they represent. Next, the individual recruiters endeavor to build-up their prospects’ excitement and interest by inviting them to events, providing them with personalized information, connecting them with faculty or alumni, and ultimately encouraging them to apply. These same recruiters then assist in the application process, helping applicants to gather and submit the necessary documents. Submitted applications then go through a review process and applicants who are admitted are asked to pay a deposit to confirm they will attend the University. After the deposits are received, the advising staff takes over and assists in the enrollment process for new students.
-<img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.1b.png" width="80%"/> 
-
+<br>
+<p align="center"><img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.1b.png" width="65%"/></p>
 This general process of prospect to applicant to student is the same throughout the University, but CU has very different application practices if potential students are applying for undergraduate versus graduate admission. Undergraduate student hopefuls submit one application for admission to CU and work with a single admissions team that supports all schools and colleges, while graduate student hopefuls apply to the degree program they wish to pursue within a school or college at CU and work with that specific school’s admissions team. This means that a potential graduate student could submit two applications to CU, one for an MBA program at the School of Business and another for an MA program at their School of Music. In comparison, a potential undergraduate student submits a single application to CU, regardless of their varied interests.
 
 ### CU’s Recruitment Challenges and Opportunities to Grow 
@@ -34,7 +35,7 @@ With this modernization in mind, the University is looking for ways to better pr
 
 Ultimately, CU is looking for a solution that is easy and comprehensive for recruiters as well as being simple for system administrators to implement and maintain.
 
-# Where to Start? 
+### Where to Start? 
 Due to the number of requests for information and applications that CU receives, the different recruiting processes across undergraduate and graduate programs, and their desire to remain current and efficient, CU’s stakeholders are on the hunt for an elegant and cohesive solution. To find a solution both easy to implement and use that is also industry-proven and meets all their requirements sounds like a monumental task, doesn’t it?
 
 The good news is there are two tools available to help CU and all universities looking to revamp how they manage potential and current student data: Salesforce’s Education Data Architecture (EDA) and Interactions for Student Recruitment.
@@ -137,8 +138,8 @@ Use the following resources for more information about EDA and Interactions for 
 * Identify new fields on leads, contacts, opportunities, and campaign members
 * Describe how to add Actions to your layouts
 
-### Navigating Interactions for Student Recruitment Remember
-Stella, Connected University’s new Salesforce system administrator? Since we last saw her, she has successfully installed Interactions for Student Recruitment and is now learning how to navigate and use this new tool as well as how she can configure Interactions to meet all her end-user’s needs. First, let’s look at navigation. The new Interactions App is a user-friendly Lightning Console App that keeps records in context of each other while also making other aspects of the UI available to users at lightning speed. Below are some tricks Stella learned to navigate the Interactions App. The object tab menu appears to the right of the App Launcher and App name. Click the dropdown arrow to select one of the objects included in the App.
+### Navigating Interactions for Student Recruitment 
+Remember Stella, Connected University’s new Salesforce system administrator? Since we last saw her, she has successfully installed Interactions for Student Recruitment and is now learning how to navigate and use this new tool as well as how she can configure Interactions to meet all her end-user’s needs. First, let’s look at navigation. The new Interactions App is a user-friendly Lightning Console App that keeps records in context of each other while also making other aspects of the UI available to users at lightning speed. Below are some tricks Stella learned to navigate the Interactions App. The object tab menu appears to the right of the App Launcher and App name. Click the dropdown arrow to select one of the objects included in the App.
 
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/lg_unit_1.3a.png" width="80%" />
 
