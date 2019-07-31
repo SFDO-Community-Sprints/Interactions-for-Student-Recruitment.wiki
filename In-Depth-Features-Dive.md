@@ -12,7 +12,7 @@
     + [Key Fields for Related Objects](#key-fields-for-related-objects)
     + [Opportunity Keys: Centralized vs. Decentralized Models](#opportunity-keys-centralized-vs-decentralized-models)
     + [Centralized Recruitment Model: Undergraduate Admissions at CU](#centralized-recruitment-model-undergraduate-admissions-at-cu)
-    + [Decentralized Recruitment Model – Graduate Programs at CU](#decentralized-recruitment-model---graduate-programs-at-cu)
+    + [Decentralized Recruitment Model: Graduate Programs at CU](#decentralized-recruitment-model-graduate-programs-at-cu)
   * [Interactions Features](#interactions-features)
     + [How Do Interactions Work? – The Interaction Model](#how-do-interactions-work----the-interaction-model)
     + [Emily Logs her First Interaction](#emily-logs-her-first-interaction)
@@ -195,7 +195,7 @@ Opportunities with an “Undergraduate” Career (based on the Academic Interest
 
 As long as the Career value is “Undergraduate” for a Plan of interest and the Term on the Interaction matches an existing “Undergraduate” Opportunity for a particular Contact, the existing Opportunity record related to that Contact will be updated with data from the Interaction. The Interaction is then connected to that existing Opportunity.
 
-### Decentralized Recruitment Model – Graduate Programs at CU
+### Decentralized Recruitment Model: Graduate Programs at CU
 The Graduate programs at CU have a very different set of needs because they deal with much fewer prospects than Undergraduate Admissions, and the graduate program application process is not single-stream. Many graduate programs require prospective students to submit an application for the specific degree program they wish to pursue at the School or College within the University, not only general admission into the University (like with Undergraduate Admissions). Let’s look again at the School of Business at CU.<br>
 
 [Remember Emily?](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/What-Is-Interactions-for-Student-Recruitment) She’s the Executive MBA recruiter for the School of Business at Connected University. Because the graduate admissions process requires prospects to submit a specified Executive MBA application, Emily and her colleagues at the School of Business needed Opportunity records for prospects to be separated by Plan of interest as well as Term to connect with their prospects effectively.<br>
