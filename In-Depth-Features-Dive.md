@@ -10,7 +10,7 @@
   * [Matching Records](#matching-records)
     + [Duplicate Management for Leads and Contacts](#duplicate-management-for-leads-and-contacts)
     + [Key Fields for Related Objects](#key-fields-for-related-objects)
-    + [Opportunity Keys – Centralized vs. Decentralized Models](#opportunity-keys---centralized-vs-decentralized-models)
+    + [Opportunity Keys – Centralized vs. Decentralized Models](#opportunity-keys-centralized-vs-decentralized-models)
     + [Centralized Recruitment Model – Undergraduate Admissions at CU](#centralized-recruitment-model---undergraduate-admissions-at-cu)
     + [Decentralized Recruitment Model – Graduate Programs at CU](#decentralized-recruitment-model---graduate-programs-at-cu)
   * [Interactions Features](#interactions-features)
@@ -178,7 +178,7 @@ The Campaign Member Key is built by concatenating two fields:<br>
 
 These keys allow you to change the Role or Primary designation of an Affiliation without creating a new record as well as updating an existing Campaign Member in a Campaign without creating duplicates. You’ll see all of these in action a little later on. But first, let’s look more closely at the Opportunity Key and the Centralized and Decentralized recruitment models.
 
-### Opportunity Keys – Centralized vs. Decentralized Models
+### Opportunity Keys: Centralized vs. Decentralized Models
 Because each university and even departments within one university can have very different requirements for how many Opportunities a Contact should have for a single Term, the Interactions Package comes prepared to support two different recruitment models: a centralized model and a decentralized model. For the purposes of this guide, we’ll go back to CU to see how their Undergraduate Admissions office uses the Centralized Recruitment Model while the Graduate programs use the Decentralized Recruitment Model.
 ***
 <img src="https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/blob/master/Docs/IMG/001_caution_icon.png" width="2%" alt="Caution Icon"/> **Note:** The following discussion is based on how Opportunity Keys come out-of-the-box. Check with your administrator to find out what, if any, customizations have been implemented for your org.
