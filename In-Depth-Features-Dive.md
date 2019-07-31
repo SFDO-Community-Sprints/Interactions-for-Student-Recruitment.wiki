@@ -10,8 +10,8 @@
   * [Matching Records](#matching-records)
     + [Duplicate Management for Leads and Contacts](#duplicate-management-for-leads-and-contacts)
     + [Key Fields for Related Objects](#key-fields-for-related-objects)
-    + [Opportunity Keys – Centralized vs. Decentralized Models](#opportunity-keys-centralized-vs-decentralized-models)
-    + [Centralized Recruitment Model – Undergraduate Admissions at CU](#centralized-recruitment-model---undergraduate-admissions-at-cu)
+    + [Opportunity Keys: Centralized vs. Decentralized Models](#opportunity-keys-centralized-vs-decentralized-models)
+    + [Centralized Recruitment Model: Undergraduate Admissions at CU](#centralized-recruitment-model-undergraduate-admissions-at-cu)
     + [Decentralized Recruitment Model – Graduate Programs at CU](#decentralized-recruitment-model---graduate-programs-at-cu)
   * [Interactions Features](#interactions-features)
     + [How Do Interactions Work? – The Interaction Model](#how-do-interactions-work----the-interaction-model)
@@ -185,7 +185,7 @@ Because each university and even departments within one university can have very
 ***
 If you are an administrator, see the [Installation and Configuration Guide](https://github.com/SFDO-Community/Interactions-for-Student-Recruitment/wiki/Installation-&-Configuration-Guide) to learn how you can customize these models to fit your university’s business processes.
 
-### Centralized Recruitment Model – Undergraduate Admissions at CU
+### Centralized Recruitment Model: Undergraduate Admissions at CU
 CU’s Undergraduate Admissions department utilizes a single-stream general admissions process whereby, regardless of what declared Major or other academic interests a prospective student has, the prospect submits a single application for admission into the undergraduate programs. Due to this single-stream application process and the many times students can change their academic interests before and even after they apply, the Undergraduate Admissions department at CU requires a prospective student (Contact) to have a single Opportunity record (regardless of academic interest) per Term of interest.
 This means that a student can change their academic interest on web form submissions, event registrations, or other activities that result in an Interaction record without creating a brand new Opportunity record each time. Additionally, since Interaction records serve as a log, a recruiter or admissions officer can easily view all of a potential student’s academic interests in one place, helping them to connect the prospect with current students or faculty in their areas of interest.
 So, how does the Interaction code know not to create a new Opportunity for each different academic interest a student may have for a particular term? By using the Opportunity Key!
