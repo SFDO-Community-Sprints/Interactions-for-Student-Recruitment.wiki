@@ -218,7 +218,7 @@ Admins, remember these are only two use cases for how to implement a centralized
 ## Interactions Features
 And now, the moment you’ve all been waiting for: Interactions! In this section, we’ll look at exactly how the Interaction code functions (its order of operations), discuss some best practices for creating Interactions, and troubleshooting. You’ll even create some Interaction records to see them in action!
 
-### How Do Interactions Work? – The Interaction Model
+### How Do Interactions Work? The Interaction Model
 Each Interaction record that is created has the potential to:
 * Convert an existing Lead record into a Contact
 * Create or update a Campaign Member
