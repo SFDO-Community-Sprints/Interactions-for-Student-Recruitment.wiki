@@ -14,7 +14,7 @@
     + [Centralized Recruitment Model: Undergraduate Admissions at CU](#centralized-recruitment-model-undergraduate-admissions-at-cu)
     + [Decentralized Recruitment Model: Graduate Programs at CU](#decentralized-recruitment-model-graduate-programs-at-cu)
   * [Interactions Features](#interactions-features)
-    + [How Do Interactions Work? – The Interaction Model](#how-do-interactions-work----the-interaction-model)
+    + [How Do Interactions Work? – The Interaction Model](#how-do-interactions-work-the-interaction-model)
     + [Emily Logs her First Interaction](#emily-logs-her-first-interaction)
     + [Creating Interactions Best Practices](#creating-interactions-best-practices)
     + [Create Contact Interaction Records](#create-contact-interaction-records)
