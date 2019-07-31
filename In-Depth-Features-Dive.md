@@ -10,7 +10,7 @@
   * [Matching Records](#matching-records)
     + [Duplicate Management for Leads and Contacts](#duplicate-management-for-leads-and-contacts)
     + [Key Fields for Related Objects](#key-fields-for-related-objects)
-    + [Opportunity Keys – Centralized vs. Decentralized Models](#opportunity--keys-centralized-vs-decentralized-models)
+    + [Opportunity Keys – Centralized vs. Decentralized Models](#opportunity-keys-centralized-vs-decentralized-models)
     + [Centralized Recruitment Model – Undergraduate Admissions at CU](#centralized-recruitment-model---undergraduate-admissions-at-cu)
     + [Decentralized Recruitment Model – Graduate Programs at CU](#decentralized-recruitment-model---graduate-programs-at-cu)
   * [Interactions Features](#interactions-features)
